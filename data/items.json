@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-11-29T06:54:33+09:00",
-  "latest_run": "2026-11-29",
+  "generated_at": "2026-11-30T06:53:07+09:00",
+  "latest_run": "2026-11-30",
   "runs": [
+    {
+      "run": "2026-11-30",
+      "at": "2026-11-30T06:53:07+09:00",
+      "count": 5,
+      "note": "논문 4(fruit 3, genome 1)·policy 1·pvp 0. 피드 후보 7건(7일 이내·미수록) 중 4건 채택(재료공학·축산·중복 3건 제외). 원문 미열람 1건, 초록 없음 1건. 11/28~30 신규 산림 뉴스는 대부분 기수록, PVP 신규 없음. ncbi·youngnong WebFetch DNS 차단."
+    },
     {
       "run": "2026-11-29",
       "at": "2026-11-29T06:54:33+09:00",
@@ -554,6 +560,67 @@
       "run": "2026-11-29"
     },
     {
+      "id": "20261126-5afffadd",
+      "cat": "fruit",
+      "title": "Biosynthesized jujube mediated trimetallic (Ag-Zn-Mn) nanoparticles supported on graphene oxide: new tyrosinase inhibitors with environmental remediation applications",
+      "title_ko": "대추(Ziziphus mauritiana) 줄기 추출물로 합성한 Ag-Zn-Mn 삼금속 나노입자/그래핀옥사이드: 티로시나아제 저해 및 환경정화 응용",
+      "source": "RSC Advances",
+      "url": "https://doi.org/10.1039/d6ra07330a",
+      "date": "2026-11-26",
+      "date_key": "2026-11-26",
+      "type": "paper",
+      "summary_ko": "식물 추출물을 환원·안정화제로 쓰는 친환경 나노소재 합성의 일환으로, 인도대추(Ziziphus mauritiana Lam.) 줄기 추출물을 이용해 그래핀옥사이드에 담지한 은·아연·망간 삼금속 나노입자(ZML-AZM@GO)를 합성했다. UV-vis, FTIR, XRD, EDX, TGA, SEM으로 Ag·ZnO·MnO 결정이 부분 박리된 GO 위에 균일하게 형성됐음을 확인했고, GO 함량이 응집이 적은 다공성 나노시트 구조를 만들었다. 2-·4-니트로페놀, 4-니트로아닐린, 피크르산 등 니트로방향족 오염물질은 NaBH4 첨가 후 수 분 내 약 99% 환원됐다. 메틸렌블루·로다민B 등 7종 염료의 분해 효율은 97~98%였고 혼합 오염물에도 효과적이었다. 인간 및 곰팡이 티로시나아제에 대한 시험관 내 저해 효과가 뛰어나면서 독성은 없었다고 보고했다. 국내 재배종(Z. jujuba)과 종은 다르지만, 대추 부산물(줄기·가지)의 미백·기능성 소재화 가능성을 보여 주는 참고 사례다.",
+      "tags": [
+        "대추",
+        "Ziziphus",
+        "기능성",
+        "티로시나아제",
+        "녹색합성"
+      ],
+      "collected_at": "2026-11-30",
+      "run": "2026-11-30"
+    },
+    {
+      "id": "20261126-9191129f",
+      "cat": "genome",
+      "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays (Cyanocitta cristata)",
+      "title_ko": "선택에서 실생까지: 큰어치(Blue Jay)가 저장한 밤과 도토리의 운명 추적",
+      "source": "PMC (Europe PMC 수록)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811752/?tool=EBI",
+      "date": "2026-11-26",
+      "date_key": "2026-11-26",
+      "type": "paper",
+      "summary_ko": "밤나무·참나무류의 천연갱신에서 동물 매개 종자산포가 어떤 역할을 하는지 다룬 연구로, 북미 큰어치(Cyanocitta cristata)가 밤과 도토리를 고르고 저장(cache)한 뒤 그 종자가 실생으로 자라기까지의 과정을 추적했다. 제목상 종자 선택–저장–발아·정착 단계를 연결해 분석한 것으로 보이며, 북미에서 진행 중인 미국밤나무 복원(내병성 계통 식재) 맥락의 산포 연구일 가능성이 높다. 피드에 초록과 학술지 정보가 없고 원문(PMC)도 이번 실행 환경에서 열리지 않아 구체적인 표본 수·수치는 확인하지 못했다. 밤나무·참나무 유전자원 보존림이나 자생 집단의 유전적 구조를 해석할 때 조류 매개 장거리 산포를 고려해야 한다는 점에서 참고할 만하다. (초록 없음)",
+      "tags": [
+        "밤나무",
+        "참나무",
+        "종자산포",
+        "복원"
+      ],
+      "collected_at": "2026-11-30",
+      "run": "2026-11-30"
+    },
+    {
+      "id": "20261126-05200222",
+      "cat": "policy",
+      "title": "산림청, 전국 산지관리 담당자 340명과 제도개선·현장 적용 논의",
+      "title_ko": "산림청, 속초서 전국 산지관리 담당자 워크숍…340명 참석, 개정 산지관리법령 현장 적용·제도개선 논의",
+      "source": "한국영농신문",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72228",
+      "date": "2026-11-26",
+      "date_key": "2026-11-26",
+      "type": "policy",
+      "summary_ko": "산지 이용 과정의 불편을 줄이고 바뀐 산지관리 법령을 현장에 정착시키기 위해 산림청이 지방정부·유관기관 담당자와 머리를 맞댔다. 산림청과 강원특별자치도는 11월 19~20일 속초 롯데리조트에서 '2026년 전국 산지관리 담당자 워크숍'을 열었고 약 340명이 참석했다. 산지관리법령 주요 개정·제도개선 사항 전파, 정책방향 공유, 산지정보시스템 운영 교육, 전문가 특강이 진행됐으며 참석자들은 개정 법령을 실제 인허가 업무에 적용하는 사례를 놓고 논의했다. 산지관리 업무 발전에 기여한 42명에게 표창이 수여됐다. 조영희 산림청 산림복지국장은 논의된 현장 의견을 정책에 적극 반영하겠다고 밝혔다. 시험림·재배지 조성이나 산지 내 시설 설치 시 산지전용 인허가 기준 변화를 확인하는 데 참고할 수 있다. (원문 미열람)",
+      "tags": [
+        "산지관리법",
+        "산지전용",
+        "제도개선",
+        "워크숍"
+      ],
+      "collected_at": "2026-11-30",
+      "run": "2026-11-30"
+    },
+    {
       "id": "20261125-ea9d69f8",
       "cat": "policy",
       "title": "임업직불금 522억 원 확정…산림청, 11월 말부터 순차 지급",
@@ -702,6 +769,27 @@
       "run": "2026-11-29"
     },
     {
+      "id": "20261125-9008f311",
+      "cat": "fruit",
+      "title": "Moisture Migration Kinetics and Texture Evolution Mechanism of Persimmon Slices Dried by Heat Pump",
+      "title_ko": "히트펌프 건조 감 절편의 수분 이동 동역학과 조직감 변화 기작",
+      "source": "Foods",
+      "url": "https://doi.org/10.3390/foods15234236",
+      "date": "2026-11-25",
+      "date_key": "2026-11-25",
+      "type": "paper",
+      "summary_ko": "감 절편 가공에서 히트펌프 건조 조건이 수분 이동·미세구조·품질에 어떻게 연결되는지 규명하고 적정 조건을 찾고자 한 연구다. 건조온도 50·60·70 °C와 절편 두께 2·3·4 mm 조합에서 LF-NMR과 MRI로 자유수·고정수·결합수의 상태와 분포, 이동 동역학을 비파괴적으로 측정했다. 건량기준 함수율은 LF-NMR 총 피크면적과 선형 상관(R² > 0.96, p < 0.01)을 보였고, MRI상 탈수는 바깥에서 안쪽으로 불균일하게 진행됐다. 온도가 높고 절편이 얇을수록 물질전달이 빨라 건조시간이 짧아졌으며, 색도는 온도×두께 상호작용이 유의했고 경도·부착성은 주로 두께에 좌우됐다. 60 °C·2 mm에서 색차(ΔE)가 19.41로 가장 낮았고 건조시간은 50 °C 대비 37.5% 단축됐다. 고온 조건은 세포구조와 탄닌세포를 손상시켜 기공 팽창과 표면 경화(shell formation)를 유발해 품질 저하를 키웠다. 감 부산물·가공 연구나 반건시·감말랭이 가공 지침의 건조 조건 설정 근거로 활용할 수 있다. 학술지는 MDPI Foods다.",
+      "tags": [
+        "감",
+        "건조",
+        "가공",
+        "LF-NMR",
+        "품질"
+      ],
+      "collected_at": "2026-11-30",
+      "run": "2026-11-30"
+    },
+    {
       "id": "20261124-13c2a7fc",
       "cat": "policy",
       "title": "산림청, 송광사 사찰림 산림재난 예방 나서…전국 주요 사찰림으로 확대",
@@ -806,6 +894,27 @@
       ],
       "collected_at": "2026-11-27",
       "run": "2026-11-27"
+    },
+    {
+      "id": "20261124-4430622a",
+      "cat": "fruit",
+      "title": "Diversity of feeding habits in the genus Ponticulothrips (Thysanoptera, Phlaeothripidae) from Japan, with descriptions of two new species",
+      "title_ko": "일본산 감나무 잎말이 총채벌레속(Ponticulothrips)의 섭식 습성 다양성과 신종 2종 기재",
+      "source": "Zootaxa",
+      "url": "https://doi.org/10.11646/zootaxa.5909.5.4",
+      "date": "2026-11-24",
+      "date_key": "2026-11-24",
+      "type": "paper",
+      "summary_ko": "감나무속(Diospyros)에 충영(혹)을 만드는 총채벌레의 분류와 생태를 정리한 연구다. 일본에서 기존 종 P. diospyrosi에 더해 Ponticulothrips 신종 2종을 기재했으며, 모두 낙엽성 감나무속 수목과 연관된다. 신종 P. yamatoae는 고욤 계통의 Diospyros japonica 어린잎에 잎가장자리 말림 충영을 만들고, 기존 종 P. diospyrosi는 재배 감(D. kaki)에 같은 형태의 충영을 형성한다. 또 다른 신종 P. nakaoi는 두 종이 만든 충영에 침입해 그 유충·약충을 포식하는 포식성 종으로 확인됐다. 4종에 대한 도해 검색표가 함께 제시됐다. 감 재배지에서 잎말림 피해 진단과 천적 활용 검토, 감 재배지침의 병해충 항목 보완에 참고할 수 있다.",
+      "tags": [
+        "감",
+        "Diospyros",
+        "해충",
+        "총채벌레",
+        "분류"
+      ],
+      "collected_at": "2026-11-30",
+      "run": "2026-11-30"
     },
     {
       "cat": "policy",
