@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T20:32:00.201Z",
+ "generated_at": "2026-11-29T20:31:57.504Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 84,
+ "count": 82,
  "errors": [],
  "items": [
   {
@@ -22,7 +22,7 @@
    "journal": "Biomass Conversion and Biorefinery",
    "date": "2026-11-27",
    "authors": "Ayşe Bütün, S. Durmuş, Kübra Zenkin, Deniz Emre, Saadet Dinç, Selehattin Yılmaz",
-   "abstract": "",
+   "abstract": "Increasing global energy demand and environmental concerns have heightened interest in supercapacitors offering high power density and long cycle life. In this context, the synergistic effect of graphene oxide (GO) and silver nanoparticles (Ag NPs) plays a significant role in the development of electrode materials. In this study, an eco-friendly Ag/Ag2O/GO nanocomposite was successfully synthesized via a hydrothermal method using Diospyros kaki (D. kaki) fruit extract as a reducing and stabilizing agent. The structural and morphological properties of the synthesized nanocomposite were characterized in detail using FT-IR, UV-Vis, XRD, SEM-EDX, and TEM analyses. The electrochemical performance of the Ag/Ag2O/GO nanocomposite as a supercapacitor electrode was evaluated using CV, GCD, and EIS techniques. The nanocomposite exhibited a specific capacitance of 118.3 F g− 1 in CV and 94.67 F g− 1 in GCD measurements, indicating promising capacitive performance. Ag/Ag2O/GO nanocomposite exhibited remarkable cycling stability, retaining 90.02% of its initial capacitance after 2000 CV cycles, while maintaining stable specific capacitance (45–55 F g− 1) and approximately 100% Coulombic efficiency over 3000 consecutive GCD cycles at 12 A g− 1, confirming that this plant extract-assisted nanocomposite is a promising candidate for advanced energy storage applications.",
    "url": "https://doi.org/10.1007/s13399-026-07359-5"
   },
   {
@@ -53,7 +53,7 @@
    "doi": "10.1002/ece3.74769",
    "pmid": "43101864",
    "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays (&lt;i&gt;Cyanocitta cristata&lt;/i&gt;).",
-   "journal": "",
+   "journal": "Ecology and Evolution",
    "date": "2026-11-26",
    "authors": "Wright JR, Tonra CM, Wilson CC, Matthews SN.",
    "abstract": "Scatter-hoarding by rodents and birds is a key seed dispersal mutualism shaping forest ecosystems dominated by oaks (genus Quercus ) in eastern North America. Two processes of forest change, the ongoing decline of oak and the anticipated reintroduction of American chestnut ( Castanea dentata ; hereafter chestnut), are likely to be strongly influenced by the caching behavior of scatter-hoarding species. One of the most important long-distance dispersers of acorns and chestnuts in eastern North America is the Blue Jay ( Cyanocitta cristata ; hereafter jays). In this study, we assess the seed dispersal effectiveness of jays for chestnut and two species of oak common to the central Appalachians, white oak ( Quercus alba ) and black oak ( Quercus velutina ). We use radio telemetry of tagged seeds to track the initial fate of seeds taken by jays, and to locate cache sites. By planting seeds at cache sites and paired random locations we determine cache site habitat preferences of jays, and track the pilferage rates, germination, stem emergence, and seedling growth of planted seeds. Jays preferred to cache in shrubby early-successional habitat, and cached the three seed species at similar rates (~35%). Dispersal effectiveness was strongly limited by pilferage rates (> 80%), and first-year seedling survival of cached seeds was 2.6% for white oaks, 3.8% for black oaks, and 6.2% for chestnuts. Seed shadows of jay-dispersed seeds did not differ between the tree species, and most cache sites were located within 150 m of the origin sites (max dispersal distance = 460 m). We found some marginal support for the directed dispersal hypothesis, as stem emergence for both oak species was greater at cache sites than random sites. Overall, our results support the idea that jay scatter-hoardi…",
@@ -126,6 +126,40 @@
    "authors": "Wright J, Tonra C, Wilson C, Matthews S.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811752/?tool=EBI"
+  },
+  {
+   "key": "doi:10.3390/methane5040041",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "2a6de4907fad001bcb75033530e8df852bc80ff6",
+   "doi": "10.3390/methane5040041",
+   "pmid": "",
+   "title": "Low-Dose Tannin Supplementation in Grazing Cow–Calf Pairs: Methane Emissions, Nitrogen Status, and Performance",
+   "journal": "Methane",
+   "date": "2026-11-25",
+   "authors": "Horacio P. Blanchard, B. I. Muzzo, N. Dilorenzo, S. Lagrange, Xin Dai, C. Cabral",
+   "abstract": "Declining forage quality may constrain nutrient supply and increase enteric methane (CH4) emissions in grazing cow–calf systems. Over 2 yr, 24 Angus cow–calf pairs/yr grazed smooth bromegrass and received 1 kg/cow/day dried distiller’s grains with solubles (Control) or the same supplement plus 65 g/cow/d of a quebracho–chestnut tannin extract blend (TT; 3 paddocks/treatment). Following baseline, cattle grazed three 14 d periods as forage quality declined. Treatment did not affect standing herbage biomass, urinary or fecal N responses, or cow–calf performance (p > 0.05). Blood urea nitrogen and fecal ADF showed treatment × period interactions (p 0.05), although both declined across periods (p 0.05). These differences warrant further evaluation across broader inclusion rates and greater paddock replication to assess potential gains in nutrient use and environmental efficiency in cow–calf systems grazing progressively nutrient-limited grass monocultures.",
+   "url": "https://doi.org/10.3390/methane5040041"
+  },
+  {
+   "key": "doi:10.3390/foods15234236",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d187b2e71a2d7be7bd7be1970c4199acde317c09",
+   "doi": "10.3390/foods15234236",
+   "pmid": "",
+   "title": "Moisture Migration Kinetics and Texture Evolution Mechanism of Persimmon Slices Dried by Heat Pump",
+   "journal": "Foods",
+   "date": "2026-11-25",
+   "authors": "Yu-Feng Huang, Xiao-Xian Tang, Zhaokun Xian, A. Ren, Zhen-Hua Duan, Qiao Zhang",
+   "abstract": "Persimmon slices were used to elucidate the coupling mechanism among process parameters, moisture migration, microstructure, and macroscopic quality during heat pump drying and to determine suitable parameters. LF-NMR and MRI non-destructively characterized moisture state, distribution, and migration kinetics at 50, 60, and 70 °C and thicknesses of 2, 3, and 4 mm. LF-NMR distinguished free, immobilized, and bound water; dry-basis moisture content correlated linearly with total peak area (R2 > 0.96, p < 0.01). MRI revealed non-uniform dehydration from exterior to interior. Higher temperature and thinner slices enhanced mass transfer and shortened drying. Color showed a significant temperature–thickness interaction (p < 0.05), with weaker temperature-induced deterioration in thin slices; hardness and adhesiveness depended mainly on thickness (p < 0.05). At 60 °C and 2 mm, ∆E was lowest (19.41), with drying time 37.5% shorter than at 50 °C. High drying parameters may disrupt cellular structure, damage tannin cells, and cause pore expansion and shell formation, exacerbating quality deterioration. The shift from rapid free-water evaporation to slow bound-water diffusion explains the later decline in drying rate and microstructure densification. This study provides a basis for precise optimization of heat pump drying of persimmon slices and for moisture regulation and quality control in similar fruits and vegetables.",
+   "url": "https://doi.org/10.3390/foods15234236"
   },
   {
    "key": "doi:10.3389/fpls.2026.1984287",
@@ -1367,74 +1401,6 @@
    "authors": "Venkatesan KB, Pathallapalli A, Packirisamy V, Srinivasan MK.",
    "abstract": "Dental caries is a major global oral health concern primarily associated with Streptococcus mutans biofilm formation, which exhibits considerable resistance to conventional antimicrobial therapies. This study aimed to synthesize and evaluate green-fabricated zinc oxide-polyvinyl alcohol nanoparticles (ZnO-PVA NPs) mediated by Diospyros kaki fruit extract for antibacterial and antibiofilm activity against S. mutans. ZnO-PVA NPs were synthesized using an aqueous fruit extract of D. kaki. Phytochemicals, including polyphenols and flavonoids, have been reported in D. kaki extracts and may contribute to the reduction and stabilization processes during nanoparticle synthesis. The synthesized NPs were characterized using UV-visible spectroscopy, Fourier-transform infrared spectroscopy (FTIR), X-ray diffraction (XRD), scanning electron microscopy (SEM), energy-dispersive X-ray (EDX) spectroscopy, dynamic light scattering (DLS), and zeta potential analysis. Antibacterial efficacy was evaluated by determining the minimum inhibitory concentration (MIC), while antibiofilm potential was assessed using confocal laser scanning microscopy (CLSM). Characterization analyses confirmed the successful synthesis of crystalline ZnO NPs dispersed within an amorphous PVA matrix. The NPs exhibited an average hydrodynamic size of 169.41 nm and a zeta potential of - 31.03 mV, indicating high colloidal stability. Antibacterial evaluation demonstrated dose-dependent inhibition of S. mutans, with an MIC value of 31.25 µg/mL. CLSM analysis further revealed substantial disruption of mature biofilms, confirming both antibacterial and antibiofilm properties. D. kaki-mediated ZnO-PVA NPs exhibited antibacterial and antibiofilm activity against S. mutans in vitro. Further mechanistic investigations and cyt…",
    "url": "https://doi.org/10.1007/s10266-026-01612-z"
-  },
-  {
-   "key": "doi:10.1016/j.plaphy.2026.111947",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43014005",
-   "doi": "10.1016/j.plaphy.2026.111947",
-   "pmid": "43014005",
-   "title": "AaF3'5'H involved in flavonoid synthesis in hairy roots of Actinidia arguta (Siebold &amp; Zucc.) Planch. ex Miq.",
-   "journal": "",
-   "date": "2026-11-07",
-   "authors": "Jiang Y, Xiao Y, Han H, Bai Y, Ma L, Li J, Ji X, Lei P, Meng F.",
-   "abstract": "The kiwifruit (Actinidia arguta) is rich in diverse bioactive compounds, particularly flavonoids, which exhibit potent antioxidant, anti-inflammatory, and anti-tumor properties. Flavonoid 3'5'-hydroxylase (F3'5'H) is a key enzyme in the synthesis pathway of flavonoids. However, the functional role of the AaF3'5'H gene in A. arguta remains poorly understood. In this study, the AaF3'5'H gene was cloned. Its coding sequence (CDS) is 1344 bp in length, encoding a 447-amino-acid protein localized to the cytoplasm. Overexpression of AaF3'5'H significantly increased the flavonoid content in transgenic Arabidopsis and promoted growth and development. VIGS-mediated silencing of AaF3'5'H in A. arguta significantly reduced flavonoid accumulation and suppressed plant growth. In contrast, overexpression of AaF3'5'H in transgenic hairy roots enhanced root morphogenesis and significantly elevated total flavonoid content. Targeted metabolomics analysis further revealed 50 differentially expressed metabolites, among which 24 are upregulated and 26 are downregulated. KEGG pathway enrichment and metabolic mapping revealed that these differentially expressed metabolites were predominantly involved in flavonoid biosynthesis, flavone and flavonol biosynthesis, and phenylpropanoid biosynthesis. In conclusion, this study confirms that the AaF3'5'H gene plays a crucial role in positively regulating the biosynthesis of flavonoids and promoting the formation of root morphology. This provides a theoretical basis for the variety improvement of A. arguta and the utilization of flavonoid resources.",
-   "url": "https://doi.org/10.1016/j.plaphy.2026.111947"
-  },
-  {
-   "key": "doi:10.1016/j.foodchem.2026.152005",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43019717",
-   "doi": "10.1016/j.foodchem.2026.152005",
-   "pmid": "43019717",
-   "title": "Fermentation characteristics and gut microbiota modulation of pectic polysaccharides from jujube: The critical role of degree of esterification and branching.",
-   "journal": "",
-   "date": "2026-11-07",
-   "authors": "Liu W, Zhang Z, Yuan Q, Xia Y, Huang J, Zhong J, Wang S, Chen X, Wu D.",
-   "abstract": "Microbiota preference for pectic polysaccharides depends on degree of esterification (DE) and degree of branching (DB), which in turn shapes microbial composition and metabolite production. Here, four jujube polysaccharides were prepared and characterized, including the original polysaccharide (JP), the modified polysaccharide with a low DE (JP-LDE), and the modified polysaccharide with a medium or low DB (JP-MDB or JP-LDB). During in vitro fecal fermentation, JP-LDE, JP-MDB, and JP-LDB were utilized more rapidly and completely than JP, withtotal fermentability increased from 56.34% (JP) to 76.58% (JP-LDB). Gut microbiota composition differed significantly among groups depending on DE and DB. Compared with JP, JP-LDE modulated the increased relative abundance of Bifidobacterium pseudocatenulatum, Megasphaera elsdenii, and Anthropogastromicrobium aceti, while JP-MDB and JP-LDBpredominantly increased the relative abundance of Megasphaera elsdenii and Anthropogastromicrobium aceti. These microbial shifts markedly increased short-chain fatty acid (SCFA) production, particularly butyric acid. Our findings provide new insights into pectic polysaccharide structure-activity relationships during human fecal fermentation.",
-   "url": "https://doi.org/10.1016/j.foodchem.2026.152005"
-  },
-  {
-   "key": "doi:10.1007/s44274-026-01176-3",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "bc3333e6b48674f0a80835452c3a2fb2a60d85dd",
-   "doi": "10.1007/s44274-026-01176-3",
-   "pmid": "",
-   "title": "Removal of the antidepressant flupentixol from aqueous solution using jujube oil-based emulsion liquid membrane through hybrid optimization of RSM and ANN",
-   "journal": "Discover Environment",
-   "date": "2026-11-07",
-   "authors": "Balasubramani Kuppusamy, Sivarajasekar Natesan, Ramalingam Ramamoorthy, V. P. Sundramurthy, Kibebe Sahele",
-   "abstract": "Recently, membrane-based separation gains significant attention among available water treatment technologies. Among the advanced techniques for wastewater treatment, emulsion liquid membranes (ELM) stand out, since it is environmentally friendly. In the present work, flupentixol (FL), an emergent micropollutant and antidepressant, was selected as the model pharmaceutical pollutant for removal using ELM system containing jujube oil (JJO-ELM). The primary effects and interactions of key independent variables, surfactant concentration (2–3 v/v %), carrier concentration (3–5 v/v %), concentration of stripping agent (HCl), (0.5–1.5 N), FL concentration (50–150 mg/L), and phase ratio (1:1–1:3 for water:JJO, respectively) were optimized using the Response Surface Methodology (RSM) and Artificial Neural Networks (ANN) design components. Optimized results showed that the ideal condition for the independent parameters, surfactant concentration; carrier concentration, HCl concentration, flupentixol concentration, and a phase ratio, respectively, were determined to be 2.41% v/v, 3.70% v/v, 0.52 N, 143.84 mg/L, and 1:1.5. The ideal condition could result in a maximum extraction efficiency of 97.40% FL. Further, the effectiveness of FL stripping was examined by adjusting the H2SO4 concentration. Investigations were made into the mechanism of flupentixol extraction by JJO-ELM. The feed forward neural network (FNN) model, which has an output layer with one (flupentixol extraction) neuron and an input layer with five neurons, was used to simulate the extraction data. Clinical trial number Not applicable.",
-   "url": "https://doi.org/10.1007/s44274-026-01176-3"
-  },
-  {
-   "key": "doi:10.56097/binhduonguniversityjournalofscienceandtechnology.v9i3.484",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "8f442ee1853c3bb8c4283caa9e908579f0cdcdbe",
-   "doi": "10.56097/binhduonguniversityjournalofscienceandtechnology.v9i3.484",
-   "pmid": "",
-   "title": "STUDY ON THE PRODUCTION PROCESS OF PUREE JAM FROM JUJUBE (ZIZIPHUS MAURITIANA LAMK.) IN NINH THUAN",
-   "journal": "Tập san Khoa học và kỹ thuật trường Đại học Bình Dương",
-   "date": "2026-11-07",
-   "authors": "Trọng Quốc Vương Trần, Thanh Hải Lê",
-   "abstract": "",
-   "url": "https://doi.org/10.56097/binhduonguniversityjournalofscienceandtechnology.v9i3.484"
   }
  ]
 }
