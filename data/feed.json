@@ -1,13 +1,52 @@
 {
- "generated_at": "2026-11-29T20:31:57.504Z",
+ "generated_at": "2026-11-30T20:33:16.237Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 82,
- "errors": [],
+ "count": 83,
+ "errors": [
+  "semanticscholar:hardy-kiwi: HTTP 429",
+  "semanticscholar:oak: HTTP 429",
+  "semanticscholar:pine: HTTP 429",
+  "semanticscholar:forest-genomics: HTTP 429"
+ ],
  "items": [
+  {
+   "key": "doi:10.1007/s00604-026-08551-0",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43108258",
+   "doi": "10.1007/s00604-026-08551-0",
+   "pmid": "43108258",
+   "title": "Bimodal optical nanosensor based on upconversion fluorescence resonance energy transfer and gold nanoparticle interactions for sensitive colorimetric and fluorometric detection of ractopamine in pork.",
+   "journal": "",
+   "date": "2026-11-30",
+   "authors": "Yu W, He Y, Li M, Nyahn KA, Chen Y, Guan H.",
+   "abstract": "A dual-mode sensor was developed for ractopamine (RAC) detection based on Förster resonance energy transfer (FRET) between polyethyleneimine (PEI)-functionalized upconversion nanoparticles (UCNPs) and L-cysteine-modified gold nanoparticles (AuNPs). UCNPs with excellent aqueous dispersibility were synthesized via hydrothermal method. AuNPs were green-synthesized using waste oil chestnut peel extract and functionalized with L-cysteine. Upon introduction of RAC, strong hydrogen bonding interactions occurred between the amino/carboxyl groups of L-cysteine on the AuNP surface and the hydroxyl/amino groups of RAC molecules, inducing rapid AuNP aggregation. This aggregation disrupted the FRET process and restored UCNP fluorescence, causing a color transition from red to blue. Under optimized experimental conditions, the colorimetric mode exhibited a linear detection range of 0.5-15 µmol/L (LOD = 43.605 nmol/L), whereas the fluorometric mode achieved a wider linear range of 0.05-1.0 µmol/L and a lower LOD of 0.5073 nmol/L (S/N = 3). The sensor exhibited high selectivity toward RAC over common interferents and structurally related β-agonists, and quantitative Förster analysis, control experiments, and computational analysis provided converging support for the proposed FRET-modulated, hydrogen-bonding-mediated recognition mechanism. The method was successfully applied to RAC detection in spiked pork loin, liver, and heart samples, yielding recoveries of 94.32%-100.33% (colorimetric) and 95.51%-99.53% (fluorometric) with 95% confidence intervals. Notably, this work features the green synthesis of AuNPs using waste oil chestnut peel extract, the L-cysteine-mediated dual-anchor recognition of RAC, and the use of the 808 nm emission as an indirect readout. This dual-mode sensing stra…",
+   "url": "https://doi.org/10.1007/s00604-026-08551-0"
+  },
+  {
+   "key": "doi:10.3746/jkfn.2026.55.11.997",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "bafa737763e2b6f06dbcc0720aeccb9f6efb9b45",
+   "doi": "10.3746/jkfn.2026.55.11.997",
+   "pmid": "",
+   "title": "Antioxidant, Anti-Wrinkle, and Anti-Melanogenic Activities of Hot-Water Extract from Sweet Persimmon ( Diospyros kaki L.) Leaves",
+   "journal": "Journal of the Korean Society of Food Science and Nutrition",
+   "date": "2026-11-30",
+   "authors": "Jaeeun Jung, Eun-Gyeong Kim, Eun-Hee Han, Seok-Min Lee, Taeyeup Kim, Hye-Jung Hwang",
+   "abstract": "",
+   "url": "https://doi.org/10.3746/jkfn.2026.55.11.997"
+  },
   {
    "key": "doi:10.1007/s13399-026-07359-5",
    "groups": [
@@ -264,23 +303,6 @@
    "url": "https://doi.org/10.3390/molecules31234259"
   },
   {
-   "key": "doi:10.3390/agronomy16232367",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "feac0405e94a10d47a570a76a616f3f16cadd7b0",
-   "doi": "10.3390/agronomy16232367",
-   "pmid": "",
-   "title": "Development and Evaluation of Growth-Stage-Specific Leaf Nutrient Norms for Hardy Kiwifruit (Actinidia arguta) Using DRIS and CND",
-   "journal": "Agronomy",
-   "date": "2026-11-23",
-   "authors": "Hui-Won Yoo, Soon-Ho Kwon, Hye-Soo Jung, Chul-Woo Kim, Soo Jae Kim, E. Cheong",
-   "abstract": "Leaf analysis is widely used to guide fertilization in fruit crops, but balance-based diagnostic norms for interpreting leaf nutrient concentrations have not been established for hardy kiwifruit (Actinidia arguta). This study tested whether optimal leaf nutrient concentrations differ between flowering and fruit enlargement, whether the Diagnosis and Recommendation Integrated System (DRIS) and Compositional Nutrient Diagnosis (CND) yield consistent diagnoses, and whether interannual variation affects diagnostic performance. Leaf nutrient and yield data were collected at flowering and fruit enlargement over three years from four cultivars in commercial orchards in Wonju, Korea, and norms, optimal concentrations, and sufficiency ranges were derived from high-yielding observations within each cultivar. Optimal concentrations differed between growth stages, particularly for Ca and Mg, and K optima were lower than previously reported for Actinidia. DRIS and CND showed similar apparent discrimination between high- and lower-yield observations (AUC, 0.68–0.81), which decreased to 0.64–0.77 in leave-one-orchard-out cross-validation. Beyond orchard differences, year explained 24% and 10% of the variation in leaf composition at flowering and fruit enlargement, respectively, with larger year effects for several micronutrients at flowering. These provisional norms provide a stage-specific basis for leaf nutrient diagnosis in hardy kiwifruit, pending independent validation in additional orchards and seasons.",
-   "url": "https://doi.org/10.3390/agronomy16232367"
-  },
-  {
    "key": "doi:10.3390/foods15234199",
    "groups": [
     "jujube"
@@ -347,6 +369,23 @@
    "authors": "Zhao-Cheng Wang, Zhi-Peng Li, Ai-Min Wu, F. U. Haider, Hui-Hao Jin, Ye Qian",
    "abstract": "Intercropping is widely used to promote sustainable tea cultivation, but how different companion-tree configurations are associated with tea leaf functional traits remains insufficiently understood. This study compared leaf trait responses across four tea-based intercropping systems. A replicated field experiment was conducted in a tea plantation in Zhejiang, China, comparing tea monoculture (CK), tea–persimmon (T+P), tea–pecan (T+H), and tea–persimmon–pecan (T+P+H), with three replicate plots per treatment. Leaf anatomical traits, stomatal density and dimensions, soluble protein, soluble sugars, starch, antioxidant-related indicators, and photosynthetic pigments were measured. Principal component analysis (PCA) was used to summarize multivariate trait variation. Intercropping generally reduced epidermal and mesophyll thickness. Relative to CK, T+P had 50.2% lower stomatal density but 32.8% longer and 35.7% wider stomata. It was also associated with 15.1%, 30.1%, and 17.4% higher soluble protein, soluble sugar, and starch concentrations, respectively, 79.6% higher total chlorophyll, and 12.1% lower malondialdehyde (MDA). In contrast, T+P+H showed the greatest mesophyll thinning and the highest MDA concentration. The first two PCA axes explained 55.77% of total trait variation and indicated clear multivariate differentiation between T+P and CK. These findings indicate that tea-based intercropping configurations are associated with coordinated changes in leaf anatomy, stomatal morphology, metabolism, oxidative status, and pigment profiles. Under the conditions examined, T+P showed the most balanced integrated leaf-trait profile, suggesting its potential for ecological tea-garden management. However, light environment, gas exchange, resource competition, yield, and process…",
    "url": "https://doi.org/10.3389/fpls.2026.1991246"
+  },
+  {
+   "key": "doi:10.3390/agronomy16232367",
+   "groups": [
+    "hardy-kiwi"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "feac0405e94a10d47a570a76a616f3f16cadd7b0",
+   "doi": "10.3390/agronomy16232367",
+   "pmid": "",
+   "title": "Development and Evaluation of Growth-Stage-Specific Leaf Nutrient Norms for Hardy Kiwifruit (Actinidia arguta) Using DRIS and CND",
+   "journal": "Agronomy",
+   "date": "2026-11-23",
+   "authors": "Hui-Won Yoo, Soon-Ho Kwon, Hye-Soo Jung, Chul-Woo Kim, Soo Jae Kim, E. Cheong",
+   "abstract": "Leaf analysis is widely used to guide fertilization in fruit crops, but balance-based diagnostic norms for interpreting leaf nutrient concentrations have not been established for hardy kiwifruit (Actinidia arguta). This study tested whether optimal leaf nutrient concentrations differ between flowering and fruit enlargement, whether the Diagnosis and Recommendation Integrated System (DRIS) and Compositional Nutrient Diagnosis (CND) yield consistent diagnoses, and whether interannual variation affects diagnostic performance. Leaf nutrient and yield data were collected at flowering and fruit enlargement over three years from four cultivars in commercial orchards in Wonju, Korea, and norms, optimal concentrations, and sufficiency ranges were derived from high-yielding observations within each cultivar. Optimal concentrations differed between growth stages, particularly for Ca and Mg, and K optima were lower than previously reported for Actinidia. DRIS and CND showed similar apparent discrimination between high- and lower-yield observations (AUC, 0.68–0.81), which decreased to 0.64–0.77 in leave-one-orchard-out cross-validation. Beyond orchard differences, year explained 24% and 10% of the variation in leaf composition at flowering and fruit enlargement, respectively, with larger year effects for several micronutrients at flowering. These provisional norms provide a stage-specific basis for leaf nutrient diagnosis in hardy kiwifruit, pending independent validation in additional orchards and seasons.",
+   "url": "https://doi.org/10.3390/agronomy16232367"
   },
   {
    "key": "doi:10.3390/cosmetics13060331",
@@ -1384,23 +1423,6 @@
    "authors": "Ewa Olchowik-Grabarek, Szymon Sekowski",
    "abstract": "Escherichia coli is a gram-negative bacterium that exists as commensal microorganism and can diversify into pathogenic strains that cause illnesses in humans and animals. Whilst antibiotics are the most commonly used compounds against E.coli , many other compounds, such as polyphenols, demonstrate strong antibacterial activity. In this work, the antibacterial potential of five commercially available plant compounds: chestnut extract, mimosa extract, quebracho extract, ellagic acid and gallic acid against E.coli was investigated. In the studies, standard microbiological tests, including MIC (minimal inhibitory concentration) and MBC (minimum bactericidal concentration), were performed. Also, to better study and explain the antibacterial potential of analyzed compounds against E.coli , additional investigations involving cell membrane fluidity analyses, Zeta potential measurements, and activity against hemolysis induced by E.coli toxins has been conducted. Our results demonstrated that all five compounds have antibacterial activity, but the strongest activity is observed for ellagic acid and chestnut. Investigated compounds possess the potential to modulate E.coli membrane fluidity and to inhibit the sheep erythrocytes hemolysis evoked by E.coli toxin.",
    "url": "https://doi.org/10.1038/s41598-026-79871-7"
-  },
-  {
-   "key": "doi:10.1007/s10266-026-01612-z",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43000481",
-   "doi": "10.1007/s10266-026-01612-z",
-   "pmid": "43000481",
-   "title": "Eco-friendly synthesis of ZnO-PVA nanoparticles using Diospyros kaki fruit extract and its antibacterial and antibiofilm activity against Streptococcus mutans.",
-   "journal": "Odontology : official journal of The Society of the Nippon Dental University",
-   "date": "2026-11-08",
-   "authors": "Venkatesan KB, Pathallapalli A, Packirisamy V, Srinivasan MK.",
-   "abstract": "Dental caries is a major global oral health concern primarily associated with Streptococcus mutans biofilm formation, which exhibits considerable resistance to conventional antimicrobial therapies. This study aimed to synthesize and evaluate green-fabricated zinc oxide-polyvinyl alcohol nanoparticles (ZnO-PVA NPs) mediated by Diospyros kaki fruit extract for antibacterial and antibiofilm activity against S. mutans. ZnO-PVA NPs were synthesized using an aqueous fruit extract of D. kaki. Phytochemicals, including polyphenols and flavonoids, have been reported in D. kaki extracts and may contribute to the reduction and stabilization processes during nanoparticle synthesis. The synthesized NPs were characterized using UV-visible spectroscopy, Fourier-transform infrared spectroscopy (FTIR), X-ray diffraction (XRD), scanning electron microscopy (SEM), energy-dispersive X-ray (EDX) spectroscopy, dynamic light scattering (DLS), and zeta potential analysis. Antibacterial efficacy was evaluated by determining the minimum inhibitory concentration (MIC), while antibiofilm potential was assessed using confocal laser scanning microscopy (CLSM). Characterization analyses confirmed the successful synthesis of crystalline ZnO NPs dispersed within an amorphous PVA matrix. The NPs exhibited an average hydrodynamic size of 169.41 nm and a zeta potential of - 31.03 mV, indicating high colloidal stability. Antibacterial evaluation demonstrated dose-dependent inhibition of S. mutans, with an MIC value of 31.25 µg/mL. CLSM analysis further revealed substantial disruption of mature biofilms, confirming both antibacterial and antibiofilm properties. D. kaki-mediated ZnO-PVA NPs exhibited antibacterial and antibiofilm activity against S. mutans in vitro. Further mechanistic investigations and cyt…",
-   "url": "https://doi.org/10.1007/s10266-026-01612-z"
   }
  ]
 }
