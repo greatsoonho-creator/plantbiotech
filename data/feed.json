@@ -1,18 +1,101 @@
 {
- "generated_at": "2026-11-30T20:33:16.237Z",
+ "generated_at": "2026-12-01T20:34:01.151Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 83,
+ "count": 86,
  "errors": [
-  "semanticscholar:hardy-kiwi: HTTP 429",
-  "semanticscholar:oak: HTTP 429",
-  "semanticscholar:pine: HTTP 429",
-  "semanticscholar:forest-genomics: HTTP 429"
+  "semanticscholar:chestnut: HTTP 429",
+  "semanticscholar:jujube: HTTP 429"
  ],
  "items": [
+  {
+   "key": "doi:10.1016/j.indcrop.2026.124725",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "7042ef672e0074aad42656aebffc03775e9ba568",
+   "doi": "10.1016/j.indcrop.2026.124725",
+   "pmid": "",
+   "title": "Persimmon polysaccharide alleviates DSS-induced colitis in mice by restoring gut microbiota homeostasis and intestinal barrier function",
+   "journal": "Industrial crops and products (Print)",
+   "date": "2026-12-01",
+   "authors": "W. Han, Meng Li, Yi-Jun Wang, Rong-Lin Guo, Hua-Wei Li, Man Gong",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.indcrop.2026.124725"
+  },
+  {
+   "key": "doi:10.1016/j.jxh.2026.100022",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "483f09ec5883834fd3d176069a810f4393362fa7",
+   "doi": "10.1016/j.jxh.2026.100022",
+   "pmid": "",
+   "title": "Investigate the impact of potassium carbonate and sodium bicarbonate as a novel technique on the quality, shelf life, and elimination of astringency of ‘Costata’ persimmon fruits (Diospyros kaki Thunb.)",
+   "journal": "Journal of Experimental Horticulture",
+   "date": "2026-12-01",
+   "authors": "Galal I. Eliwa, M. Aboryia, S. A. Elhendawy",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jxh.2026.100022"
+  },
+  {
+   "key": "doi:10.1016/j.afres.2026.102822",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "234e9b5db91219038b246238cf2805d02ee6866d",
+   "doi": "10.1016/j.afres.2026.102822",
+   "pmid": "",
+   "title": "Functionalization of persimmon fruit leathers with garlic (Allium sativum) paste: Effects on physicochemical quality, oxidative and microbial stability, and antidiabetic potential",
+   "journal": "Applied Food Research",
+   "date": "2026-12-01",
+   "authors": "Freeha, Muhammad Muzamil, S. Shakoor, Noor-ul-Huda, Muhammad Kashif Iqbal Khan, Muhammad Asif",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.afres.2026.102822"
+  },
+  {
+   "key": "doi:10.21273/hortsci19706-26",
+   "groups": [
+    "raspberry"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "1607732cf98209b16e94a9454283d025427a87b5",
+   "doi": "10.21273/hortsci19706-26",
+   "pmid": "",
+   "title": "Shade Cloth and Overhead Cooling Improve Yield and Fruit Quality in Red Raspberry Under Heat Stress",
+   "journal": "Hortscience",
+   "date": "2026-12-01",
+   "authors": "G. M. Makonya, S. Kiraga, R. Peters, Srikanth Gorthi, D. Bryla, S. Orr",
+   "abstract": "Heat stress poses an increasing threat to red raspberry ( Rubus idaeus L.) production, with significant economic impacts on yield and fruit quality. While heat mitigation strategies aim to protect fruit from heat injury, their effectiveness and associated tradeoffs require further investigation. This 2-year study conducted in Prosser, WA, USA, evaluated the impact of overhead cooling and shadecloth on heat injury, yield, fruit quality, and photochemical efficiency across four floricane-fruiting genotypes (‘Meeker’, ‘Wakefield’, ‘Cascade Legacy’, and ORUS 4715-2) under field conditions prone to heat stress. Both heat mitigation treatments effectively reduced fruit sunscald and shriveling, leading to greater marketable yields compared with untreated controls. Shadecloth consistently provided the most significant benefits, increasing marketable yield by up to 30%, whereas overhead cooling enhanced marketable yield by approximately 20% and also increased in-field mold incidence in ‘Meeker’ and ORUS 7715-2. Fruit quality responses were largely genotype-dependent and characterized by significant interactions with heat mitigation treatments. ‘Wakefield’ exhibited the highest total soluble solids (TSS) and titratable acidity (TA), whereas ‘Meeker’ maintained the highest sugar-to-acid ratios. Overhead cooling enhanced TSS in certain genotypes, while shadecloth generally reduced pH and preserved TA during warmer harvests. Both mitigation strategies improved photosystem II efficiency, with ‘Cascade Legacy’ and ORUS 4715-2 showing the greatest physiological responsiveness. These findings underscore the critical importance of integrating effective heat mitigation strategies with judicious cultivar selection to sustain red raspberry productivity and fruit quality amid increasing glob…",
+   "url": "https://doi.org/10.21273/hortsci19706-26"
+  },
+  {
+   "key": "doi:10.1016/j.foreco.2026.124297",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "fd9c9dfb6bbb0fb4349f1f40ff53038b87280964",
+   "doi": "10.1016/j.foreco.2026.124297",
+   "pmid": "",
+   "title": "Corrigendum to “Highly informative SNP markers for routine individual identification and certification of forest reproductive material in Quercus ilex and Q. suber and their hybrids” [For. Ecol. Manag. 544 (2023), 121243]",
+   "journal": "Forest Ecology and Management",
+   "date": "2026-12-01",
+   "authors": "Julia Cosín-Roldán, U. López de Heredia, Álvaro Soto",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.foreco.2026.124297"
+  },
   {
    "key": "doi:10.1007/s00604-026-08551-0",
    "groups": [
@@ -46,6 +129,23 @@
    "authors": "Jaeeun Jung, Eun-Gyeong Kim, Eun-Hee Han, Seok-Min Lee, Taeyeup Kim, Hye-Jung Hwang",
    "abstract": "",
    "url": "https://doi.org/10.3746/jkfn.2026.55.11.997"
+  },
+  {
+   "key": "doi:10.1016/j.ijpharm.2026.127732",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43110276",
+   "doi": "10.1016/j.ijpharm.2026.127732",
+   "pmid": "43110276",
+   "title": "Antioxidant-loaded fibroin patches for enhanced wound healing.",
+   "journal": "",
+   "date": "2026-11-28",
+   "authors": "Rossi M, Navacchia ML, Cristina CD, Sotgiu G, Aluigi A, Corazza E, Zamboni R, Posati T, Blasi P.",
+   "abstract": "Chronic wounds are defined by their inability to heal and represent a significant global socio-economic burden, highlighting the need for novel timely and effective treatments. This study presents silk fibroin (SF)-based films as skin patches, enriched with antioxidants (phytocomplexes) extracted from agri-food by-products, namely litchi, feijoa, and horse chestnut peels, via eco-friendly processes. All extracts exhibited radical scavenging activity, with distinct effects on human fibroblast proliferation and migration. Litchi and feijoa reduced cell doubling time, whereas horse chestnut and litchi enhanced in vitro wound closure. The combination of these extracts with SF resulted in transparent patches, enabling visual monitoring of the wound area, and influenced their mass loss behavior under proteolytic conditions. Compared to pristine SF patches, litchi and horse chestnut containing patches enhanced the cellular metabolic activity, while patches loaded with the feijoa extract significantly improved the cytoskeleton organization of WS1 fibroblasts. These findings highlight the potential of SF based patches incorporating natural extracts for wound care, combining material functionality with attention to sustainability.",
+   "url": "https://doi.org/10.1016/j.ijpharm.2026.127732"
   },
   {
    "key": "doi:10.1007/s13399-026-07359-5",
@@ -92,28 +192,11 @@
    "doi": "10.1002/ece3.74769",
    "pmid": "43101864",
    "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays (&lt;i&gt;Cyanocitta cristata&lt;/i&gt;).",
-   "journal": "Ecology and Evolution",
+   "journal": "",
    "date": "2026-11-26",
    "authors": "Wright JR, Tonra CM, Wilson CC, Matthews SN.",
    "abstract": "Scatter-hoarding by rodents and birds is a key seed dispersal mutualism shaping forest ecosystems dominated by oaks (genus Quercus ) in eastern North America. Two processes of forest change, the ongoing decline of oak and the anticipated reintroduction of American chestnut ( Castanea dentata ; hereafter chestnut), are likely to be strongly influenced by the caching behavior of scatter-hoarding species. One of the most important long-distance dispersers of acorns and chestnuts in eastern North America is the Blue Jay ( Cyanocitta cristata ; hereafter jays). In this study, we assess the seed dispersal effectiveness of jays for chestnut and two species of oak common to the central Appalachians, white oak ( Quercus alba ) and black oak ( Quercus velutina ). We use radio telemetry of tagged seeds to track the initial fate of seeds taken by jays, and to locate cache sites. By planting seeds at cache sites and paired random locations we determine cache site habitat preferences of jays, and track the pilferage rates, germination, stem emergence, and seedling growth of planted seeds. Jays preferred to cache in shrubby early-successional habitat, and cached the three seed species at similar rates (~35%). Dispersal effectiveness was strongly limited by pilferage rates (> 80%), and first-year seedling survival of cached seeds was 2.6% for white oaks, 3.8% for black oaks, and 6.2% for chestnuts. Seed shadows of jay-dispersed seeds did not differ between the tree species, and most cache sites were located within 150 m of the origin sites (max dispersal distance = 460 m). We found some marginal support for the directed dispersal hypothesis, as stem emergence for both oak species was greater at cache sites than random sites. Overall, our results support the idea that jay scatter-hoardi…",
    "url": "https://doi.org/10.1002/ece3.74769"
-  },
-  {
-   "key": "doi:10.1186/s42483-026-00476-z",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "6004a92e3c25638b1789e476ae3af0108f63df8d",
-   "doi": "10.1186/s42483-026-00476-z",
-   "pmid": "",
-   "title": "A BrlA-independent regulatory axis mediated by CpflbC coordinates growth, sporulation, and pathogenicity in Cryphonectria parasitica",
-   "journal": "Phytopathology Research",
-   "date": "2026-11-26",
-   "authors": "Wei-Ye Qin, Xiao-Ling Ma, Zi-Qi Zhao, Jin-Zi Wang, Tao Huang, Feng-Hao Xu",
-   "abstract": "Asexual reproduction is a vital survival strategy for pathogenic fungi, enabling rapid dissemination, and host colonization. Among the regulatory elements governing these processes, C2H2 zinc finger proteins have emerged as key transcriptional modulators coordinating fungal development and stress adaptation. In this study, we demonstrate that the C2H2 zinc finger transcription factor CpflbC serves as a master regulator of both asexual differentiation and pathogenicity in the chestnut blight fungus Cryphonectria parasitica through integrated genetic methods and transcriptomic analysis. Specifically, targeted deletion of CpflbC caused marked phenotypic defects: a 53% reduction in conidial yield, delayed spore germination (46% longer median germination time), and impaired pathogenicity (53% smaller cankers than wild-type). Moreover, the ΔCpflbC mutant exhibited altered colonial morphology, reduced growth rate, and increased sensitivity to oxidative and cell wall stresses. The transcriptomic profiling of the ΔCpflbC mutant obtained 3794 differentially expressed genes compared with EP155, with enrichment in oxidoreductase activity, membrane transport, and DNA replication pathways. Importantly, our results proved that CpflbC can regulate the expression of key developmental regulators CpabaA directly, thereby establishing a BrlA-independent regulatory hub. Further gene function studies showed that the expression level change of either CpabaA or CpwetA recapitulated the sporulation defects and pathogenicity attenuation observed in CpflbC deletion strains, confirming their position as the downstream effectors of CpflbC. In brief, these collective findings suggest that CpflbC is an integrative hub that synchronizes developmental programs with environmental stress responses in C. …",
-   "url": "https://doi.org/10.1186/s42483-026-00476-z"
   },
   {
    "key": "doi:10.1039/d6ra07330a",
@@ -126,7 +209,7 @@
    "doi": "10.1039/d6ra07330a",
    "pmid": "43101629",
    "title": "Biosynthesized jujube mediated trimetallic (Ag-Zn-Mn) nanoparticles supported on graphene oxide: new tyrosinase inhibitors with environmental remediation applications.",
-   "journal": "RSC Advances",
+   "journal": "",
    "date": "2026-11-26",
    "authors": "Shah Z, Hafsa H, Khan M, Shah L, Ali W, Ali B, Matinise N, Shaheen K.",
    "abstract": "A novel green and eco-friendly procedure for the synthesis of Ziziphus mauritiana Lam. based trimetallic silver-zinc-manganese supported on graphene oxide (ZML-AZM@GO) nanoparticles (NPs) has been developed. The study focuses on the successful use of the stem extract of ZML as a natural reducing and stabilizing agent. The synthesis of the NPs has been confirmed with the help of various analytical techniques like UV-vis spectroscopy, FTIR, XRD, EDX, TGA, and SEM analysis. These techniques successfully revealed that a homogeneous combination of crystallite Ag, ZnO, and MnO, NPs has been produced over the partly exfoliated structure of GO. TGA illustrated improved thermal stability whereas SEM images showed that the amount of GO makes the nano-sheets uniform porous structures with less aggregation. The ZML-AZM@GO, NPs illustrated satisfactory catalytic activity in the reduction of risky nitro-aromatic pollutants like 2-nitrophenol, 4-nitrophenol, 4-nitroaniline, picric acid, and 2,4-dinitrophenyhydrazone, showing reduction effectiveness of around 99 percent within just a few minutes after the addition of NaBH 4 . Also, the NPs exhibited excellent catalytic action during the breakdown of many organic dyes like methylene blue, methyl orange, rhodamine B, crystal violet, brilliant green, eosin Y, and indigo carmine, showing degradation efficiency ranged from (97-98) percent. The NPs were shown to work efficiently against a mixture of organic pollutants. Also, besides its catalytic property, the biosynthesized NPs have shown a remarkable in vitro inhibitory effect against both human and fungal tyrosinase with no toxicity, confirming its applicable biopharmaceutical properties. High multifunctional activity is displayed with the contribution of effective linking of Ag-Zn-Mn-NPs…",
@@ -150,6 +233,23 @@
    "url": "https://doi.org/10.1016/j.molp.2026.11.011"
   },
   {
+   "key": "doi:10.1186/s42483-026-00476-z",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "6004a92e3c25638b1789e476ae3af0108f63df8d",
+   "doi": "10.1186/s42483-026-00476-z",
+   "pmid": "",
+   "title": "A BrlA-independent regulatory axis mediated by CpflbC coordinates growth, sporulation, and pathogenicity in Cryphonectria parasitica",
+   "journal": "Phytopathology Research",
+   "date": "2026-11-26",
+   "authors": "Wei-Ye Qin, Xiao-Ling Ma, Zi-Qi Zhao, Jin-Zi Wang, Tao Huang, Feng-Hao Xu",
+   "abstract": "Asexual reproduction is a vital survival strategy for pathogenic fungi, enabling rapid dissemination, and host colonization. Among the regulatory elements governing these processes, C2H2 zinc finger proteins have emerged as key transcriptional modulators coordinating fungal development and stress adaptation. In this study, we demonstrate that the C2H2 zinc finger transcription factor CpflbC serves as a master regulator of both asexual differentiation and pathogenicity in the chestnut blight fungus Cryphonectria parasitica through integrated genetic methods and transcriptomic analysis. Specifically, targeted deletion of CpflbC caused marked phenotypic defects: a 53% reduction in conidial yield, delayed spore germination (46% longer median germination time), and impaired pathogenicity (53% smaller cankers than wild-type). Moreover, the ΔCpflbC mutant exhibited altered colonial morphology, reduced growth rate, and increased sensitivity to oxidative and cell wall stresses. The transcriptomic profiling of the ΔCpflbC mutant obtained 3794 differentially expressed genes compared with EP155, with enrichment in oxidoreductase activity, membrane transport, and DNA replication pathways. Importantly, our results proved that CpflbC can regulate the expression of key developmental regulators CpabaA directly, thereby establishing a BrlA-independent regulatory hub. Further gene function studies showed that the expression level change of either CpabaA or CpwetA recapitulated the sporulation defects and pathogenicity attenuation observed in CpflbC deletion strains, confirming their position as the downstream effectors of CpflbC. In brief, these collective findings suggest that CpflbC is an integrative hub that synchronizes developmental programs with environmental stress responses in C. …",
+   "url": "https://doi.org/10.1186/s42483-026-00476-z"
+  },
+  {
    "key": "t:from selection to seedlings tracking the fate of chestnuts and acorns cached by blue jays cyanocitta cristata",
    "groups": [
     "chestnut"
@@ -165,23 +265,6 @@
    "authors": "Wright J, Tonra C, Wilson C, Matthews S.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811752/?tool=EBI"
-  },
-  {
-   "key": "doi:10.3390/methane5040041",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "2a6de4907fad001bcb75033530e8df852bc80ff6",
-   "doi": "10.3390/methane5040041",
-   "pmid": "",
-   "title": "Low-Dose Tannin Supplementation in Grazing Cow–Calf Pairs: Methane Emissions, Nitrogen Status, and Performance",
-   "journal": "Methane",
-   "date": "2026-11-25",
-   "authors": "Horacio P. Blanchard, B. I. Muzzo, N. Dilorenzo, S. Lagrange, Xin Dai, C. Cabral",
-   "abstract": "Declining forage quality may constrain nutrient supply and increase enteric methane (CH4) emissions in grazing cow–calf systems. Over 2 yr, 24 Angus cow–calf pairs/yr grazed smooth bromegrass and received 1 kg/cow/day dried distiller’s grains with solubles (Control) or the same supplement plus 65 g/cow/d of a quebracho–chestnut tannin extract blend (TT; 3 paddocks/treatment). Following baseline, cattle grazed three 14 d periods as forage quality declined. Treatment did not affect standing herbage biomass, urinary or fecal N responses, or cow–calf performance (p > 0.05). Blood urea nitrogen and fecal ADF showed treatment × period interactions (p 0.05), although both declined across periods (p 0.05). These differences warrant further evaluation across broader inclusion rates and greater paddock replication to assess potential gains in nutrient use and environmental efficiency in cow–calf systems grazing progressively nutrient-limited grass monocultures.",
-   "url": "https://doi.org/10.3390/methane5040041"
   },
   {
    "key": "doi:10.3390/foods15234236",
@@ -218,21 +301,21 @@
    "url": "https://doi.org/10.3389/fpls.2026.1984287"
   },
   {
-   "key": "doi:10.1007/s11627-026-10723-9",
+   "key": "doi:10.3390/methane5040041",
    "groups": [
     "chestnut"
    ],
    "cat": "genome",
    "source": "semanticscholar",
-   "id": "3d2f9cac3328a8767019c24ac42c71b333ccdf67",
-   "doi": "10.1007/s11627-026-10723-9",
+   "id": "2a6de4907fad001bcb75033530e8df852bc80ff6",
+   "doi": "10.3390/methane5040041",
    "pmid": "",
-   "title": "Evaluation of Rhododendron luteum sweet-based carbon dots and sucrose doses on chestnut micropropagation using machine learning and molecular docking analysis",
-   "journal": "Plant",
-   "date": "2026-11-24",
-   "authors": "B. Akyüz, I. H. Hatipoglu, Ayşe Akyüz, E. C. Aytar, Abidin Gümrükçüoğlu, E. I. Torunoğlu",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s11627-026-10723-9"
+   "title": "Low-Dose Tannin Supplementation in Grazing Cow–Calf Pairs: Methane Emissions, Nitrogen Status, and Performance",
+   "journal": "Methane",
+   "date": "2026-11-25",
+   "authors": "Horacio P. Blanchard, B. I. Muzzo, N. Dilorenzo, S. Lagrange, Xin Dai, C. Cabral",
+   "abstract": "Declining forage quality may constrain nutrient supply and increase enteric methane (CH4) emissions in grazing cow–calf systems. Over 2 yr, 24 Angus cow–calf pairs/yr grazed smooth bromegrass and received 1 kg/cow/day dried distiller’s grains with solubles (Control) or the same supplement plus 65 g/cow/d of a quebracho–chestnut tannin extract blend (TT; 3 paddocks/treatment). Following baseline, cattle grazed three 14 d periods as forage quality declined. Treatment did not affect standing herbage biomass, urinary or fecal N responses, or cow–calf performance (p > 0.05). Blood urea nitrogen and fecal ADF showed treatment × period interactions (p 0.05), although both declined across periods (p 0.05). These differences warrant further evaluation across broader inclusion rates and greater paddock replication to assess potential gains in nutrient use and environmental efficiency in cow–calf systems grazing progressively nutrient-limited grass monocultures.",
+   "url": "https://doi.org/10.3390/methane5040041"
   },
   {
    "key": "doi:10.21203/rs.3.rs-11829839/v1",
@@ -269,6 +352,23 @@
    "url": "https://doi.org/10.11646/zootaxa.5909.5.4"
   },
   {
+   "key": "doi:10.1007/s11627-026-10723-9",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "3d2f9cac3328a8767019c24ac42c71b333ccdf67",
+   "doi": "10.1007/s11627-026-10723-9",
+   "pmid": "",
+   "title": "Evaluation of Rhododendron luteum sweet-based carbon dots and sucrose doses on chestnut micropropagation using machine learning and molecular docking analysis",
+   "journal": "Plant",
+   "date": "2026-11-24",
+   "authors": "B. Akyüz, I. H. Hatipoglu, Ayşe Akyüz, E. C. Aytar, Abidin Gümrükçüoğlu, E. I. Torunoğlu",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11627-026-10723-9"
+  },
+  {
    "key": "doi:10.1016/j.plaphy.2026.112006",
    "groups": [
     "chestnut"
@@ -279,7 +379,7 @@
    "doi": "10.1016/j.plaphy.2026.112006",
    "pmid": "43084882",
    "title": "Physiological and transcriptomic profiling identifies CmbZIP53 as a candidate regulator of desiccation sensitivity in recalcitrant Castanea mollissima seeds.",
-   "journal": "Plant physiology and biochemistry : PPB",
+   "journal": "",
    "date": "2026-11-23",
    "authors": "Cheng Y, Wang D, Jiang Y, Guan Y, Li L, Xian Y, Quan M, Han B.",
    "abstract": "Recalcitrant seeds are highly sensitive to desiccation, which limits long-term germplasm conservation, yet the underlying molecular mechanisms remain poorly understood. In this study, we combined physiological profiling with transcriptomic analysis across a desiccation gradient to identify potential regulatory determinants in recalcitrant Castanea mollissima Blume (Chinese chestnut) seeds. Progressive dehydration induced volume contraction and a sharp 68.29% reduction in seed germination at the 10% moisture content (MC) stage. Mild dehydration (30% MC) elevated abscisic acid (ABA) and proline (Pro) contents by 39.4% and 91.9%, respectively, initiating defense responses. Severe dehydration (10% MC) further increased ABA and Pro to 184.4% and 133.4%, accompanied by a 133.5% rise in malondialdehyde, indicating extensive oxidative damage and collapse of cellular integrity. K-means clustering partitioned the transcriptome into four clusters, among which Cluster 4 was most significantly associated with physiological traits. Integrated weighted gene co-expression network analysis and Pearson correlation analyses identified CmbZIP53 as a candidate regulator whose expression mirrored proline levels and whose promoter featured several ABA-responsive elements. Functional assays using Arabidopsis thaliana AtbZIP53 T-DNA mutants, a homolog of chestnut CmbZIP53, showed impaired seed germination under dehydration stress, while heterologous expression of CmbZIP53 partially rescued the germination phenotype of the atbzip53-1 mutant. Overall, this study provides functional evidence for the involvement of CmbZIP53 in desiccation responses and offers new insights into the molecular regulation of desiccation sensitivity in recalcitrant seeds, with potential implications for germplasm conser…",
@@ -301,6 +401,57 @@
    "authors": "Yejin Seo, Van-Long Truong, Hye-Jeong Jeong, J. Lee, Youjin Park, Da-Sol Jeong",
    "abstract": "Chronic alcohol consumption disrupts ethanol metabolism and promotes oxidative stress and hepatocyte apoptosis, contributing to alcohol-related liver injury. Pear (Pyrus pyrifolia) by-products contain various bioactive compounds, but their protective effects against ethanol-induced liver injury remain unclear. In this study, we investigated the hepatoprotective effects of pear by-product extract using ethanol-treated HepG2 cells and mice subjected to repeated ethanol exposure. In HepG2 cells, pear by-product extract increased the expression of alcohol dehydrogenase 1 (ADH1) and aldehyde dehydrogenase 2 (ALDH2). Pear by-product extract also increased the expression of Nrf2, HO-1, and CAT and decreased Keap1 expression. In addition, the cleaved caspase-3/pro-caspase-3 and Bax/Bcl-2 ratios were reduced following treatment with pear by-product extract. In mice subjected to repeated ethanol exposure, pear by-product extract reduced serum ALT and AST activities. Hepatic ADH and ALDH activities, as well as ADH1 and ALDH2 expression, were increased, whereas cytochrome P450 2E1 (CYP2E1) expression was decreased. Pear by-product extract also increased hepatic CAT activity and altered the expression of Nrf2, Keap1, HO-1, CAT, and GPx4, together with a reduction in the Bax/Bcl-2 ratio. Collectively, these findings suggest that pear by-product extract attenuates ethanol-induced liver injury in association with changes in ethanol metabolism, antioxidant defense, and apoptosis. These results provide a basis for further investigation of pear by-product extract as a potential food-derived material for protecting against ethanol-associated liver injury.",
    "url": "https://doi.org/10.3390/molecules31234259"
+  },
+  {
+   "key": "doi:10.3390/agronomy16232367",
+   "groups": [
+    "hardy-kiwi"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "feac0405e94a10d47a570a76a616f3f16cadd7b0",
+   "doi": "10.3390/agronomy16232367",
+   "pmid": "",
+   "title": "Development and Evaluation of Growth-Stage-Specific Leaf Nutrient Norms for Hardy Kiwifruit (Actinidia arguta) Using DRIS and CND",
+   "journal": "Agronomy",
+   "date": "2026-11-23",
+   "authors": "Hui-Won Yoo, Soon-Ho Kwon, Hye-Soo Jung, Chul-Woo Kim, Soo Jae Kim, E. Cheong",
+   "abstract": "Leaf analysis is widely used to guide fertilization in fruit crops, but balance-based diagnostic norms for interpreting leaf nutrient concentrations have not been established for hardy kiwifruit (Actinidia arguta). This study tested whether optimal leaf nutrient concentrations differ between flowering and fruit enlargement, whether the Diagnosis and Recommendation Integrated System (DRIS) and Compositional Nutrient Diagnosis (CND) yield consistent diagnoses, and whether interannual variation affects diagnostic performance. Leaf nutrient and yield data were collected at flowering and fruit enlargement over three years from four cultivars in commercial orchards in Wonju, Korea, and norms, optimal concentrations, and sufficiency ranges were derived from high-yielding observations within each cultivar. Optimal concentrations differed between growth stages, particularly for Ca and Mg, and K optima were lower than previously reported for Actinidia. DRIS and CND showed similar apparent discrimination between high- and lower-yield observations (AUC, 0.68–0.81), which decreased to 0.64–0.77 in leave-one-orchard-out cross-validation. Beyond orchard differences, year explained 24% and 10% of the variation in leaf composition at flowering and fruit enlargement, respectively, with larger year effects for several micronutrients at flowering. These provisional norms provide a stage-specific basis for leaf nutrient diagnosis in hardy kiwifruit, pending independent validation in additional orchards and seasons.",
+   "url": "https://doi.org/10.3390/agronomy16232367"
+  },
+  {
+   "key": "doi:10.3389/fpls.2026.1991246",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "ac31e1dda367f1785ce7baa442fde1fa7bc1a2f3",
+   "doi": "10.3389/fpls.2026.1991246",
+   "pmid": "",
+   "title": "Anatomical, physiological, and metabolic trait adjustments in tea leaves under different intercropping systems: implications for ecological tea garden management",
+   "journal": "Frontiers in Plant Science",
+   "date": "2026-11-23",
+   "authors": "Zhao-Cheng Wang, Zhi-Peng Li, Ai-Min Wu, F. U. Haider, Hui-Hao Jin, Ye Qian",
+   "abstract": "Intercropping is widely used to promote sustainable tea cultivation, but how different companion-tree configurations are associated with tea leaf functional traits remains insufficiently understood. This study compared leaf trait responses across four tea-based intercropping systems. A replicated field experiment was conducted in a tea plantation in Zhejiang, China, comparing tea monoculture (CK), tea–persimmon (T+P), tea–pecan (T+H), and tea–persimmon–pecan (T+P+H), with three replicate plots per treatment. Leaf anatomical traits, stomatal density and dimensions, soluble protein, soluble sugars, starch, antioxidant-related indicators, and photosynthetic pigments were measured. Principal component analysis (PCA) was used to summarize multivariate trait variation. Intercropping generally reduced epidermal and mesophyll thickness. Relative to CK, T+P had 50.2% lower stomatal density but 32.8% longer and 35.7% wider stomata. It was also associated with 15.1%, 30.1%, and 17.4% higher soluble protein, soluble sugar, and starch concentrations, respectively, 79.6% higher total chlorophyll, and 12.1% lower malondialdehyde (MDA). In contrast, T+P+H showed the greatest mesophyll thinning and the highest MDA concentration. The first two PCA axes explained 55.77% of total trait variation and indicated clear multivariate differentiation between T+P and CK. These findings indicate that tea-based intercropping configurations are associated with coordinated changes in leaf anatomy, stomatal morphology, metabolism, oxidative status, and pigment profiles. Under the conditions examined, T+P showed the most balanced integrated leaf-trait profile, suggesting its potential for ecological tea-garden management. However, light environment, gas exchange, resource competition, yield, and process…",
+   "url": "https://doi.org/10.3389/fpls.2026.1991246"
+  },
+  {
+   "key": "doi:10.3390/cosmetics13060331",
+   "groups": [
+    "pine"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "c7b80bcd7d13680a0436515c868ba355c0f6a471",
+   "doi": "10.3390/cosmetics13060331",
+   "pmid": "",
+   "title": "Transcriptomic Effects of Pinus densiflora Needle Extract on Human Hair Follicle Dermal Papilla Cells: Estrogen- and Sterol-Related Signaling",
+   "journal": "Cosmetics",
+   "date": "2026-11-23",
+   "authors": "Hisako Iwahashi Ogawa, Aprill Kee Oliva Mizushima, F. Ferdousi, M. Nakajima, H. Isoda",
+   "abstract": "Pinus densiflora needle extract (PN) contains multiple constituents and has previously shown biological activities relevant to stress- and hormone-associated signaling; however, its molecular effects in human hair follicle dermal papilla cells (HFDPCs) remain incompletely understood. This study investigated PN-induced transcriptional responses in HFDPCs, with particular focus on follicle-related, estrogen-related, and sterol biosynthesis-associated pathways. Cell viability and the expression of ALPL, CTNNB1, and FGF1 were evaluated following treatment with PN and selected PN-derived components, while ESR1 expression was examined separately following PN treatment. Whole-genome microarray analysis was combined with pathway, protein–protein interaction, and gene set enrichment analyses, together with molecular docking targeting estrogen receptor alpha (ERα). PN did not markedly reduce HFDPC viability and significantly increased ALPL, CTNNB1, and FGF1 expression. Several PN-derived components partially reproduced these responses, whereas a five-compound mixture reproduced a broader range of the extract-associated gene expression changes. Transcriptomic analyses identified pathways related to growth regulation, Wnt, estrogen signaling, and steroid biosynthesis. Gene set enrichment analysis further identified significant enrichment of steroid biosynthesis accompanied by coordinated changes in sterol biosynthesis-related genes. PN treatment also significantly increased ESR1 expression as determined by RT-qPCR. PN-derived compounds showed weaker predicted ERα binding than 17β-estradiol, providing no evidence for strong direct interaction with ERα. Overall, PN induced coordinated transcriptional changes involving follicle-relevant, estrogen-related, and sterol biosynthesis-relat…",
+   "url": "https://doi.org/10.3390/cosmetics13060331"
   },
   {
    "key": "doi:10.3390/foods15234199",
@@ -354,57 +505,6 @@
    "url": "https://doi.org/10.7161/omuanajas.1971226"
   },
   {
-   "key": "doi:10.3389/fpls.2026.1991246",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "ac31e1dda367f1785ce7baa442fde1fa7bc1a2f3",
-   "doi": "10.3389/fpls.2026.1991246",
-   "pmid": "",
-   "title": "Anatomical, physiological, and metabolic trait adjustments in tea leaves under different intercropping systems: implications for ecological tea garden management",
-   "journal": "Frontiers in Plant Science",
-   "date": "2026-11-23",
-   "authors": "Zhao-Cheng Wang, Zhi-Peng Li, Ai-Min Wu, F. U. Haider, Hui-Hao Jin, Ye Qian",
-   "abstract": "Intercropping is widely used to promote sustainable tea cultivation, but how different companion-tree configurations are associated with tea leaf functional traits remains insufficiently understood. This study compared leaf trait responses across four tea-based intercropping systems. A replicated field experiment was conducted in a tea plantation in Zhejiang, China, comparing tea monoculture (CK), tea–persimmon (T+P), tea–pecan (T+H), and tea–persimmon–pecan (T+P+H), with three replicate plots per treatment. Leaf anatomical traits, stomatal density and dimensions, soluble protein, soluble sugars, starch, antioxidant-related indicators, and photosynthetic pigments were measured. Principal component analysis (PCA) was used to summarize multivariate trait variation. Intercropping generally reduced epidermal and mesophyll thickness. Relative to CK, T+P had 50.2% lower stomatal density but 32.8% longer and 35.7% wider stomata. It was also associated with 15.1%, 30.1%, and 17.4% higher soluble protein, soluble sugar, and starch concentrations, respectively, 79.6% higher total chlorophyll, and 12.1% lower malondialdehyde (MDA). In contrast, T+P+H showed the greatest mesophyll thinning and the highest MDA concentration. The first two PCA axes explained 55.77% of total trait variation and indicated clear multivariate differentiation between T+P and CK. These findings indicate that tea-based intercropping configurations are associated with coordinated changes in leaf anatomy, stomatal morphology, metabolism, oxidative status, and pigment profiles. Under the conditions examined, T+P showed the most balanced integrated leaf-trait profile, suggesting its potential for ecological tea-garden management. However, light environment, gas exchange, resource competition, yield, and process…",
-   "url": "https://doi.org/10.3389/fpls.2026.1991246"
-  },
-  {
-   "key": "doi:10.3390/agronomy16232367",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "feac0405e94a10d47a570a76a616f3f16cadd7b0",
-   "doi": "10.3390/agronomy16232367",
-   "pmid": "",
-   "title": "Development and Evaluation of Growth-Stage-Specific Leaf Nutrient Norms for Hardy Kiwifruit (Actinidia arguta) Using DRIS and CND",
-   "journal": "Agronomy",
-   "date": "2026-11-23",
-   "authors": "Hui-Won Yoo, Soon-Ho Kwon, Hye-Soo Jung, Chul-Woo Kim, Soo Jae Kim, E. Cheong",
-   "abstract": "Leaf analysis is widely used to guide fertilization in fruit crops, but balance-based diagnostic norms for interpreting leaf nutrient concentrations have not been established for hardy kiwifruit (Actinidia arguta). This study tested whether optimal leaf nutrient concentrations differ between flowering and fruit enlargement, whether the Diagnosis and Recommendation Integrated System (DRIS) and Compositional Nutrient Diagnosis (CND) yield consistent diagnoses, and whether interannual variation affects diagnostic performance. Leaf nutrient and yield data were collected at flowering and fruit enlargement over three years from four cultivars in commercial orchards in Wonju, Korea, and norms, optimal concentrations, and sufficiency ranges were derived from high-yielding observations within each cultivar. Optimal concentrations differed between growth stages, particularly for Ca and Mg, and K optima were lower than previously reported for Actinidia. DRIS and CND showed similar apparent discrimination between high- and lower-yield observations (AUC, 0.68–0.81), which decreased to 0.64–0.77 in leave-one-orchard-out cross-validation. Beyond orchard differences, year explained 24% and 10% of the variation in leaf composition at flowering and fruit enlargement, respectively, with larger year effects for several micronutrients at flowering. These provisional norms provide a stage-specific basis for leaf nutrient diagnosis in hardy kiwifruit, pending independent validation in additional orchards and seasons.",
-   "url": "https://doi.org/10.3390/agronomy16232367"
-  },
-  {
-   "key": "doi:10.3390/cosmetics13060331",
-   "groups": [
-    "pine"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "c7b80bcd7d13680a0436515c868ba355c0f6a471",
-   "doi": "10.3390/cosmetics13060331",
-   "pmid": "",
-   "title": "Transcriptomic Effects of Pinus densiflora Needle Extract on Human Hair Follicle Dermal Papilla Cells: Estrogen- and Sterol-Related Signaling",
-   "journal": "Cosmetics",
-   "date": "2026-11-23",
-   "authors": "Hisako Iwahashi Ogawa, Aprill Kee Oliva Mizushima, F. Ferdousi, M. Nakajima, H. Isoda",
-   "abstract": "Pinus densiflora needle extract (PN) contains multiple constituents and has previously shown biological activities relevant to stress- and hormone-associated signaling; however, its molecular effects in human hair follicle dermal papilla cells (HFDPCs) remain incompletely understood. This study investigated PN-induced transcriptional responses in HFDPCs, with particular focus on follicle-related, estrogen-related, and sterol biosynthesis-associated pathways. Cell viability and the expression of ALPL, CTNNB1, and FGF1 were evaluated following treatment with PN and selected PN-derived components, while ESR1 expression was examined separately following PN treatment. Whole-genome microarray analysis was combined with pathway, protein–protein interaction, and gene set enrichment analyses, together with molecular docking targeting estrogen receptor alpha (ERα). PN did not markedly reduce HFDPC viability and significantly increased ALPL, CTNNB1, and FGF1 expression. Several PN-derived components partially reproduced these responses, whereas a five-compound mixture reproduced a broader range of the extract-associated gene expression changes. Transcriptomic analyses identified pathways related to growth regulation, Wnt, estrogen signaling, and steroid biosynthesis. Gene set enrichment analysis further identified significant enrichment of steroid biosynthesis accompanied by coordinated changes in sterol biosynthesis-related genes. PN treatment also significantly increased ESR1 expression as determined by RT-qPCR. PN-derived compounds showed weaker predicted ERα binding than 17β-estradiol, providing no evidence for strong direct interaction with ERα. Overall, PN induced coordinated transcriptional changes involving follicle-relevant, estrogen-related, and sterol biosynthesis-relat…",
-   "url": "https://doi.org/10.3390/cosmetics13060331"
-  },
-  {
    "key": "doi:10.1016/j.plaphy.2026.111999",
    "groups": [
     "chestnut"
@@ -439,23 +539,6 @@
    "url": "https://doi.org/10.3390/horticulturae12121457"
   },
   {
-   "key": "doi:10.1007/s11270-026-10159-2",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "0544b9c2c42f0f15e0ad9d971c8c29e9215627b8",
-   "doi": "10.1007/s11270-026-10159-2",
-   "pmid": "",
-   "title": "Removal of Basic Blue 41 Dye onto with Melon Seeds and Chestnut Shells: Isotherm, Kinetics and Thermodynamic Studies",
-   "journal": "Water, Air and Soil Pollution",
-   "date": "2026-11-21",
-   "authors": "Yeliz Ozudogru, Emre Arab",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s11270-026-10159-2"
-  },
-  {
    "key": "doi:10.21203/rs.3.rs-11231979/v1",
    "groups": [
     "jujube"
@@ -471,6 +554,23 @@
    "authors": "Mousavi SH, Jafari S, Hanifehpour S, Moafi HF.",
    "abstract": "Abstract In this work, the raw jujube stone particles (RJSP) and the raw hawthorn stone particles (RHSP) as efficient natural and green adsorbents were used for the adsorption of methylene blue (MB), malachite green (MG), crystal violet (CV), and disperse red 1 (DR1) dyes. The functional groups, morphology, particle size, surface area, and pore size of RJSP and RHSP were determined using FT-IR, BET, FESEM, TEM, and EDX. The green adsorbents RJSP and RHSP showed high efficiency in the adsorption of MB, MG, CV, and DR1 dyes and showed comparable performance to other reported adsorbents. According to the results, the adsorption of MB, MG, CV, and DR1 dyes onto RJSP and RHSP follows the Freundlich isotherm, while the kinetics are well described by the pseudo-second-order model. Also, according to the Langmuir isotherm, RJSP exhibited maximum adsorption capacities (Q m ) of 145, 124, 114, and 98 mg/g for MB, MG, CV, and DR1, respectively, while RHSP showed adsorption capacities of 84, 111, 102, and 94 mg/g. In addition, thermodynamic parameters confirm that the adsorption of MB, MG, CV, and DR1 dyes is exothermic on RJSP and endothermic on RHSP. Finally, the RJSP and RHSP can be used as affordable, environmentally friendly, and effective natural adsorbents for the removal of various industrial dyes.",
    "url": "https://doi.org/10.21203/rs.3.rs-11231979/v1"
+  },
+  {
+   "key": "doi:10.1007/s11270-026-10159-2",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "0544b9c2c42f0f15e0ad9d971c8c29e9215627b8",
+   "doi": "10.1007/s11270-026-10159-2",
+   "pmid": "",
+   "title": "Removal of Basic Blue 41 Dye onto with Melon Seeds and Chestnut Shells: Isotherm, Kinetics and Thermodynamic Studies",
+   "journal": "Water, Air and Soil Pollution",
+   "date": "2026-11-21",
+   "authors": "Yeliz Ozudogru, Emre Arab",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11270-026-10159-2"
   },
   {
    "key": "doi:10.3390/beverages12110141",
@@ -1372,57 +1472,6 @@
    "authors": "Jie Wei, Dong-Xue Chen, Xu-Dan Lu, Yan Sun, Zhi Li, Nan Liu",
    "abstract": "",
    "url": "https://doi.org/10.1080/19476337.2026.2759342"
-  },
-  {
-   "key": "doi:10.21203/rs.3.rs-11366878/v1",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "preprint",
-   "id": "PPR1361718",
-   "doi": "10.21203/rs.3.rs-11366878/v1",
-   "pmid": "",
-   "title": "Transcriptome profiling reveals AGAMOUS-LIKE genes associated with the reprogramming of mature endosperm cell fate in hardy kiwifruit",
-   "journal": "Research Square",
-   "date": "2026-11-09",
-   "authors": "Malec J, Dutkiewicz Z, Trościński JK, Popielarska-Konieczna M, Czernicka M.",
-   "abstract": "Abstract Background Mature endosperm is a highly differentiated storage tissue with limited capacity for developmental reprogramming. Although in vitro culture can induce endosperm dedifferentiation and regeneration in hardy kiwifruit ( Actinidia arguta ), the transcriptional changes associated with this transition remain poorly understood. This study investigated early reprogramming of mature endosperm in two cultivars with contrasting culture responses, focusing on AGAMOUS-LIKE ( AGL ) transcription factors. Methods RNA sequencing was performed on freshly isolated endosperm and explants cultured for 14 days on thidiazuron-containing medium from cultivars 'Bingo' and 'Weiki', with three biological replicates per condition. De novo transcriptome assembly was followed by functional annotation, differential expression analysis and GO and KEGG enrichment analyses. Selected AGL candidates were further characterised using sequence alignment, conserved-domain analysis, maximum-likelihood phylogenetic reconstruction and three-dimensional protein modelling. Results The assembly yielded 149,380 unigenes. Comparisons between cultured and freshly isolated endosperm identified 29,814 differentially expressed genes in 'Bingo' and 35,893 in 'Weiki', with 21,365 shared between the two comparisons. Culture-associated transcriptional changes involved ribosome biogenesis, protein synthesis, cell wall organisation, transport and carbohydrate and lipid metabolism. AP2/EREBP , WRKY and MYB transcription factors exhibited shared induction patterns alongside cultivar-dependent responses in additional regulatory families. Transcripts annotated as AGL15 , AGL61 and AGL62 were up-regulated in both cultivars, whereas additional AGL61 -, AGL62 - and AGL80 -related transcripts displayed distinct ex…",
-   "url": "https://doi.org/10.21203/rs.3.rs-11366878/v1"
-  },
-  {
-   "key": "doi:10.20944/preprints202611.0881.v1",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "preprint",
-   "id": "PPR1362712",
-   "doi": "10.20944/preprints202611.0881.v1",
-   "pmid": "",
-   "title": "Antibacterial Effect of Extracts Rich in Tannins Isolated from Berry Waste Against Pathogens Contaminating Food",
-   "journal": "Preprints.org",
-   "date": "2026-11-09",
-   "authors": "Hejduk A, Piekarska–Radzik L, Sójka M, Klewicki R, Ścieszka S, Klewicka E.",
-   "abstract": "Background: Microbiological contamination of food and the increasing prevalence of antimicrobial resistance have intensified the search for natural alternatives to conventional preservatives. Berry-processing pomace is a rich source of tannins with recognized antimicrobial potential; however, information on the relationship between tannin composition and activity against foodborne pathogens remains limited. Methods and results: Tannin-rich extracts were isolated from pomace obtained after the processing of raspberry and blackberry (Rubus) as well as strawberry and wild strawberry (Fragaria) fruits using acetone extraction followed by purification with Amberlite XAD 1600 N resin and Size Exclusion Chromatography. The composition of the extracts was characterized by HPLC-DAD-MS QExactive and HPLC-FD. Antibacterial activity against 15 foodborne pathogenic strains belonging to the genera Listeria, Escherichia, Salmonella, and Staphylococcus was evaluated using disk diffusion and minimum inhibitory concentration (MIC) assays, while antibiofilm activity was assessed against Listeria innocua. Eight extracts differing in ellagitannin (10-72 g/100 g) and condensed tannin (4-25 g/100 g) contents were evaluated. All extracts exhibited antibacterial activity, and inhibition zones were positively correlated with ellagitannin content and negatively correlated with procyanidin concentration. For most microorganisms, MIC values ranged from 0.391 to 12.5 mg/mL, with no significant differences between Gram-positive and Gram-negative bacteria, whereas the susceptibility of Listeria monocytogenes depended on the strain and extract type. Furthermore, all extracts significantly reduced L. innocua biofilm formation. Conclusions: Tannin-rich extracts recovered from berry-processing by-products…",
-   "url": "https://doi.org/10.20944/preprints202611.0881.v1"
-  },
-  {
-   "key": "doi:10.1038/s41598-026-79871-7",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "2277f430e143fc76b6429f239a4ebc437b1fc6ef",
-   "doi": "10.1038/s41598-026-79871-7",
-   "pmid": "",
-   "title": "Antibacterial properties of commercially available plant extracts containing tannins against Escherichia coli",
-   "journal": "Scientific Reports",
-   "date": "2026-11-09",
-   "authors": "Ewa Olchowik-Grabarek, Szymon Sekowski",
-   "abstract": "Escherichia coli is a gram-negative bacterium that exists as commensal microorganism and can diversify into pathogenic strains that cause illnesses in humans and animals. Whilst antibiotics are the most commonly used compounds against E.coli , many other compounds, such as polyphenols, demonstrate strong antibacterial activity. In this work, the antibacterial potential of five commercially available plant compounds: chestnut extract, mimosa extract, quebracho extract, ellagic acid and gallic acid against E.coli was investigated. In the studies, standard microbiological tests, including MIC (minimal inhibitory concentration) and MBC (minimum bactericidal concentration), were performed. Also, to better study and explain the antibacterial potential of analyzed compounds against E.coli , additional investigations involving cell membrane fluidity analyses, Zeta potential measurements, and activity against hemolysis induced by E.coli toxins has been conducted. Our results demonstrated that all five compounds have antibacterial activity, but the strongest activity is observed for ellagic acid and chestnut. Investigated compounds possess the potential to modulate E.coli membrane fluidity and to inhibit the sheep erythrocytes hemolysis evoked by E.coli toxin.",
-   "url": "https://doi.org/10.1038/s41598-026-79871-7"
   }
  ]
 }
