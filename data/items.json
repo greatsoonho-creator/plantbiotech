@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-03T06:56:03+09:00",
-  "latest_run": "2026-12-03",
+  "generated_at": "2026-12-04T06:52:49+09:00",
+  "latest_run": "2026-12-04",
   "runs": [
+    {
+      "run": "2026-12-04",
+      "at": "2026-12-04T06:52:49+09:00",
+      "count": 9,
+      "note": "논문 7(genome 1·fruit 5·pvp 1)·policy 2. 피드 후보 25건(7일 이내·미수록) 중 7건 채택(밤 키워드 후보 대부분은 가공·재료·기계·무관 매칭으로 제외). 초록 없는 논문 4건(doi.org DNS 차단으로 미보완). 원문 미열람 2건(뉴스 도메인 DNS 차단). pvp 뉴스는 기수록(11/20 품종보호 설명회) 외 신규 없음."
+    },
     {
       "run": "2026-12-03",
       "at": "2026-12-03T06:56:03+09:00",
@@ -354,14 +360,30 @@
       "run": "2026-10-09",
       "count": 11,
       "note": "genome 0건 · fruit 3건 · pvp 1건 · policy 7건"
-    },
-    {
-      "run": "2026-10-09",
-      "count": 49,
-      "note": "첫 수집"
     }
   ],
   "items": [
+    {
+      "id": "20261203-b8351926",
+      "cat": "policy",
+      "title": "국립산림과학원, 산림분야 국제감축실적 신뢰도 제고 방안 학술회의 개최",
+      "title_ko": "국립산림과학원, 한국기후변화학회 국제학술대회서 '산림분야 고품질 ITMOs 확보 방안' 기획세션…디지털 MRV·안전장치 논의",
+      "source": "한국사회복지저널",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3071740",
+      "date": "2026-12-03",
+      "date_key": "2026-12-03",
+      "type": "news",
+      "summary_ko": "파리협정 제6조에 따른 산림분야 국제감축실적(ITMOs)은 측정·보고·검증(MRV)의 정확성과 환경·사회 안전장치 이행이 신뢰도의 관건이다. 국립산림과학원은 12월 3일 열린 2026 한국기후변화학회 국제학술대회에서 '산림분야 고품질 ITMOs 확보 방안' 기획세션을 개최했다. 세션에서는 산림분야 국제감축사업의 고품질 ITMOs 확보 방안, 디지털 MRV 기술 기반 REDD+ ITMOs 환경건전성 제고, REDD+ 안전장치 이행·준수 평가체계, 농림위성 기반 협력국 산림모니터링, 파리협정 제6조 사업 동향과 NDC 활용 방안 등 5개 주제가 발표되었다. 종합토론은 고려대 손요환 교수가 좌장을 맡았고 국립산림과학원, 국가녹색기술연구소, 아시아산림협력기구(AFoCO), 학계 전문가가 디지털 MRV의 현주소와 안전장치 구축 방안을 논의했다. 산림탄소연구센터 김경민 센터장은 위성영상·AI 기반 디지털 기술로 산정 정확도를 높이고 안전장치 이행 평가체계를 구축하겠다고 밝혔다. 기관의 해외 산림탄소 사업 방향을 보여주는 자료로, 원내 탄소·위성 관련 협업 과제 동향 파악에 참고할 수 있다. (원문 미열람)",
+      "tags": [
+        "국립산림과학원",
+        "ITMOs",
+        "REDD+",
+        "MRV",
+        "탄소"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
+    },
     {
       "cat": "policy",
       "title": "산림청, K-임산물 수출 활성화 방안 논의",
@@ -401,6 +423,28 @@
       "date_key": "2026-12-02",
       "collected_at": "2026-12-03",
       "run": "2026-12-03"
+    },
+    {
+      "id": "20261202-efd74112",
+      "cat": "policy",
+      "title": "산림청, 울진·삼척 금강소나무림부터 산림재난 특별관리체계 도입",
+      "title_ko": "산림청 '중요 소나무림 산림재난대응 관리강화 대책' 발표…2027년 울진·삼척 금강소나무림 방어구역 1,200ha 우선 적용",
+      "source": "천지일보",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3454163",
+      "date": "2026-12-02",
+      "date_key": "2026-12-02",
+      "type": "policy",
+      "summary_ko": "소나무재선충병 확산과 대형 산불이 겹치며 보전가치가 높은 소나무림을 재해로부터 지킬 별도 관리체계가 필요해졌다. 산림청은 12월 2일 '중요 소나무림 산림재난대응 관리강화 대책'을 발표하고, 2027년 경북 울진·강원 삼척 금강소나무림에 특별관리모델을 처음 적용하기로 했다. 금강소나무 군락이 있는 핵심구역은 개입을 최소화하면서 정밀 예찰을 하고, 핵심구역 외곽 2km를 방어구역으로 지정해 산불 예방 숲가꾸기와 재선충병 예방 나무주사를 병행하며 드론 정밀 예찰을 강화한다. 2027년에는 재선충병 발생지와 가장 가까운 방어구역 1,200ha를 우선 관리하고, 2028년부터 울진·삼척 나머지 방어구역으로, 2030년까지 전국 중요 소나무림 10곳으로 확대한다. 산림청·국유림관리소·지방정부·민간 전문가가 참여하는 '중요 소나무림 특별관리 TF'가 사업을 총괄·점검하고, 주요 사찰림 25곳에도 예방 나무주사를 실시한다. 산불·재선충병을 한 구역 체계로 묶는 '이중 안전망' 방식이어서, 산림재난 대응 계획 수립이나 소나무 유전자원 보전림 관리 방안 검토 시 참고할 만하다. 예산 규모는 보도에서 확인되지 않았다. (원문 미열람)",
+      "tags": [
+        "재선충병",
+        "산불",
+        "금강소나무",
+        "산림재난",
+        "울진",
+        "삼척"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
     },
     {
       "id": "20261201-b5feae8f",
@@ -612,6 +656,89 @@
       "run": "2026-12-03"
     },
     {
+      "id": "20261201-9ab3c590",
+      "cat": "fruit",
+      "title": "Chemical characterization and therapeutic potential of PHB in hyperuricemia based on network pharmacology and animal studies",
+      "title_ko": "황정·명자나무 잎·대추로 만든 분말 허브음료(PHB)의 성분 특성과 고요산혈증 개선 효과: 네트워크 약리학 및 동물실험",
+      "source": "Food Research International",
+      "url": "https://doi.org/10.1016/j.foodres.2026.120669",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "고요산혈증은 퓨린 대사 이상으로 생기는 대사질환으로, 항산화 성분이 풍부한 식물성 음료가 관리 수단으로 주목받고 있다. 연구진은 앞선 연구에서 개발한 황정(Polygonatum sibiricum) 뿌리줄기, 명자나무(Chaenomeles speciosa) 잎, 대추(Ziziphus jujuba) 과실을 배합한 분말 허브음료(PHB)를 대상으로 시험관 잔틴산화효소 저해 활성, UPLC-ESI-QTRAP-MS/MS 성분 분석, 네트워크 약리학 분석, 고요산혈증 마우스 모델 실험을 통합 수행했다. PHB는 시험관에서 잔틴산화효소 저해 활성을 보였고, 네트워크 약리학 분석에서 활성 성분이 TNF 신호전달 등 염증 경로를 억제할 가능성이 제시되었다. 고요산혈증 마우스에서 PHB는 잔틴산화효소 활성과 요산 수송체를 조절해 혈청 요산을 낮추고 간·신장 손상을 완화했으며, 신장 보호 효과는 TNF 신호 억제를 통해 나타났다. 또한 PHB 투여로 장내미생물의 다양성과 조성이 회복되었다. 대추가 복합 기능성 음료 소재로 활용되는 사례로, 대추 기능성 소재 개발이나 가공·이용 관련 과제 기획 시 참고 근거가 된다.",
+      "tags": [
+        "대추",
+        "기능성",
+        "고요산혈증",
+        "장내미생물"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
+    },
+    {
+      "id": "20261201-9f6c6daa",
+      "cat": "genome",
+      "title": "Corrigendum to “Highly informative SNP markers for routine individual identification and certification of forest reproductive material in Quercus ilex and Q. suber and their hybrids” [For. Ecol. Manag. 544 (2023), 121243]",
+      "title_ko": "[정정] 홀름참나무·코르크참나무 및 잡종의 개체 식별과 산림번식재료 인증을 위한 고정보성 SNP 마커 논문 정정",
+      "source": "Forest Ecology and Management",
+      "url": "https://doi.org/10.1016/j.foreco.2026.124297",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "이 항목은 2023년 Forest Ecology and Management 544권(121243)에 실린, 지중해 참나무류 Quercus ilex·Q. suber와 그 잡종의 개체 식별·산림번식재료(FRM) 인증용 SNP 마커 개발 논문에 대한 정정 공지이다. 원 논문은 상용 산림번식재료의 출처 인증과 개체 식별을 일상적으로 수행할 수 있는 고정보성 SNP 패널을 제시한 연구이다. 피드에 초록이 제공되지 않았고 원문(doi.org)이 이 환경에서 열리지 않아 정정 내용의 구체적 범위(표·수치·저자 정보 등)는 확인하지 못했다. 참나무 SNP 패널을 품종·클론 식별이나 종자 출처 인증에 참고하고 있다면 원 논문 인용 시 정정본을 함께 확인해야 한다. 밤나무 리시퀀싱 결과를 활용한 식별용 SNP 패널 설계 시에도 참고할 만한 선행 사례이다. (초록 없음)",
+      "tags": [
+        "참나무",
+        "SNP",
+        "개체식별",
+        "산림번식재료",
+        "정정"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
+    },
+    {
+      "id": "20261201-4a7737e4",
+      "cat": "fruit",
+      "title": "Co-application of carboxymethyl cellulose and biochar enhances soil hydrophysical properties and water use efficiency in a drip-irrigated jujube orchard under arid conditions",
+      "title_ko": "건조지 점적관수 대추 과원에서 카복시메틸셀룰로스와 바이오차 병용이 토양 수리물리성과 물이용효율을 개선",
+      "source": "Agricultural Water Management",
+      "url": "https://doi.org/10.1016/j.agwat.2026.110913",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "건조지 대추 과원은 토양 보수력이 낮아 관개수 이용효율 향상이 핵심 과제이다. 이 연구는 점적관수 대추 과원에서 토양개량재인 카복시메틸셀룰로스(CMC)와 바이오차를 함께 처리했을 때 토양의 수리물리적 특성과 물이용효율(WUE)이 향상됨을 보고한 것으로 제목에서 확인된다. 피드에 초록이 없고 원문(doi.org)이 이 환경에서 열리지 않아 처리 수준, 시험 지역, 수량·WUE 개선 수치는 확인하지 못했다. 건조지 대추 주산지(중국 신장 등) 맥락의 현장 연구로 추정된다. 대추·돌배 등 과수형 임산물의 관수·토양관리 기준이나 표준재배지침의 토양개량 항목을 검토할 때 참고 자료가 될 수 있다. (초록 없음)",
+      "tags": [
+        "대추",
+        "토양개량",
+        "바이오차",
+        "물이용효율",
+        "재배"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
+    },
+    {
+      "id": "20261201-29b745d4",
+      "cat": "fruit",
+      "title": "Intercropping systems of jujube and cotton in arid regions: synergistic effects of nitrogen application on greenhouse gas emissions, soil quality, and system sustainability",
+      "title_ko": "건조지 대추–목화 간작 체계에서 질소 시비가 온실가스 배출·토양 질·체계 지속가능성에 미치는 상승 효과",
+      "source": "Journal of Agriculture and Food Research",
+      "url": "https://doi.org/10.1016/j.jafr.2026.103370",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "건조지에서는 과수와 작물을 함께 기르는 간작이 토지 생산성을 높이는 방법으로 쓰이지만, 시비에 따른 환경 영향 평가는 부족하다. 이 연구는 대추나무와 목화를 간작하는 체계에서 질소 시비 수준이 온실가스 배출, 토양 질, 체계 전체의 지속가능성에 미치는 영향을 함께 평가한 것으로 제목에서 확인된다. 피드에 초록이 없고 원문(doi.org)이 이 환경에서 열리지 않아 처리 수준, 배출량·수량 수치는 확인하지 못했다. 대추 과원의 양분관리와 탄소·온실가스 측면을 동시에 다룬 사례이다. 대추 재배지의 시비 기준이나 임산물 재배의 탄소중립 관련 과제 기획 시 참고할 수 있다. (초록 없음)",
+      "tags": [
+        "대추",
+        "간작",
+        "질소시비",
+        "온실가스",
+        "재배"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
+    },
+    {
       "id": "20261130-4caa6ff3",
       "cat": "fruit",
       "title": "Antioxidant, Anti-Wrinkle, and Anti-Melanogenic Activities of Hot-Water Extract from Sweet Persimmon (Diospyros kaki L.) Leaves",
@@ -674,6 +801,47 @@
       ],
       "collected_at": "2026-12-01",
       "run": "2026-12-01"
+    },
+    {
+      "id": "20261130-9a702005",
+      "cat": "pvp",
+      "title": "Unveiling wild banana landraces: A repository of genetic diversity in Nagaland",
+      "title_ko": "인도 나갈랜드 야생 바나나 재래종 탐색: 유전다양성 저장소 구축과 UPOV DUS 기준 형태 특성 평가",
+      "source": "Plant Science Today",
+      "url": "https://doi.org/10.14719/pst.14869",
+      "date": "2026-11-30",
+      "date_key": "2026-11-30",
+      "type": "paper",
+      "summary_ko": "야생 바나나 종은 내재해성·유전다양성의 원천이지만 자생 집단의 형태적 변이가 체계적으로 기록되지 않았다. 연구진은 인도 나갈랜드 5개 지구에서 Musa itinerans, M. velutina, M. aurantiaca, M. laterita, M. cheesmanii(2개 유형), M. flaviflora(2개 유형), M. balbisiana 3개 그룹, Ensete glaucum 등 총 13개 종(유형)을 수집해 현지(in situ)에서 특성을 조사했다. 특성조사는 IPGRI·인도 NBPGR 기준과 함께 UPOV의 바나나 구별성·균일성·안정성(DUS) 심사 지침을 따랐으며, 식물체·화기·과실 형질과 부족 치료사로부터 얻은 민족식물학 정보를 함께 기록했다. 여러 종의 수꽃차례와 위경(pseudostem)이 지역 주민의 채소로 이용되고, M. itinerans는 아시아코끼리의 주요 먹이로 확인되었다. M. cheesmanii는 서리·저온·건조 조건에서도 생육하는 강한 비생물 스트레스 내성을 보였고, E. glaucum의 황주황색 위경 수액은 설사·이질 치료에 전통적으로 쓰인다. 수집 자원은 생식질 보존원에 체계적으로 보존되었다. 야생 근연종 탐색 단계부터 UPOV DUS 형질 체계로 특성을 기록한 사례로, 산딸기 등 자생 산림식물 자원의 특성조사표 설계와 품종보호 출원 시 대조품종·형질 선정에 참고할 수 있다.",
+      "tags": [
+        "DUS",
+        "UPOV",
+        "유전자원",
+        "야생종",
+        "특성조사"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
+    },
+    {
+      "id": "20261130-ff65c215",
+      "cat": "fruit",
+      "title": "Improving the methodological approach to the selection of nectar- and pollen-bearing tree and shrub species for agroforestry",
+      "title_ko": "농림복합경영(아그로포레스트리)용 밀원·화분원 수목 선발 방법론 개선(우크라이나 북동부 삼림스텝)",
+      "source": "Bulletin of Sumy National Agrarian University, Agronomy and Biology",
+      "url": "https://doi.org/10.32782/agrobio.2026.3.21",
+      "date": "2026-11-30",
+      "date_key": "2026-11-30",
+      "type": "paper",
+      "summary_ko": "침식 방지·화분매개자 먹이·생물다양성·경제산물을 동시에 제공하는 다기능 방풍림·농림복합 식재가 요구되면서, 밀원 수종 선발 기준을 체계화할 필요가 커졌다. 연구진은 우크라이나 북동부 삼림스텝 지역 공동체 식재를 대상으로 30개 수목·관목 종의 후보 목록을 생물계절·밀원·화분원·경제성·산림개량·위험 기준으로 검증하고, 밀원 등급(N0–N3)과 화분원 등급(P0–P2)을 분리한 척도를 처음 제안했다. 그 결과 피나무(Tilia cordata)와 아까시나무(Robinia pseudoacacia)가 밀원 식재의 핵심으로 평가되었으나, 아까시나무는 침입성·법적 검토가 별도로 필요하다고 지적했다. 노르웨이단풍, 체리자두·양벚·신양벚, 야생사과, 아로니아, 산사나무류, 비타민나무와 함께 유럽밤나무(Castanea sativa), 개암나무가 고우선 구성 수종으로 분류되었다. 반면 자작나무·참나무(Quercus robur)·구주소나무·흑송은 주 밀원이 아니라 구조·화분·산림개량 구성요소로 위치시켜야 한다고 보았다. 밤나무를 밀원·경제수종 겸용 농림복합 구성원으로 평가한 사례로, 밤나무 재배지 다기능화나 밀원수 조성 사업 수종 선정 논의에 참고할 수 있다.",
+      "tags": [
+        "밤나무",
+        "밀원수",
+        "아그로포레스트리",
+        "수종선발"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
     },
     {
       "id": "20261128-4aa61207",
@@ -882,6 +1050,26 @@
       "date_key": "2026-11-27",
       "collected_at": "2026-12-03",
       "run": "2026-12-03"
+    },
+    {
+      "id": "20261127-75365ea9",
+      "cat": "fruit",
+      "title": "Pyrifluquinazon and its 1H metabolite in persimmon: tissue-specific responses to household washing and concentration changes during post-immersion ripening",
+      "title_ko": "감에 잔류한 살충제 피리플루퀴나존과 1H 대사산물의 조직별 세척 반응 및 침지 후 숙성 중 농도 변화",
+      "source": "Food Science and Biotechnology",
+      "url": "https://doi.org/10.1007/s10068-026-02386-4",
+      "date": "2026-11-27",
+      "date_key": "2026-11-27",
+      "type": "paper",
+      "summary_ko": "감 재배에 쓰이는 살충제의 잔류 거동은 수확 후 처리·가정 세척에 따라 달라져 식품안전 관리에 중요하다. 이 연구는 살충제 피리플루퀴나존(pyrifluquinazon)과 그 1H 대사산물을 대상으로, 감 과실의 조직별(과피·과육 등) 잔류가 가정 내 세척에 어떻게 반응하는지와 침지 처리 후 숙성 기간 동안 농도가 어떻게 변하는지를 다룬 것으로 제목에서 확인된다. 피드에 초록이 없고 원문(doi.org)이 이 환경에서 열리지 않아 세척 제거율·잔류 농도 등 구체 수치는 확인하지 못했다. Food Science and Biotechnology는 한국식품과학회 발간 학술지로, 국내 감 재배·유통 맥락의 연구일 가능성이 있다. 떫은감·단감의 수확 후 관리나 표준재배지침의 방제·잔류 관리 항목 작성 시 참고할 수 있다. (초록 없음)",
+      "tags": [
+        "감",
+        "잔류농약",
+        "수확후관리",
+        "식품안전"
+      ],
+      "collected_at": "2026-12-04",
+      "run": "2026-12-04"
     },
     {
       "id": "20261126-c0315c40",
