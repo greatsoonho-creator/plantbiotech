@@ -1,17 +1,50 @@
 {
- "generated_at": "2026-12-03T20:32:38.940Z",
+ "generated_at": "2026-12-04T20:38:04.975Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 108,
+ "count": 111,
  "errors": [
-  "semanticscholar:chestnut: HTTP 429",
-  "semanticscholar:jujube: HTTP 429",
-  "semanticscholar:raspberry: HTTP 429"
+  "semanticscholar:persimmon: HTTP 429",
+  "semanticscholar:oak: HTTP 429"
  ],
  "items": [
+  {
+   "key": "t:integrated defense strategies of chinese chestnut against oligonychus ununguis coordinated regulation of morphological b",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "PMC13823663",
+   "doi": "",
+   "pmid": "",
+   "title": "Integrated defense strategies of Chinese chestnut against Oligonychus ununguis: coordinated regulation of morphological barriers, constitutive metabolites, and transcriptome-metabolome responses",
+   "journal": "",
+   "date": "2026-12-03",
+   "authors": "Zhang X, Li Y, Guo Y, Liu J, Liu J, Wang Y, Fan L, Li L, Zhang S, Wang G.",
+   "abstract": "",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13823663/?tool=EBI"
+  },
+  {
+   "key": "doi:10.1007/s10341-026-02105-7",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "1739fae7fff3a533e0fbdc19bdd63ae926ae7050",
+   "doi": "10.1007/s10341-026-02105-7",
+   "pmid": "",
+   "title": "Effect of Edible Coatings with Water Chestnut Starch (Trapa natans L.) and Lemongrass Oil on the Shelf-Life Extension of Pear Fruits",
+   "journal": "Applied Fruit Science",
+   "date": "2026-12-03",
+   "authors": "A. Mohite, Neha Sharma",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s10341-026-02105-7"
+  },
   {
    "key": "doi:10.32942/x2rm45",
    "groups": [
@@ -30,74 +63,6 @@
    "url": "https://doi.org/10.32942/x2rm45"
   },
   {
-   "key": "doi:10.1016/j.indcrop.2026.124725",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "7042ef672e0074aad42656aebffc03775e9ba568",
-   "doi": "10.1016/j.indcrop.2026.124725",
-   "pmid": "",
-   "title": "Persimmon polysaccharide alleviates DSS-induced colitis in mice by restoring gut microbiota homeostasis and intestinal barrier function",
-   "journal": "Industrial crops and products (Print)",
-   "date": "2026-12-01",
-   "authors": "W. Han, Meng Li, Yi-Jun Wang, Rong-Lin Guo, Hua-Wei Li, Man Gong",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.indcrop.2026.124725"
-  },
-  {
-   "key": "doi:10.1016/j.jxh.2026.100022",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "483f09ec5883834fd3d176069a810f4393362fa7",
-   "doi": "10.1016/j.jxh.2026.100022",
-   "pmid": "",
-   "title": "Investigate the impact of potassium carbonate and sodium bicarbonate as a novel technique on the quality, shelf life, and elimination of astringency of ‘Costata’ persimmon fruits (Diospyros kaki Thunb.)",
-   "journal": "Journal of Experimental Horticulture",
-   "date": "2026-12-01",
-   "authors": "Galal I. Eliwa, M. Aboryia, S. A. Elhendawy",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.jxh.2026.100022"
-  },
-  {
-   "key": "doi:10.1016/j.afres.2026.102822",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "234e9b5db91219038b246238cf2805d02ee6866d",
-   "doi": "10.1016/j.afres.2026.102822",
-   "pmid": "",
-   "title": "Functionalization of persimmon fruit leathers with garlic (Allium sativum) paste: Effects on physicochemical quality, oxidative and microbial stability, and antidiabetic potential",
-   "journal": "Applied Food Research",
-   "date": "2026-12-01",
-   "authors": "Freeha, Muhammad Muzamil, S. Shakoor, Noor-ul-Huda, Muhammad Kashif Iqbal Khan, Muhammad Asif",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.afres.2026.102822"
-  },
-  {
-   "key": "doi:10.1016/j.foreco.2026.124297",
-   "groups": [
-    "oak"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "fd9c9dfb6bbb0fb4349f1f40ff53038b87280964",
-   "doi": "10.1016/j.foreco.2026.124297",
-   "pmid": "",
-   "title": "Corrigendum to “Highly informative SNP markers for routine individual identification and certification of forest reproductive material in Quercus ilex and Q. suber and their hybrids” [For. Ecol. Manag. 544 (2023), 121243]",
-   "journal": "Forest Ecology and Management",
-   "date": "2026-12-01",
-   "authors": "Julia Cosín-Roldán, U. López de Heredia, Álvaro Soto",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.foreco.2026.124297"
-  },
-  {
    "key": "doi:10.1016/j.lwt.2026.120287",
    "groups": [
     "chestnut"
@@ -113,6 +78,40 @@
    "authors": "Chen Li, Wen-Di Zhu, Feng Luo",
    "abstract": "",
    "url": "https://doi.org/10.1016/j.lwt.2026.120287"
+  },
+  {
+   "key": "doi:10.1016/j.grets.2026.100485",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "bb8cee661d25abb3f6bfaa4a5e69ccb42960b27f",
+   "doi": "10.1016/j.grets.2026.100485",
+   "pmid": "",
+   "title": "Valorisation of chestnut burrs as a source of bioactive compounds: A comparative study of conventional and green extraction techniques",
+   "journal": "Green Technologies and Sustainability",
+   "date": "2026-12-01",
+   "authors": "Joana Lains, Margaux Perchey, Y. Manrique, M. Barreiro, Cláudia G. Silva, M. M. Dias",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.grets.2026.100485"
+  },
+  {
+   "key": "doi:10.1007/s11557-026-02189-1",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "935409439c78c606f8ca6079c326620c8d50c624",
+   "doi": "10.1007/s11557-026-02189-1",
+   "pmid": "",
+   "title": "Early effects of grazing on the macrolichen Lobaria pulmonaria and implications for its conservation in Mediterranean forests",
+   "journal": "Mycological progress",
+   "date": "2026-12-01",
+   "authors": "Marta Agostini, L. Di Nuzzo, Giulia Gualemi, R. Benesperi, S. Ravera, J. Nascimbene",
+   "abstract": "Grazing by terrestrial gastropods may compromise the success of lichen translocations for conservation purposes in Mediterranean deciduous forests. The foliose forest macrolichen Lobaria pulmonaria was used as a model species. Seasonal translocations were conducted from source populations to undisturbed (mature oak, chestnut, and beech forests) and disturbed sites (logged stands with isolated trees) in Central Italy. After 3 months, early grazing effects were assessed to determine whether grazing intensity varied with season, forest management, forest type, and thallus life stage (young vs adult). Grazing impact was evaluated by comparing pre-exposure and translocated thalli in terms of changes in specific thallus mass, water-holding capacity, chlorophyll content, photosynthetic parameters (FV/FM values), and biomass. While grazing marks were frequent (64% of the translocations), only 13.6% of the thalli showed severe grazing (> 25% of surface area). Grazed thalli showed reduced FV/FM values, lower chlorophyll content, decreased water-holding capacity, specific thallus mass and reduced biomass with respect to ungrazed samples. Grazing pressure tended to be higher during warm periods (spring and summer) than during cold periods (autumn and winter), with young thalli being affected approximately twice as much as adult ones. Damage was slightly greater in mature undisturbed forests, especially where bark was colonized by bryophytes, than in logged stands, particularly on oak trees. From a conservation perspective, translocations carried out in winter would limit the early impact of grazing by terrestrial gastropods.",
+   "url": "https://doi.org/10.1007/s11557-026-02189-1"
   },
   {
    "key": "doi:10.1016/j.fbio.2026.110539",
@@ -234,6 +233,40 @@
    "url": "https://doi.org/10.1016/j.fufo.2026.101261"
   },
   {
+   "key": "doi:10.1038/s41598-026-82817-8",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "3dd0aaaecdf5f723ba3ac54d8b9e958d32930235",
+   "doi": "10.1038/s41598-026-82817-8",
+   "pmid": "",
+   "title": "Effects of low-dose tannin feed additives on performance, methane emissions, and the microbiome of feedlot Nellore cattle",
+   "journal": "Scientific Reports",
+   "date": "2026-12-01",
+   "authors": "Edson Furlan, E. Magnani, Mel Suzane Santos Marques, E. Paula, Marcelo de Queiroz Manella, P. Del Bianco Benedeti",
+   "abstract": "This study evaluated the effects of low-dose tannin-based feed additives on growth performance, apparent total tract digestibility, enteric methane (CH 4 ) emissions, liver abscesses, and the ruminal and fecal microbiomes in feedlot Nellore cattle. Ninety-six bulls were assigned to four dietary treatments: a basal diet without additive (CON) or diets supplemented with combinations of two chestnut-quebracho tannin-based additives at 0.8 (T08), 1.6 (T16), or 3.2 (T32) g/kg dry matter (approximately 0.50, 1.07, and 2.22 g of tannins/kg dry matter, respectively). The experiment lasted 148 days, including 28 days of adaptation and 120 days of finishing. Average daily gain (ADG) during finishing and feed efficiency responded quadratically ( P = 0.04 and P = 0.03, respectively), with the greatest values observed at the intermediate inclusion levels (T08 and T16). Increasing inclusion of the additive combinations linearly reduced daily CH 4 production, CH 4 yield (g/kg of dry matter intake [DMI]), and CH 4 intensity (g/kg ADG), with reductions of up to 12.8%, 15.4%, and 22%, respectively, compared with CON. In the rumen, Methanobrevibacter was identified as a discriminant taxon of the CON group by linear discriminant analysis effect size (LEfSe). Overall, low-dose combinations of these additives linearly reduced enteric CH 4 emissions in feedlot Nellore cattle, whereas ADG and feed efficiency responded quadratically, with the greatest values at the intermediate inclusion levels, without affecting final body weight, hot carcass weight, or DMI.",
+   "url": "https://doi.org/10.1038/s41598-026-82817-8"
+  },
+  {
+   "key": "doi:10.3390/insects17121254",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "18a448b6af335ed6df8c0fd75b9e392c35806f9d",
+   "doi": "10.3390/insects17121254",
+   "pmid": "",
+   "title": "Projected Shifts in Climatic Suitability for the Chestnut Pest Phylloxera castaneivora (Hemiptera: Phylloxeridae)",
+   "journal": "Insects",
+   "date": "2026-12-01",
+   "authors": "Xue-Li Feng, Zheng-Xue Zhao, Jing Zhou, Xiu-Dong Huang, Yu-Bo Zhang",
+   "abstract": "China and Japan are two major countries for global chestnut cultivation. However, chestnut trees are infested by the phylloxerid pest Phylloxera castaneivora (Hemiptera: Phylloxeridae), which causes substantial losses in chestnut production. Precise knowledge of its geographical distribution is essential for effective management, but such information remains severely limited. To address these issues, an ecological niche model was constructed using the MaxEnt algorithm, with linear and quadratic features, and a regularization multiplier of 0.1. The model demonstrated outstanding predictive performance, efficiently identifying climatic suitability for P. castaneivora. Under current conditions, the model predicted that eastern China and the central and southern regions of Japan constituted the primary climatically suitable habitats. Driven by climate change, the future total climatic suitability is projected to shift markedly. Climatically suitable habitats expanded significantly in China’s Heilongjiang, Jilin, Shanxi, and Shaanxi provinces and Inner Mongolia Autonomous Region, as well as in northern Japan. The present predictions offer valuable perspectives on spatial patterns and dynamic changes in P. castaneivora climate suitability and support decision-making in pest management adapted to ongoing climate change. Model predictions could be improved in the future by incorporating dispersal, host variables, and more distribution data.",
+   "url": "https://doi.org/10.3390/insects17121254"
+  },
+  {
    "key": "doi:10.1016/j.jafr.2026.103370",
    "groups": [
     "jujube"
@@ -319,6 +352,91 @@
    "url": "https://doi.org/10.21273/hortsci19706-26"
   },
   {
+   "key": "doi:10.21273/hortsci19646-26",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "9683408e8977f06254e15e82938e2fa7bf7c594e",
+   "doi": "10.21273/hortsci19646-26",
+   "pmid": "",
+   "title": "‘Hualien No. 2’ and ‘Hualien No. 4’: New Platostoma palustre Cultivars with Ornamental and Ecological Value for Sustainable Landscapes",
+   "journal": "Hortscience",
+   "date": "2026-12-01",
+   "authors": "Chih-Ying Yu, Cheng-Hsuan Chen, Hsing-I Lin, Yu-Che Yeh, Yue Yang, Yu-Sen Chang",
+   "abstract": "Platostoma palustre (Blume) A. J. Paton is a multifunctional native herb in East and Southeast Asia whose ecological potential in sustainable landscapes remains underutilized. To address the need for biodiversity restoration and ornamental diversification, two cultivars, P. palustre ‘Hualien No. 2’ and ‘Hualien No. 4’, were developed from native Taiwanese populations and validated through multiyear trials and Distinctness, Uniformity, and Stability testing. ‘Hualien No. 2’ shows vigorous, erect growth with rapid canopy formation for effective establishment and weed suppression, whereas ‘Hualien No. 4’ exhibits a compact, semierect form suited to diverse landscape applications. The cultivars differ in floral pigmentation (pale to deep violet) and provide staggered flowering, with ‘Hualien No. 2’ blooming at high floret production and ‘Hualien No. 4’ flowering from late autumn into late winter. Field observations recorded several groups of insects, including pollinators and natural enemies. Together, these cultivars expand the ornamental diversity of a native Taiwanese herb and provide a basis for further assessment of its applications in sustainable landscapes.",
+   "url": "https://doi.org/10.21273/hortsci19646-26"
+  },
+  {
+   "key": "doi:10.1016/j.indcrop.2026.124725",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "7042ef672e0074aad42656aebffc03775e9ba568",
+   "doi": "10.1016/j.indcrop.2026.124725",
+   "pmid": "",
+   "title": "Persimmon polysaccharide alleviates DSS-induced colitis in mice by restoring gut microbiota homeostasis and intestinal barrier function",
+   "journal": "Industrial crops and products (Print)",
+   "date": "2026-12-01",
+   "authors": "W. Han, Meng Li, Yi-Jun Wang, Rong-Lin Guo, Hua-Wei Li, Man Gong",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.indcrop.2026.124725"
+  },
+  {
+   "key": "doi:10.1016/j.jxh.2026.100022",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "483f09ec5883834fd3d176069a810f4393362fa7",
+   "doi": "10.1016/j.jxh.2026.100022",
+   "pmid": "",
+   "title": "Investigate the impact of potassium carbonate and sodium bicarbonate as a novel technique on the quality, shelf life, and elimination of astringency of ‘Costata’ persimmon fruits (Diospyros kaki Thunb.)",
+   "journal": "Journal of Experimental Horticulture",
+   "date": "2026-12-01",
+   "authors": "Galal I. Eliwa, M. Aboryia, S. A. Elhendawy",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jxh.2026.100022"
+  },
+  {
+   "key": "doi:10.1016/j.afres.2026.102822",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "234e9b5db91219038b246238cf2805d02ee6866d",
+   "doi": "10.1016/j.afres.2026.102822",
+   "pmid": "",
+   "title": "Functionalization of persimmon fruit leathers with garlic (Allium sativum) paste: Effects on physicochemical quality, oxidative and microbial stability, and antidiabetic potential",
+   "journal": "Applied Food Research",
+   "date": "2026-12-01",
+   "authors": "Freeha, Muhammad Muzamil, S. Shakoor, Noor-ul-Huda, Muhammad Kashif Iqbal Khan, Muhammad Asif",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.afres.2026.102822"
+  },
+  {
+   "key": "doi:10.1016/j.foreco.2026.124297",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "fd9c9dfb6bbb0fb4349f1f40ff53038b87280964",
+   "doi": "10.1016/j.foreco.2026.124297",
+   "pmid": "",
+   "title": "Corrigendum to “Highly informative SNP markers for routine individual identification and certification of forest reproductive material in Quercus ilex and Q. suber and their hybrids” [For. Ecol. Manag. 544 (2023), 121243]",
+   "journal": "Forest Ecology and Management",
+   "date": "2026-12-01",
+   "authors": "Julia Cosín-Roldán, U. López de Heredia, Álvaro Soto",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.foreco.2026.124297"
+  },
+  {
    "key": "doi:10.1007/s00604-026-08551-0",
    "groups": [
     "chestnut"
@@ -329,45 +447,11 @@
    "doi": "10.1007/s00604-026-08551-0",
    "pmid": "43108258",
    "title": "Bimodal optical nanosensor based on upconversion fluorescence resonance energy transfer and gold nanoparticle interactions for sensitive colorimetric and fluorometric detection of ractopamine in pork.",
-   "journal": "",
+   "journal": "Microchimica Acta",
    "date": "2026-11-30",
    "authors": "Yu W, He Y, Li M, Nyahn KA, Chen Y, Guan H.",
    "abstract": "A dual-mode sensor was developed for ractopamine (RAC) detection based on Förster resonance energy transfer (FRET) between polyethyleneimine (PEI)-functionalized upconversion nanoparticles (UCNPs) and L-cysteine-modified gold nanoparticles (AuNPs). UCNPs with excellent aqueous dispersibility were synthesized via hydrothermal method. AuNPs were green-synthesized using waste oil chestnut peel extract and functionalized with L-cysteine. Upon introduction of RAC, strong hydrogen bonding interactions occurred between the amino/carboxyl groups of L-cysteine on the AuNP surface and the hydroxyl/amino groups of RAC molecules, inducing rapid AuNP aggregation. This aggregation disrupted the FRET process and restored UCNP fluorescence, causing a color transition from red to blue. Under optimized experimental conditions, the colorimetric mode exhibited a linear detection range of 0.5-15 µmol/L (LOD = 43.605 nmol/L), whereas the fluorometric mode achieved a wider linear range of 0.05-1.0 µmol/L and a lower LOD of 0.5073 nmol/L (S/N = 3). The sensor exhibited high selectivity toward RAC over common interferents and structurally related β-agonists, and quantitative Förster analysis, control experiments, and computational analysis provided converging support for the proposed FRET-modulated, hydrogen-bonding-mediated recognition mechanism. The method was successfully applied to RAC detection in spiked pork loin, liver, and heart samples, yielding recoveries of 94.32%-100.33% (colorimetric) and 95.51%-99.53% (fluorometric) with 95% confidence intervals. Notably, this work features the green synthesis of AuNPs using waste oil chestnut peel extract, the L-cysteine-mediated dual-anchor recognition of RAC, and the use of the 808 nm emission as an indirect readout. This dual-mode sensing stra…",
    "url": "https://doi.org/10.1007/s00604-026-08551-0"
-  },
-  {
-   "key": "doi:10.3746/jkfn.2026.55.11.997",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "bafa737763e2b6f06dbcc0720aeccb9f6efb9b45",
-   "doi": "10.3746/jkfn.2026.55.11.997",
-   "pmid": "",
-   "title": "Antioxidant, Anti-Wrinkle, and Anti-Melanogenic Activities of Hot-Water Extract from Sweet Persimmon ( Diospyros kaki L.) Leaves",
-   "journal": "Journal of the Korean Society of Food Science and Nutrition",
-   "date": "2026-11-30",
-   "authors": "Jaeeun Jung, Eun-Gyeong Kim, Eun-Hee Han, Seok-Min Lee, Taeyeup Kim, Hye-Jung Hwang",
-   "abstract": "",
-   "url": "https://doi.org/10.3746/jkfn.2026.55.11.997"
-  },
-  {
-   "key": "doi:10.14719/pst.14869",
-   "groups": [
-    "dus-pvp"
-   ],
-   "cat": "pvp",
-   "source": "semanticscholar",
-   "id": "ad50e2577597a90d6460d45ad4d5e5e1505fe618",
-   "doi": "10.14719/pst.14869",
-   "pmid": "",
-   "title": "Unveiling wild banana landraces: A repository of genetic diversity in Nagaland",
-   "journal": "Plant Science Today",
-   "date": "2026-11-30",
-   "authors": "A. Sarkar, K. Suman, A. K. Kuruba, C. Nitisha, R. Abhijit, M. Lovely",
-   "abstract": "Wild banana species in Nagaland were explored, collected and characterised to assess the extent of morphological diversity within their natural populations. The wild species viz., Musa itinerans Cheesman, Musa velutina H.Wendl. & Drude, Musa aurantiaca G.Mann ex Baker, Musa laterita Cheesman, Musa cheesmanii N.W.Simmonds (Type-1 and Type-2), Musa flaviflora N.W.Simmonds (type-1 and type-2), three Musa balbisiana Colla groups and Ensete glaucum (Roxb.) Cheesman were systematically characterised in situ to delineate their distinct morphological and ecological features and systematically conserved in a germplasm repository to ensure sustainable utilisation of this valuable taxon and its potential implications for future research prospects. Characterisation was carried out following the guidelines of the International Plant Genetic Resources Institute (IPGRI), National Bureau of Plant Genetic Resources (NBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) for Distinctness, Uniformity and Stability (DUS) testing in banana, considering plant attributes, floral and fruit characters, along with ethnobotanical information collected from tribal healers. A total of 13 species collected from five districts of Nagaland. The study revealed that the male inflorescence and pseudostem of several species are consumed as vegetables by local communities, forming an important part of their traditional diet. The fruits also serve as a key food source for wildlife, with M. itinerans being a staple for Asian elephants. Musa cheesmanii exhibited strong tolerance to abiotic stresses, thriving under frost, cool and dry environmental conditions. The yellowish orange pseudostem sap of E. glaucum is traditionally used for treating diarrhoea and dysentery, while the see…",
-   "url": "https://doi.org/10.14719/pst.14869"
   },
   {
    "key": "doi:10.32782/agrobio.2026.3.21",
@@ -399,7 +483,7 @@
    "title": "TỐI ƯU HÓA QUÁ TRÌNH LÊN MEN RƯỢU VANG TỪ TRÁI TÁO GIÓ (Indian jujube)",
    "journal": "Tạp chí Khoa học Đại học Công Thương",
    "date": "2026-11-30",
-   "authors": "T. Pham, Mai Thị Hoàng Nguyễn, Linh T. Nguyen, Trúc Thị Thanh Võ, Thảo Hồ Thu Nguyễn, Thư Ngọc Minh Nguyễn",
+   "authors": "T. Pham, Mai Thị Hoàng Nguyễn, Linh T. Nguyen, Trúc Thị Thanh Võ, Thảo Vi Thiện Nguyễn, Thư Ngọc Minh Nguyễn",
    "abstract": "Indian jujube (táo gió) is a characteristic fruit widely cultivated in Ninh Thuan. This study aimed to optimize the fermentation conditions for producing fruit wine from Indian jujube using the yeast strain Saccharomyces cerevisiae RV002. Three factors, total soluble solids (°Bx), pH, and yeast inoculum level, were optimized using response surface methodology (RSM) based on a Box–Behnken design. The model predicted optimal fermentation conditions of 26.44 °Bx, pH 4.68, and 1.05 g/L yeast, yielding an estimated ethanol content of 13.33%. Validation experiments conducted under nearly identical conditions yielded an ethanol level of 13.41% ± 0.01, with a deviation of only 0.63% from the predicted value, confirming the high accuracy of the model. The findings highlight the potential of Indian jujube as a nutritionally rich local raw material for fruit wine production, contributing to product diversification, value-added processing, and improved economic benefits for agricultural products in Ninh Thuan.",
    "url": "https://doi.org/10.62985/j.huit_ojs.vol26.no4e.736"
   },
@@ -419,6 +503,40 @@
    "authors": "Sheng-Jie Li, Jun-Peng Jiang, Zi-Yi Meng, Qi Deng, Meng-Ting Chen, Run-Yuan Ji",
    "abstract": "Several materials on China’s Food & Medicine Homology (FMH) catalog are sold as sleep aids. These substances are traditionally used as both food and medicine. However, the evidence behind them has rarely been examined along with how sleep was measured. This narrative review covers seven FMH substances, namely Ziziphus jujuba var. spinosa seed, Poria cocos , Ganoderma lucidum , Gastrodia elata , Lilium species, Nelumbo nucifera seed, and Polygonatum sibiricum . We review their regulation, traditional use, chemistry, oral exposure, sleep evidence, safety, and possible links to sleep-dependent brain clearance. The majority of implicated glycosides and polysaccharides are poorly absorbed. Gastrodin is an exception. Animal studies, mostly pentobarbital assays, point to gamma-aminobutyric acid type A (GABA-A) receptor-related and serotonergic effects. Direct receptor-level evidence is scarce. The majority of human trials used questionnaires. Actigraphy appeared in three placebo-controlled trials. We verified seven polysomnographic studies. All used visual stage scoring, but none reported an electroencephalographic spectrum, and they were too heterogeneous to synthesize. Food-level intake of marker compounds falls well below animal-study doses. Safety data in older, polymedicated users are nearly absent. Available signals include in vitro cytochrome P450 inhibition by Ganoderma triterpenoids and case reports of liver injury. A 2026 crossover trial found higher morning plasma amyloid-beta and tau after sleep than after sleep deprivation. This indirect, single-trial result does not establish brain clearance because plasma concentrations reflect production, transport, and peripheral elimination as well as release from the brain. Whether any FMH substance affects sleep-dependent b…",
    "url": "https://doi.org/10.3389/fnut.2026.2029433"
+  },
+  {
+   "key": "doi:10.14719/pst.14869",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "ad50e2577597a90d6460d45ad4d5e5e1505fe618",
+   "doi": "10.14719/pst.14869",
+   "pmid": "",
+   "title": "Unveiling wild banana landraces: A repository of genetic diversity in Nagaland",
+   "journal": "Plant Science Today",
+   "date": "2026-11-30",
+   "authors": "A. Sarkar, K. Suman, A. K. Kuruba, C. Nitisha, R. Abhijit, M. Lovely",
+   "abstract": "Wild banana species in Nagaland were explored, collected and characterised to assess the extent of morphological diversity within their natural populations. The wild species viz., Musa itinerans Cheesman, Musa velutina H.Wendl. & Drude, Musa aurantiaca G.Mann ex Baker, Musa laterita Cheesman, Musa cheesmanii N.W.Simmonds (Type-1 and Type-2), Musa flaviflora N.W.Simmonds (type-1 and type-2), three Musa balbisiana Colla groups and Ensete glaucum (Roxb.) Cheesman were systematically characterised in situ to delineate their distinct morphological and ecological features and systematically conserved in a germplasm repository to ensure sustainable utilisation of this valuable taxon and its potential implications for future research prospects. Characterisation was carried out following the guidelines of the International Plant Genetic Resources Institute (IPGRI), National Bureau of Plant Genetic Resources (NBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) for Distinctness, Uniformity and Stability (DUS) testing in banana, considering plant attributes, floral and fruit characters, along with ethnobotanical information collected from tribal healers. A total of 13 species collected from five districts of Nagaland. The study revealed that the male inflorescence and pseudostem of several species are consumed as vegetables by local communities, forming an important part of their traditional diet. The fruits also serve as a key food source for wildlife, with M. itinerans being a staple for Asian elephants. Musa cheesmanii exhibited strong tolerance to abiotic stresses, thriving under frost, cool and dry environmental conditions. The yellowish orange pseudostem sap of E. glaucum is traditionally used for treating diarrhoea and dysentery, while the see…",
+   "url": "https://doi.org/10.14719/pst.14869"
+  },
+  {
+   "key": "doi:10.3746/jkfn.2026.55.11.997",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "bafa737763e2b6f06dbcc0720aeccb9f6efb9b45",
+   "doi": "10.3746/jkfn.2026.55.11.997",
+   "pmid": "",
+   "title": "Antioxidant, Anti-Wrinkle, and Anti-Melanogenic Activities of Hot-Water Extract from Sweet Persimmon ( Diospyros kaki L.) Leaves",
+   "journal": "Journal of the Korean Society of Food Science and Nutrition",
+   "date": "2026-11-30",
+   "authors": "Jaeeun Jung, Eun-Gyeong Kim, Eun-Hee Han, Seok-Min Lee, Taeyeup Kim, Hye-Jung Hwang",
+   "abstract": "",
+   "url": "https://doi.org/10.3746/jkfn.2026.55.11.997"
   },
   {
    "key": "doi:10.1016/j.ijpharm.2026.127732",
@@ -455,6 +573,23 @@
    "url": "https://doi.org/10.3390/agronomy16232411"
   },
   {
+   "key": "doi:10.3390/foods15234300",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d9990ece07a04c9008c4954406903cab0b183f48",
+   "doi": "10.3390/foods15234300",
+   "pmid": "",
+   "title": "Effects of Enzymatic Extraction Coupled with Different Drying Methods on the Quality and Metabolic Composition of Sour Jujube Juice Powder",
+   "journal": "Foods",
+   "date": "2026-11-28",
+   "authors": "Zi-Shuang Wang, A. Han, Xiong Zhang, Hong-Jin Bai, Peng Chen",
+   "abstract": "Enzymatic extraction and drying are widely used in juice and powder processing, but their combined effects on sour jujube juice powder remain unclear. A balanced 2 × 3 factorial design assessed physicochemical properties and metabolic composition using liquid chromatography–mass spectrometry (LC-MS) and gas chromatography–mass spectrometry (GC-MS). Drying method had the largest effect, significantly affecting all eight physicochemical indices and 80.2% and 81.6% of LC-MS and GC-MS features, respectively. Non-volatile changes mainly involved amino acids and derivatives, as well as organic acids. Screening based on relative odor activity values (rOAVs) and factorial effects identified 18 potential aroma-active candidate annotations. Enzymatic extraction improved solubility, while its effects on color and metabolic composition depended on the drying method. Extraction × drying interactions affected 13.0% of LC-MS features and 45.5% of GC-MS features, indicating broader effects on volatile profiles. LC-MS and GC-MS profiles were strongly concordant (Procrustes r = 0.947, Pperm = 0.001). Overall, drying was the main factor shaping powder quality and metabolic composition, while enzymatic extraction modified selected metabolites depending on drying method. These findings support process optimization and quality control of sour jujube juice powder.",
+   "url": "https://doi.org/10.3390/foods15234300"
+  },
+  {
    "key": "doi:10.3390/plants15233739",
    "groups": [
     "raspberry"
@@ -472,57 +607,6 @@
    "url": "https://doi.org/10.3390/plants15233739"
   },
   {
-   "key": "doi:10.3390/plants15233725",
-   "groups": [
-    "pear-wild"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "39b4c0ecfd859a79767f606f0033a70493a0f251",
-   "doi": "10.3390/plants15233725",
-   "pmid": "",
-   "title": "Antifungal Effect of Myrtenol Against Black Spot on Yanbian Pingguoli Pears and Its Possible Mechanisms of Action",
-   "journal": "Plants",
-   "date": "2026-11-27",
-   "authors": "R. Zhang, Chen-Yu Hao, Zu-Xin Kou, Yu Fu",
-   "abstract": "Black spot on Yanbian pingguoli pears (Pyrus pyrifolia cv. ‘pingguoli’), caused by Alternaria alternata and A. tenuissima, severely compromises the yield and quality of pingguoli pears. At present, chemical fungicide application remains the dominant control measure for this disease. However, in consideration of the threats of environmental pollution and pathogen fungicide resistance, the development of biopesticides has emerged as a key research focus in the field. Although previous studies have documented that the essential oil of Artemisia sieversiana exhibits antifungal activity against the pathogens, its core active components have not been identified to date. In this study, we extracted essential oil from A. sieversiana in July 2025 and identified 41 constituent compounds via gas chromatography–mass spectrometry (GC-MS). In vitro antifungal bioassays confirmed that myrtenol is one of the primary active ingredients, with a minimum inhibitory concentration (MIC) of 0.06% (v/v) and a minimum fungicidal concentration (MFC) of 0.08% (v/v) against both Alternaria alternata and A. tenuissima. Scanning electron microscopy (SEM) observations revealed that myrtenol treatment induced obvious shrinkage and collapse of fungal spores. 86.2 ± 2.1% of A. alternata spores and 89.7 ± 1.8% of A. tenuissima spores exhibited severe shrinkage and collapse under 1/2 MIC myrtenol treatment. A significant increase in alkaline phosphatase activity and extracellular relative conductivity of the treated pathogens indicated that myrtenol treatment causes damage to cell wall integrity and increases cell membrane permeability. This dual-mode of action provides a theoretical foundation for the development of myrtenol as a natural botanical agent for the control of pingguoli pear black spot.",
-   "url": "https://doi.org/10.3390/plants15233725"
-  },
-  {
-   "key": "doi:10.1007/s13399-026-07359-5",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "d127d383ed015f27fa75e09bd460f36e2fe4296a",
-   "doi": "10.1007/s13399-026-07359-5",
-   "pmid": "",
-   "title": "Green hydrothermal synthesis of Ag/Ag2O/GO nanocomposites using Diospyros kaki fruit extract and their application in supercapacitors",
-   "journal": "Biomass Conversion and Biorefinery",
-   "date": "2026-11-27",
-   "authors": "Ayşe Bütün, S. Durmuş, Kübra Zenkin, Deniz Emre, Saadet Dinç, Selehattin Yılmaz",
-   "abstract": "Increasing global energy demand and environmental concerns have heightened interest in supercapacitors offering high power density and long cycle life. In this context, the synergistic effect of graphene oxide (GO) and silver nanoparticles (Ag NPs) plays a significant role in the development of electrode materials. In this study, an eco-friendly Ag/Ag2O/GO nanocomposite was successfully synthesized via a hydrothermal method using Diospyros kaki (D. kaki) fruit extract as a reducing and stabilizing agent. The structural and morphological properties of the synthesized nanocomposite were characterized in detail using FT-IR, UV-Vis, XRD, SEM-EDX, and TEM analyses. The electrochemical performance of the Ag/Ag2O/GO nanocomposite as a supercapacitor electrode was evaluated using CV, GCD, and EIS techniques. The nanocomposite exhibited a specific capacitance of 118.3 F g− 1 in CV and 94.67 F g− 1 in GCD measurements, indicating promising capacitive performance. Ag/Ag2O/GO nanocomposite exhibited remarkable cycling stability, retaining 90.02% of its initial capacitance after 2000 CV cycles, while maintaining stable specific capacitance (45–55 F g− 1) and approximately 100% Coulombic efficiency over 3000 consecutive GCD cycles at 12 A g− 1, confirming that this plant extract-assisted nanocomposite is a promising candidate for advanced energy storage applications.",
-   "url": "https://doi.org/10.1007/s13399-026-07359-5"
-  },
-  {
-   "key": "doi:10.1007/s10068-026-02386-4",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "9b495ace128f6079d2cdfd85ee829729358e5d61",
-   "doi": "10.1007/s10068-026-02386-4",
-   "pmid": "",
-   "title": "Pyrifluquinazon and its 1H metabolite in persimmon: tissue-specific responses to household washing and concentration changes during post-immersion ripening",
-   "journal": "Food Science and Biotechnology",
-   "date": "2026-11-27",
-   "authors": "Tae-Gyu Min, Jae-Woon Baek, Da-Geon Lee, Yong-Won Cho, Yoon-Hee Lee, Won-Geun Oh",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s10068-026-02386-4"
-  },
-  {
    "key": "doi:10.3390/agriculture16232618",
    "groups": [
     "chestnut"
@@ -538,6 +622,23 @@
    "authors": "Zhong-Hao Yu, Ya-Nan Liu, Hai-Yan Wu, Chun-Lei Xue, Feng-Cheng Sun, Xu-Ting Zhang",
    "abstract": "Partial substitution of chemical N fertilizer (N) with sheep manure is promoted as a strategy to improve soil structure and maintain N retention, but profile-scale evidence (0–60 cm) on aggregate-associated N remains limited, since most existing studies are restricted to topsoil layers. A two-year field experiment (2021–2022) was conducted on a semi-arid chestnut soil (Kastanozem, WRB) in Hohhot, Inner Mongolia. Six treatments were compared: no fertilizer (CK), P and K only (PK), conventional NPK, OF1 (1/6 sheep manure N + 1/6 straw N replacing 1/3 chemical N), OF2 (1/3 sheep manure N replacing 1/3 chemical N), and OF3 (100% sheep manure N), with all N-fertilized treatments receiving 240 kg N ha−1. Soil bulk density, total N (TN) concentration and stock, TN stratification ratio, dry-sieved aggregate size distribution, mean weight diameter (MWD), geometric mean diameter (GMD), and aggregate-associated TN stock and contribution were comprehensively measured across the entire 0–60 cm soil profile. Organic substitution reduced 0–10 cm bulk density by 7.2–9.4% relative to NPK and increased the TN concentration in 0–20 cm. OF2 and OF3 increased the proportions of >7 mm and 2–5 mm aggregates and improved MWD and GMD in surface soil; OF3 had the highest values in 2021, whereas OF2 had the highest values in 2022. OF2 increased the contribution of >7 mm and 2–5 mm aggregates to TN in 0–10 cm relative to NPK. The 0–60 cm TN stock under OF2 was comparable to NPK (10.73 vs. 10.31 t ha−1 in 2021; 9.78 vs. 10.25 t ha−1 in 2022), and OF2 maintained a yield comparable to NPK (15.29 vs. 14.95 t ha−1 in 2021; 14.50 vs. 14.19 t ha−1 in 2022), whereas OF3 reduced the yield by 10.6–11.1%. Treatment effects were most pronounced in 0–20 cm and markedly weakened below 20 cm across the measured …",
    "url": "https://doi.org/10.3390/agriculture16232618"
+  },
+  {
+   "key": "doi:10.3390/plants15233725",
+   "groups": [
+    "pear-wild"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "39b4c0ecfd859a79767f606f0033a70493a0f251",
+   "doi": "10.3390/plants15233725",
+   "pmid": "",
+   "title": "Antifungal Effect of Myrtenol Against Black Spot on Yanbian Pingguoli Pears and Its Possible Mechanisms of Action",
+   "journal": "Plants",
+   "date": "2026-11-27",
+   "authors": "R. Zhang, Chen-Yu Hao, Zu-Xin Kou, Yu Fu",
+   "abstract": "Black spot on Yanbian pingguoli pears (Pyrus pyrifolia cv. ‘pingguoli’), caused by Alternaria alternata and A. tenuissima, severely compromises the yield and quality of pingguoli pears. At present, chemical fungicide application remains the dominant control measure for this disease. However, in consideration of the threats of environmental pollution and pathogen fungicide resistance, the development of biopesticides has emerged as a key research focus in the field. Although previous studies have documented that the essential oil of Artemisia sieversiana exhibits antifungal activity against the pathogens, its core active components have not been identified to date. In this study, we extracted essential oil from A. sieversiana in July 2025 and identified 41 constituent compounds via gas chromatography–mass spectrometry (GC-MS). In vitro antifungal bioassays confirmed that myrtenol is one of the primary active ingredients, with a minimum inhibitory concentration (MIC) of 0.06% (v/v) and a minimum fungicidal concentration (MFC) of 0.08% (v/v) against both Alternaria alternata and A. tenuissima. Scanning electron microscopy (SEM) observations revealed that myrtenol treatment induced obvious shrinkage and collapse of fungal spores. 86.2 ± 2.1% of A. alternata spores and 89.7 ± 1.8% of A. tenuissima spores exhibited severe shrinkage and collapse under 1/2 MIC myrtenol treatment. A significant increase in alkaline phosphatase activity and extracellular relative conductivity of the treated pathogens indicated that myrtenol treatment causes damage to cell wall integrity and increases cell membrane permeability. This dual-mode of action provides a theoretical foundation for the development of myrtenol as a natural botanical agent for the control of pingguoli pear black spot.",
+   "url": "https://doi.org/10.3390/plants15233725"
   },
   {
    "key": "doi:10.3390/molecules31234344",
@@ -591,6 +692,40 @@
    "url": "https://doi.org/10.1177/18785093261510636"
   },
   {
+   "key": "doi:10.1007/s13399-026-07359-5",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d127d383ed015f27fa75e09bd460f36e2fe4296a",
+   "doi": "10.1007/s13399-026-07359-5",
+   "pmid": "",
+   "title": "Green hydrothermal synthesis of Ag/Ag2O/GO nanocomposites using Diospyros kaki fruit extract and their application in supercapacitors",
+   "journal": "Biomass Conversion and Biorefinery",
+   "date": "2026-11-27",
+   "authors": "Ayşe Bütün, S. Durmuş, Kübra Zenkin, Deniz Emre, Saadet Dinç, Selehattin Yılmaz",
+   "abstract": "Increasing global energy demand and environmental concerns have heightened interest in supercapacitors offering high power density and long cycle life. In this context, the synergistic effect of graphene oxide (GO) and silver nanoparticles (Ag NPs) plays a significant role in the development of electrode materials. In this study, an eco-friendly Ag/Ag2O/GO nanocomposite was successfully synthesized via a hydrothermal method using Diospyros kaki (D. kaki) fruit extract as a reducing and stabilizing agent. The structural and morphological properties of the synthesized nanocomposite were characterized in detail using FT-IR, UV-Vis, XRD, SEM-EDX, and TEM analyses. The electrochemical performance of the Ag/Ag2O/GO nanocomposite as a supercapacitor electrode was evaluated using CV, GCD, and EIS techniques. The nanocomposite exhibited a specific capacitance of 118.3 F g− 1 in CV and 94.67 F g− 1 in GCD measurements, indicating promising capacitive performance. Ag/Ag2O/GO nanocomposite exhibited remarkable cycling stability, retaining 90.02% of its initial capacitance after 2000 CV cycles, while maintaining stable specific capacitance (45–55 F g− 1) and approximately 100% Coulombic efficiency over 3000 consecutive GCD cycles at 12 A g− 1, confirming that this plant extract-assisted nanocomposite is a promising candidate for advanced energy storage applications.",
+   "url": "https://doi.org/10.1007/s13399-026-07359-5"
+  },
+  {
+   "key": "doi:10.1007/s10068-026-02386-4",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "9b495ace128f6079d2cdfd85ee829729358e5d61",
+   "doi": "10.1007/s10068-026-02386-4",
+   "pmid": "",
+   "title": "Pyrifluquinazon and its 1H metabolite in persimmon: tissue-specific responses to household washing and concentration changes during post-immersion ripening",
+   "journal": "Food Science and Biotechnology",
+   "date": "2026-11-27",
+   "authors": "Tae-Gyu Min, Jae-Woon Baek, Da-Geon Lee, Yong-Won Cho, Yoon-Hee Lee, Won-Geun Oh",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s10068-026-02386-4"
+  },
+  {
    "key": "t:biosynthesized jujube mediated trimetallic ag zn mn nanoparticles supported on graphene oxide new tyrosinase inhibitors ",
    "groups": [
     "jujube"
@@ -618,97 +753,11 @@
    "doi": "10.1002/ece3.74769",
    "pmid": "43101864",
    "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays (&lt;i&gt;Cyanocitta cristata&lt;/i&gt;).",
-   "journal": "",
+   "journal": "Ecology and Evolution",
    "date": "2026-11-26",
    "authors": "Wright JR, Tonra CM, Wilson CC, Matthews SN.",
    "abstract": "Scatter-hoarding by rodents and birds is a key seed dispersal mutualism shaping forest ecosystems dominated by oaks (genus Quercus ) in eastern North America. Two processes of forest change, the ongoing decline of oak and the anticipated reintroduction of American chestnut ( Castanea dentata ; hereafter chestnut), are likely to be strongly influenced by the caching behavior of scatter-hoarding species. One of the most important long-distance dispersers of acorns and chestnuts in eastern North America is the Blue Jay ( Cyanocitta cristata ; hereafter jays). In this study, we assess the seed dispersal effectiveness of jays for chestnut and two species of oak common to the central Appalachians, white oak ( Quercus alba ) and black oak ( Quercus velutina ). We use radio telemetry of tagged seeds to track the initial fate of seeds taken by jays, and to locate cache sites. By planting seeds at cache sites and paired random locations we determine cache site habitat preferences of jays, and track the pilferage rates, germination, stem emergence, and seedling growth of planted seeds. Jays preferred to cache in shrubby early-successional habitat, and cached the three seed species at similar rates (~35%). Dispersal effectiveness was strongly limited by pilferage rates (> 80%), and first-year seedling survival of cached seeds was 2.6% for white oaks, 3.8% for black oaks, and 6.2% for chestnuts. Seed shadows of jay-dispersed seeds did not differ between the tree species, and most cache sites were located within 150 m of the origin sites (max dispersal distance = 460 m). We found some marginal support for the directed dispersal hypothesis, as stem emergence for both oak species was greater at cache sites than random sites. Overall, our results support the idea that jay scatter-hoardi…",
    "url": "https://doi.org/10.1002/ece3.74769"
-  },
-  {
-   "key": "doi:10.3389/fpls.2026.1904846",
-   "groups": [
-    "pear-wild"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "018de5cb10b0e9de643f5f2b2a7af47e74fec1b2",
-   "doi": "10.3389/fpls.2026.1904846",
-   "pmid": "",
-   "title": "Complete chloroplast genome of Pyrus pyrifolia ‘Jindingxiehuasu’ (Rosaceae): insights into its genetic features and phylogenetic relationships",
-   "journal": "Frontiers in Plant Science",
-   "date": "2026-11-26",
-   "authors": "Jie Yang, Xiao-Lin Song, Zi-Ruo Huang, Ning Ren, Shuang Han, Yan-Lei Liu",
-   "abstract": "Pyrus pyrifolia ‘Jindingxiehuasu’ is an economically important Asian pear cultivar widely grown in Ningling County, China. We assembled and characterized its complete chloroplast genome and compared it with other pears and Rosaceae plastomes. The 159,885-bp genome has a typical quadripartite structure and contains 127 annotated genes: 83 protein-coding genes, 36 tRNA genes, and 8 rRNA genes. In an initial chloroplast phylogeny, ‘Jindingxiehuasu’ occurred near several P. pyrifolia and P. bretschneideri cultivars. Expanded Rosaceae and Pyrus - Malus phylogenies provided a broader context for this plastid lineage. Plastome structure and gene order were largely conserved across the compared pears, although small differences occurred at single-copy/inverted-repeat boundaries. The 72 simple sequence repeats were predominantly A/T-rich and concentrated in the large single-copy region. Codon use favored A- or U-ending codons, and nucleotide diversity highlighted the ndhC - trnM - atpE and trnR - atpA intervals as candidate variable regions. An annotation comparison of 63 pear and apple accessions found 73 gene labels recorded in every sample and 46 labels with incomplete sample coverage; apparent missing records require sequence-level validation. Together, these analyses place ‘Jindingxiehuasu’ within a broader Pyrus chloroplast lineage, reveal substantial conservation of plastome structure and gene content among pears, and identify variable regions and gene annotations for further investigation. The new plastome and expanded comparisons provide a foundation for pear germplasm characterization, marker development, and studies of chloroplast genome evolution.",
-   "url": "https://doi.org/10.3389/fpls.2026.1904846"
-  },
-  {
-   "key": "doi:10.1016/j.jpba.2026.117815",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43126044",
-   "doi": "10.1016/j.jpba.2026.117815",
-   "pmid": "43126044",
-   "title": "Integrated characterization, single-marker-normalized profiling, and preliminary bioactivity evaluation of oligosaccharides from Ziziphi Spinosae Semen.",
-   "journal": "",
-   "date": "2026-11-26",
-   "authors": "Zhang X, Liu X, Cao J, Zhang M, Tian M, Liu Y, Liang C, Yao J, Liu R, He B.",
-   "abstract": "Ziziphi Spinosae Semen (ZSS), the dried mature seeds of Ziziphus jujuba Mill. var. spinosa (Bunge) Hu ex H.F. Chou (Rhamnaceae), is consumed as both a food and medicinal material. However, systematic characterization of its low-molecular-weight oligosaccharides remains limited. In this study, a ZSS oligosaccharide fraction was obtained by ethanol precipitation and ultrafiltration, and characterized using high-performance anion-exchange chromatography with pulsed amperometric detection (HPAEC-PAD), gel permeation chromatography, and ultra-high-performance liquid chromatography coupled with quadrupole time-of-flight mass spectrometry (UHPLC-Q-TOF-MS). HPAEC-PAD analysis described the overall monosaccharide composition of the hydrolysed bulk fraction, whereas accurate-mass and MS/MS evidence supported the tentative assignment of 33 oligosaccharide components. Component 19 (m/z 341.1089) was confirmed as maltose using an authentic standard and quantified using an authentic-standard external calibration curve. Five additional concentration-dependent signals were evaluated using maltose-normalized relative responses rather than analyte-specific absolute concentrations. Six independent preparations from the same raw-material batch were used to assess preliminary preparation-process consistency. Multicolored assessment of the analytical procedure yielded an AGREE score of 0.42, an Analytical Eco-Scale score of 86, a BAGI score of 75.0, and an RGB12 overall white score of 64.2. In an acute E. coli challenge model, pretreatment was associated with a lower 72-h mortality proportion and altered host-response endpoints. Pooled plasma from treated rats produced cell-type-dependent viability effects. These findings provide a bounded analytical framework and preliminary biological obse…",
-   "url": "https://doi.org/10.1016/j.jpba.2026.117815"
-  },
-  {
-   "key": "doi:10.1039/d6ra07330a",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43101629",
-   "doi": "10.1039/d6ra07330a",
-   "pmid": "43101629",
-   "title": "Biosynthesized jujube mediated trimetallic (Ag-Zn-Mn) nanoparticles supported on graphene oxide: new tyrosinase inhibitors with environmental remediation applications.",
-   "journal": "",
-   "date": "2026-11-26",
-   "authors": "Shah Z, Hafsa H, Khan M, Shah L, Ali W, Ali B, Matinise N, Shaheen K.",
-   "abstract": "A novel green and eco-friendly procedure for the synthesis of Ziziphus mauritiana Lam. based trimetallic silver-zinc-manganese supported on graphene oxide (ZML-AZM@GO) nanoparticles (NPs) has been developed. The study focuses on the successful use of the stem extract of ZML as a natural reducing and stabilizing agent. The synthesis of the NPs has been confirmed with the help of various analytical techniques like UV-vis spectroscopy, FTIR, XRD, EDX, TGA, and SEM analysis. These techniques successfully revealed that a homogeneous combination of crystallite Ag, ZnO, and MnO, NPs has been produced over the partly exfoliated structure of GO. TGA illustrated improved thermal stability whereas SEM images showed that the amount of GO makes the nano-sheets uniform porous structures with less aggregation. The ZML-AZM@GO, NPs illustrated satisfactory catalytic activity in the reduction of risky nitro-aromatic pollutants like 2-nitrophenol, 4-nitrophenol, 4-nitroaniline, picric acid, and 2,4-dinitrophenyhydrazone, showing reduction effectiveness of around 99 percent within just a few minutes after the addition of NaBH 4 . Also, the NPs exhibited excellent catalytic action during the breakdown of many organic dyes like methylene blue, methyl orange, rhodamine B, crystal violet, brilliant green, eosin Y, and indigo carmine, showing degradation efficiency ranged from (97-98) percent. The NPs were shown to work efficiently against a mixture of organic pollutants. Also, besides its catalytic property, the biosynthesized NPs have shown a remarkable in vitro inhibitory effect against both human and fungal tyrosinase with no toxicity, confirming its applicable biopharmaceutical properties. High multifunctional activity is displayed with the contribution of effective linking of Ag-Zn-Mn-NPs…",
-   "url": "https://doi.org/10.1039/d6ra07330a"
-  },
-  {
-   "key": "doi:10.1016/j.molp.2026.11.011",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43099931",
-   "doi": "10.1016/j.molp.2026.11.011",
-   "pmid": "43099931",
-   "title": "Development of Rubus hirsutus as a woody-plant model system.",
-   "journal": "",
-   "date": "2026-11-26",
-   "authors": "Liu H, Chen R, Zeng Z, Xu D, Wang L, Liu J, Zhang Y, Chen H, Liu Z, He Y, Liang M, Zhang T, Shang J, Zhao Q, Yuan YW, Ning G.",
-   "abstract": "Model systems for long-lived woody plants are urgently needed to accelerate research in plant, evolutionary, and synthetic biology. Ideal model systems should combine well-annotated genomes with robust, user-friendly transformation and genome-editing platforms, as well as efficient strategies for multigene pyramiding. Here, we established a model system based on the woody shrub hirsute raspberry (Rubus hirsutus). First, we de novo assembled two telomere-to-telomere (T2T) Rosoideae genomes. Transcriptomic and pan-genomic analyses revealed extensive gene-level and genome-level diversification within these Rosoideae genomes, underpinning remarkable phenotypic variation across hundreds of wild species and thousands of cultivars. We then developed a leaf-based, tissue-culture-free, antibiotic-free transformation method and an Agrobacterium rhizogenes-mediated gene editing approach for R. hirsutus. We used these methods to establish an efficient sequential transformation strategy for multigene pyramiding and also generated early-flowering transgenic lines of R. hirsutus. Using our newly designed system, we rapidly and stably transformed R. hirsutus with approximately 500 genes and functionally characterized a series of genes and regulatory networks. This de novo-designed, long-lived woody-plant model system, which was derived from phylogenetically close but taxonomically diverse lineages, should greatly accelerate the advancement of our fundamental knowledge and advance translational research in plants.",
-   "url": "https://doi.org/10.1016/j.molp.2026.11.011"
-  },
-  {
-   "key": "doi:10.3390/f17121431",
-   "groups": [
-    "oak",
-    "forest-genomics"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "e22de81da8528b89cce1b0893ca151d1d9992989",
-   "doi": "10.3390/f17121431",
-   "pmid": "",
-   "title": "Pan-Genomics of Forest Trees and Woody Perennial Crops: Current Advances, Challenges, and Future Perspectives",
-   "journal": "Forests",
-   "date": "2026-11-26",
-   "authors": "Ming-Cheng Wang, Li-Yang Xi",
-   "abstract": "Forest trees and woody perennial crops are key terrestrial and agroforestry resources, but their genomic study has long been constrained by large, repetitive, and highly heterozygous genomes, long generation cycles, and limited sampling. A single genome captures only a fraction of intraspecific and interspecific diversity, leaving structural variants (SVs), increasingly associated with adaptation and phenotypic divergence, largely undetected. Pan-genomics integrates multiple genomes to define core, dispensable, and private sequences and resolve SVs. Yet most forest tree pan-genomes remain taxonomically narrow, based on limited accessions and heterogeneous pipelines. Many adaptive associations remain correlative, and causal validation is rare. This narrative review summarizes advances across Populus, Quercus, Eucalyptus, Fraxinus, Hevea, and selected woody perennial crops as comparative examples, and highlights gaps in conifers such as Pinus and Picea. We review insights into SV-mediated regulation, gene presence/absence variation, private genes, and adaptive introgression. We discuss challenges in genome complexity, resource imbalance, SV detection, causal validation, and mechanistic interpretation. Finally, we outline future directions integrating pan-genome graphs, artificial intelligence, and multi-omics for climate-resilient breeding and conservation. We stress that pan-genomes are infrastructure, not explanation, and that catalogued diversity must be distinguished from validated adaptation.",
-   "url": "https://doi.org/10.3390/f17121431"
   },
   {
    "key": "doi:10.3389/fvets.2026.1986041",
@@ -762,6 +811,57 @@
    "url": "https://doi.org/10.1186/s42483-026-00476-z"
   },
   {
+   "key": "doi:10.3389/fpls.2026.1904846",
+   "groups": [
+    "pear-wild"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "018de5cb10b0e9de643f5f2b2a7af47e74fec1b2",
+   "doi": "10.3389/fpls.2026.1904846",
+   "pmid": "",
+   "title": "Complete chloroplast genome of Pyrus pyrifolia ‘Jindingxiehuasu’ (Rosaceae): insights into its genetic features and phylogenetic relationships",
+   "journal": "Frontiers in Plant Science",
+   "date": "2026-11-26",
+   "authors": "Jie Yang, Xiao-Lin Song, Zi-Ruo Huang, Ning Ren, Shuang Han, Yan-Lei Liu",
+   "abstract": "Pyrus pyrifolia ‘Jindingxiehuasu’ is an economically important Asian pear cultivar widely grown in Ningling County, China. We assembled and characterized its complete chloroplast genome and compared it with other pears and Rosaceae plastomes. The 159,885-bp genome has a typical quadripartite structure and contains 127 annotated genes: 83 protein-coding genes, 36 tRNA genes, and 8 rRNA genes. In an initial chloroplast phylogeny, ‘Jindingxiehuasu’ occurred near several P. pyrifolia and P. bretschneideri cultivars. Expanded Rosaceae and Pyrus - Malus phylogenies provided a broader context for this plastid lineage. Plastome structure and gene order were largely conserved across the compared pears, although small differences occurred at single-copy/inverted-repeat boundaries. The 72 simple sequence repeats were predominantly A/T-rich and concentrated in the large single-copy region. Codon use favored A- or U-ending codons, and nucleotide diversity highlighted the ndhC - trnM - atpE and trnR - atpA intervals as candidate variable regions. An annotation comparison of 63 pear and apple accessions found 73 gene labels recorded in every sample and 46 labels with incomplete sample coverage; apparent missing records require sequence-level validation. Together, these analyses place ‘Jindingxiehuasu’ within a broader Pyrus chloroplast lineage, reveal substantial conservation of plastome structure and gene content among pears, and identify variable regions and gene annotations for further investigation. The new plastome and expanded comparisons provide a foundation for pear germplasm characterization, marker development, and studies of chloroplast genome evolution.",
+   "url": "https://doi.org/10.3389/fpls.2026.1904846"
+  },
+  {
+   "key": "doi:10.1016/j.jpba.2026.117815",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43126044",
+   "doi": "10.1016/j.jpba.2026.117815",
+   "pmid": "43126044",
+   "title": "Integrated characterization, single-marker-normalized profiling, and preliminary bioactivity evaluation of oligosaccharides from Ziziphi Spinosae Semen.",
+   "journal": "",
+   "date": "2026-11-26",
+   "authors": "Zhang X, Liu X, Cao J, Zhang M, Tian M, Liu Y, Liang C, Yao J, Liu R, He B.",
+   "abstract": "Ziziphi Spinosae Semen (ZSS), the dried mature seeds of Ziziphus jujuba Mill. var. spinosa (Bunge) Hu ex H.F. Chou (Rhamnaceae), is consumed as both a food and medicinal material. However, systematic characterization of its low-molecular-weight oligosaccharides remains limited. In this study, a ZSS oligosaccharide fraction was obtained by ethanol precipitation and ultrafiltration, and characterized using high-performance anion-exchange chromatography with pulsed amperometric detection (HPAEC-PAD), gel permeation chromatography, and ultra-high-performance liquid chromatography coupled with quadrupole time-of-flight mass spectrometry (UHPLC-Q-TOF-MS). HPAEC-PAD analysis described the overall monosaccharide composition of the hydrolysed bulk fraction, whereas accurate-mass and MS/MS evidence supported the tentative assignment of 33 oligosaccharide components. Component 19 (m/z 341.1089) was confirmed as maltose using an authentic standard and quantified using an authentic-standard external calibration curve. Five additional concentration-dependent signals were evaluated using maltose-normalized relative responses rather than analyte-specific absolute concentrations. Six independent preparations from the same raw-material batch were used to assess preliminary preparation-process consistency. Multicolored assessment of the analytical procedure yielded an AGREE score of 0.42, an Analytical Eco-Scale score of 86, a BAGI score of 75.0, and an RGB12 overall white score of 64.2. In an acute E. coli challenge model, pretreatment was associated with a lower 72-h mortality proportion and altered host-response endpoints. Pooled plasma from treated rats produced cell-type-dependent viability effects. These findings provide a bounded analytical framework and preliminary biological obse…",
+   "url": "https://doi.org/10.1016/j.jpba.2026.117815"
+  },
+  {
+   "key": "doi:10.1039/d6ra07330a",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43101629",
+   "doi": "10.1039/d6ra07330a",
+   "pmid": "43101629",
+   "title": "Biosynthesized jujube mediated trimetallic (Ag-Zn-Mn) nanoparticles supported on graphene oxide: new tyrosinase inhibitors with environmental remediation applications.",
+   "journal": "RSC Advances",
+   "date": "2026-11-26",
+   "authors": "Shah Z, Hafsa H, Khan M, Shah L, Ali W, Ali B, Matinise N, Shaheen K.",
+   "abstract": "A novel green and eco-friendly procedure for the synthesis of Ziziphus mauritiana Lam. based trimetallic silver-zinc-manganese supported on graphene oxide (ZML-AZM@GO) nanoparticles (NPs) has been developed. The study focuses on the successful use of the stem extract of ZML as a natural reducing and stabilizing agent. The synthesis of the NPs has been confirmed with the help of various analytical techniques like UV-vis spectroscopy, FTIR, XRD, EDX, TGA, and SEM analysis. These techniques successfully revealed that a homogeneous combination of crystallite Ag, ZnO, and MnO, NPs has been produced over the partly exfoliated structure of GO. TGA illustrated improved thermal stability whereas SEM images showed that the amount of GO makes the nano-sheets uniform porous structures with less aggregation. The ZML-AZM@GO, NPs illustrated satisfactory catalytic activity in the reduction of risky nitro-aromatic pollutants like 2-nitrophenol, 4-nitrophenol, 4-nitroaniline, picric acid, and 2,4-dinitrophenyhydrazone, showing reduction effectiveness of around 99 percent within just a few minutes after the addition of NaBH 4 . Also, the NPs exhibited excellent catalytic action during the breakdown of many organic dyes like methylene blue, methyl orange, rhodamine B, crystal violet, brilliant green, eosin Y, and indigo carmine, showing degradation efficiency ranged from (97-98) percent. The NPs were shown to work efficiently against a mixture of organic pollutants. Also, besides its catalytic property, the biosynthesized NPs have shown a remarkable in vitro inhibitory effect against both human and fungal tyrosinase with no toxicity, confirming its applicable biopharmaceutical properties. High multifunctional activity is displayed with the contribution of effective linking of Ag-Zn-Mn-NPs…",
+   "url": "https://doi.org/10.1039/d6ra07330a"
+  },
+  {
    "key": "doi:10.70114/acmsr.2026.9.1.p178",
    "groups": [
     "jujube"
@@ -796,6 +896,40 @@
    "url": "https://doi.org/10.56093/ijas.v79i12.2562"
   },
   {
+   "key": "doi:10.1016/j.molp.2026.11.011",
+   "groups": [
+    "raspberry"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43099931",
+   "doi": "10.1016/j.molp.2026.11.011",
+   "pmid": "43099931",
+   "title": "Development of Rubus hirsutus as a woody-plant model system.",
+   "journal": "",
+   "date": "2026-11-26",
+   "authors": "Liu H, Chen R, Zeng Z, Xu D, Wang L, Liu J, Zhang Y, Chen H, Liu Z, He Y, Liang M, Zhang T, Shang J, Zhao Q, Yuan YW, Ning G.",
+   "abstract": "Model systems for long-lived woody plants are urgently needed to accelerate research in plant, evolutionary, and synthetic biology. Ideal model systems should combine well-annotated genomes with robust, user-friendly transformation and genome-editing platforms, as well as efficient strategies for multigene pyramiding. Here, we established a model system based on the woody shrub hirsute raspberry (Rubus hirsutus). First, we de novo assembled two telomere-to-telomere (T2T) Rosoideae genomes. Transcriptomic and pan-genomic analyses revealed extensive gene-level and genome-level diversification within these Rosoideae genomes, underpinning remarkable phenotypic variation across hundreds of wild species and thousands of cultivars. We then developed a leaf-based, tissue-culture-free, antibiotic-free transformation method and an Agrobacterium rhizogenes-mediated gene editing approach for R. hirsutus. We used these methods to establish an efficient sequential transformation strategy for multigene pyramiding and also generated early-flowering transgenic lines of R. hirsutus. Using our newly designed system, we rapidly and stably transformed R. hirsutus with approximately 500 genes and functionally characterized a series of genes and regulatory networks. This de novo-designed, long-lived woody-plant model system, which was derived from phylogenetically close but taxonomically diverse lineages, should greatly accelerate the advancement of our fundamental knowledge and advance translational research in plants.",
+   "url": "https://doi.org/10.1016/j.molp.2026.11.011"
+  },
+  {
+   "key": "doi:10.3390/f17121431",
+   "groups": [
+    "forest-genomics"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "e22de81da8528b89cce1b0893ca151d1d9992989",
+   "doi": "10.3390/f17121431",
+   "pmid": "",
+   "title": "Pan-Genomics of Forest Trees and Woody Perennial Crops: Current Advances, Challenges, and Future Perspectives",
+   "journal": "Forests",
+   "date": "2026-11-26",
+   "authors": "Ming-Cheng Wang, Li-Yang Xi",
+   "abstract": "Forest trees and woody perennial crops are key terrestrial and agroforestry resources, but their genomic study has long been constrained by large, repetitive, and highly heterozygous genomes, long generation cycles, and limited sampling. A single genome captures only a fraction of intraspecific and interspecific diversity, leaving structural variants (SVs), increasingly associated with adaptation and phenotypic divergence, largely undetected. Pan-genomics integrates multiple genomes to define core, dispensable, and private sequences and resolve SVs. Yet most forest tree pan-genomes remain taxonomically narrow, based on limited accessions and heterogeneous pipelines. Many adaptive associations remain correlative, and causal validation is rare. This narrative review summarizes advances across Populus, Quercus, Eucalyptus, Fraxinus, Hevea, and selected woody perennial crops as comparative examples, and highlights gaps in conifers such as Pinus and Picea. We review insights into SV-mediated regulation, gene presence/absence variation, private genes, and adaptive introgression. We discuss challenges in genome complexity, resource imbalance, SV detection, causal validation, and mechanistic interpretation. Finally, we outline future directions integrating pan-genome graphs, artificial intelligence, and multi-omics for climate-resilient breeding and conservation. We stress that pan-genomes are infrastructure, not explanation, and that catalogued diversity must be distinguished from validated adaptation.",
+   "url": "https://doi.org/10.3390/f17121431"
+  },
+  {
    "key": "t:from selection to seedlings tracking the fate of chestnuts and acorns cached by blue jays cyanocitta cristata",
    "groups": [
     "chestnut"
@@ -813,21 +947,21 @@
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811752/?tool=EBI"
   },
   {
-   "key": "doi:10.3390/foods15234236",
+   "key": "doi:10.3390/methane5040041",
    "groups": [
-    "persimmon"
+    "chestnut"
    ],
-   "cat": "fruit",
+   "cat": "genome",
    "source": "semanticscholar",
-   "id": "d187b2e71a2d7be7bd7be1970c4199acde317c09",
-   "doi": "10.3390/foods15234236",
+   "id": "2a6de4907fad001bcb75033530e8df852bc80ff6",
+   "doi": "10.3390/methane5040041",
    "pmid": "",
-   "title": "Moisture Migration Kinetics and Texture Evolution Mechanism of Persimmon Slices Dried by Heat Pump",
-   "journal": "Foods",
+   "title": "Low-Dose Tannin Supplementation in Grazing Cow–Calf Pairs: Methane Emissions, Nitrogen Status, and Performance",
+   "journal": "Methane",
    "date": "2026-11-25",
-   "authors": "Yu-Feng Huang, Xiao-Xian Tang, Zhaokun Xian, A. Ren, Zhen-Hua Duan, Qiao Zhang",
-   "abstract": "Persimmon slices were used to elucidate the coupling mechanism among process parameters, moisture migration, microstructure, and macroscopic quality during heat pump drying and to determine suitable parameters. LF-NMR and MRI non-destructively characterized moisture state, distribution, and migration kinetics at 50, 60, and 70 °C and thicknesses of 2, 3, and 4 mm. LF-NMR distinguished free, immobilized, and bound water; dry-basis moisture content correlated linearly with total peak area (R2 > 0.96, p < 0.01). MRI revealed non-uniform dehydration from exterior to interior. Higher temperature and thinner slices enhanced mass transfer and shortened drying. Color showed a significant temperature–thickness interaction (p < 0.05), with weaker temperature-induced deterioration in thin slices; hardness and adhesiveness depended mainly on thickness (p < 0.05). At 60 °C and 2 mm, ∆E was lowest (19.41), with drying time 37.5% shorter than at 50 °C. High drying parameters may disrupt cellular structure, damage tannin cells, and cause pore expansion and shell formation, exacerbating quality deterioration. The shift from rapid free-water evaporation to slow bound-water diffusion explains the later decline in drying rate and microstructure densification. This study provides a basis for precise optimization of heat pump drying of persimmon slices and for moisture regulation and quality control in similar fruits and vegetables.",
-   "url": "https://doi.org/10.3390/foods15234236"
+   "authors": "Horacio P. Blanchard, B. I. Muzzo, N. Dilorenzo, S. Lagrange, Xin Dai, C. Cabral",
+   "abstract": "Declining forage quality may constrain nutrient supply and increase enteric methane (CH4) emissions in grazing cow–calf systems. Over 2 yr, 24 Angus cow–calf pairs/yr grazed smooth bromegrass and received 1 kg/cow/day dried distiller’s grains with solubles (Control) or the same supplement plus 65 g/cow/d of a quebracho–chestnut tannin extract blend (TT; 3 paddocks/treatment). Following baseline, cattle grazed three 14 d periods as forage quality declined. Treatment did not affect standing herbage biomass, urinary or fecal N responses, or cow–calf performance (p > 0.05). Blood urea nitrogen and fecal ADF showed treatment × period interactions (p 0.05), although both declined across periods (p 0.05). These differences warrant further evaluation across broader inclusion rates and greater paddock replication to assess potential gains in nutrient use and environmental efficiency in cow–calf systems grazing progressively nutrient-limited grass monocultures.",
+   "url": "https://doi.org/10.3390/methane5040041"
   },
   {
    "key": "doi:10.3389/fpls.2026.1984287",
@@ -847,21 +981,38 @@
    "url": "https://doi.org/10.3389/fpls.2026.1984287"
   },
   {
-   "key": "doi:10.3390/methane5040041",
+   "key": "doi:10.3390/foods15234236",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d187b2e71a2d7be7bd7be1970c4199acde317c09",
+   "doi": "10.3390/foods15234236",
+   "pmid": "",
+   "title": "Moisture Migration Kinetics and Texture Evolution Mechanism of Persimmon Slices Dried by Heat Pump",
+   "journal": "Foods",
+   "date": "2026-11-25",
+   "authors": "Yu-Feng Huang, Xiao-Xian Tang, Zhaokun Xian, A. Ren, Zhen-Hua Duan, Qiao Zhang",
+   "abstract": "Persimmon slices were used to elucidate the coupling mechanism among process parameters, moisture migration, microstructure, and macroscopic quality during heat pump drying and to determine suitable parameters. LF-NMR and MRI non-destructively characterized moisture state, distribution, and migration kinetics at 50, 60, and 70 °C and thicknesses of 2, 3, and 4 mm. LF-NMR distinguished free, immobilized, and bound water; dry-basis moisture content correlated linearly with total peak area (R2 > 0.96, p < 0.01). MRI revealed non-uniform dehydration from exterior to interior. Higher temperature and thinner slices enhanced mass transfer and shortened drying. Color showed a significant temperature–thickness interaction (p < 0.05), with weaker temperature-induced deterioration in thin slices; hardness and adhesiveness depended mainly on thickness (p < 0.05). At 60 °C and 2 mm, ∆E was lowest (19.41), with drying time 37.5% shorter than at 50 °C. High drying parameters may disrupt cellular structure, damage tannin cells, and cause pore expansion and shell formation, exacerbating quality deterioration. The shift from rapid free-water evaporation to slow bound-water diffusion explains the later decline in drying rate and microstructure densification. This study provides a basis for precise optimization of heat pump drying of persimmon slices and for moisture regulation and quality control in similar fruits and vegetables.",
+   "url": "https://doi.org/10.3390/foods15234236"
+  },
+  {
+   "key": "doi:10.1007/s11627-026-10723-9",
    "groups": [
     "chestnut"
    ],
    "cat": "genome",
    "source": "semanticscholar",
-   "id": "2a6de4907fad001bcb75033530e8df852bc80ff6",
-   "doi": "10.3390/methane5040041",
+   "id": "3d2f9cac3328a8767019c24ac42c71b333ccdf67",
+   "doi": "10.1007/s11627-026-10723-9",
    "pmid": "",
-   "title": "Low-Dose Tannin Supplementation in Grazing Cow–Calf Pairs: Methane Emissions, Nitrogen Status, and Performance",
-   "journal": "Methane",
-   "date": "2026-11-25",
-   "authors": "Horacio P. Blanchard, B. I. Muzzo, N. Dilorenzo, S. Lagrange, Xin Dai, C. Cabral",
-   "abstract": "Declining forage quality may constrain nutrient supply and increase enteric methane (CH4) emissions in grazing cow–calf systems. Over 2 yr, 24 Angus cow–calf pairs/yr grazed smooth bromegrass and received 1 kg/cow/day dried distiller’s grains with solubles (Control) or the same supplement plus 65 g/cow/d of a quebracho–chestnut tannin extract blend (TT; 3 paddocks/treatment). Following baseline, cattle grazed three 14 d periods as forage quality declined. Treatment did not affect standing herbage biomass, urinary or fecal N responses, or cow–calf performance (p > 0.05). Blood urea nitrogen and fecal ADF showed treatment × period interactions (p 0.05), although both declined across periods (p 0.05). These differences warrant further evaluation across broader inclusion rates and greater paddock replication to assess potential gains in nutrient use and environmental efficiency in cow–calf systems grazing progressively nutrient-limited grass monocultures.",
-   "url": "https://doi.org/10.3390/methane5040041"
+   "title": "Evaluation of Rhododendron luteum sweet-based carbon dots and sucrose doses on chestnut micropropagation using machine learning and molecular docking analysis",
+   "journal": "Plant",
+   "date": "2026-11-24",
+   "authors": "B. Akyüz, I. H. Hatipoglu, Ayşe Akyüz, E. Aytar, Abidin Gümrükçüoğlu, E. I. Torunoğlu",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11627-026-10723-9"
   },
   {
    "key": "doi:10.21203/rs.3.rs-11829839/v1",
@@ -896,23 +1047,6 @@
    "authors": "S. Okajima, M. Masumoto",
    "abstract": "Two new species of the genus Ponticulothrips from Japan are described, in addition to the previously known species, P. diospyrosi Haga & Okajima. All are associated with deciduous broad-leaved persimmon trees in the genus Diospyros [Ebenaceae]. P. yamatoae sp. nov. induces margin-roll galls on the young leaves of Diospyros japonica, whereas P. diospyrosi induces similar galls on Diospyros kaki (=commonly cultivated persimmon). The remaining species, P. nakaoi sp. nov., invades galls induced by both P. diospyrosi and P. yamatoae and preys on the immature stages of these gall-inducing thrips. An illustrated key is provided for the four congeners.",
    "url": "https://doi.org/10.11646/zootaxa.5909.5.4"
-  },
-  {
-   "key": "doi:10.1007/s11627-026-10723-9",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "3d2f9cac3328a8767019c24ac42c71b333ccdf67",
-   "doi": "10.1007/s11627-026-10723-9",
-   "pmid": "",
-   "title": "Evaluation of Rhododendron luteum sweet-based carbon dots and sucrose doses on chestnut micropropagation using machine learning and molecular docking analysis",
-   "journal": "Plant",
-   "date": "2026-11-24",
-   "authors": "B. Akyüz, I. H. Hatipoglu, Ayşe Akyüz, E. C. Aytar, Abidin Gümrükçüoğlu, E. I. Torunoğlu",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s11627-026-10723-9"
   },
   {
    "key": "doi:10.1016/j.plaphy.2026.112006",
@@ -1763,91 +1897,6 @@
    "authors": "Fager D, Al Rwahnih M, Mollov D.",
    "abstract": "Rubus species are native to six continents and are grown commercially around the world. Production of raspberries and blackberries in the United States alone is over 100,000 metric tons. Global production and transport require prevention of both endemic and exotic diseases through clean plant programs and certification testing. While graft bioassay has been the standard in certification programs for pathogen detection, high throughput sequencing (HTS) has the potential to streamline the testing process and identify pathogens more effectively. In this study, HTS was evaluated for virus detection compared to graft bioassay in Rubus plants. Leaves from 71 donor plants were grafted onto three replicates of Rubus occidentalis 'Munger' black raspberry indicator plants and monitored for symptom expression over eight weeks and again after natural winter dormancy. Donor leaves were analyzed by HTS for the presence of viral sequences. The experiment was repeated twice with six replicates per donor plant across both experiments and 426 indicators total. HTS detected 20 virus species across all donors with up to six viruses in a single plant. Virus detection by HTS and graft bioassay did not correlate well. HTS detected viruses in 100% of donors while 45% of grafted indicators were asymptomatic by eight weeks after grafting and 61% asymptomatic after dormancy. Results indicate HTS is more effective at detecting viral infections, even when grafted plants are subject to natural dormancy.",
    "url": "https://doi.org/10.1094/pdis-06-26-1241-re"
-  },
-  {
-   "key": "doi:10.21203/rs.3.rs-11340609/v1",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "preprint",
-   "id": "PPR1365623",
-   "doi": "10.21203/rs.3.rs-11340609/v1",
-   "pmid": "",
-   "title": "Physiological and biochemical responses of chestnut cultivars to drought and rewatering",
-   "journal": "Research Square",
-   "date": "2026-11-12",
-   "authors": "Marques T, Ferreira-Pinto A, Pinto T, Gomes-Laranjo J.",
-   "abstract": "Abstract Drought is an increasingly important constraint for chestnut cultivation in Mediterranean regions, where recurrent summer water deficits can restrict plant performance and compromise recovery after stress release. In Castanea sativa Mill., drought resilience depends on the coordinated adjustment of physiological and biochemical traits rather than on the behaviour of a single marker. This study evaluated three Portuguese chestnut cultivars, Judia, Longal, and Martaínha, grafted onto CA-90 rootstock, together with non-grafted CA-90 plants, under controlled drought and rewatering conditions. Plants were assessed at the initial irrigated phase (IP), after 7 days of irrigation withdrawal (NIP), and after 30 days of rewatering (RIP). Net photosynthesis, transpiration, leaf temperature, soluble sugars, starch, soluble proteins, electrolyte leakage, catalase (CAT), ascorbate peroxidase (APX), total phenolic compounds, total flavonoids, and ferric reducing antioxidant power (FRAP) were analysed. Drought reduced gas exchange in all plant materials and increased leaf temperature, indicating marked functional impairment under water deficit. Longal and Martaínha maintained comparatively higher physiological performance during drought and showed the strongest recovery after rewatering, whereas CA-90 displayed the lowest gas-exchange rates, greater starch depletion, and higher membrane damage. Soluble sugars, soluble proteins, CAT, and APX increased during drought, while starch declined in all cultivars. In contrast, phenolics, flavonoids, and FRAP decreased under water deficit and recovered partially or substantially after rewatering. Overall, the results show that drought resilience in chestnut is a dynamic trait shaped by the integration of gas exchange regulation, carbon …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11340609/v1"
-  },
-  {
-   "key": "doi:10.3390/molecules31224077",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "96a7ad7c63b3702cfc5fe4aeefdba19eba2e6c77",
-   "doi": "10.3390/molecules31224077",
-   "pmid": "",
-   "title": "Unveiling the Chemical Signature of Abruzzo Bee Pollen: Markers of Authenticity, Bioactive Phytochemicals and Antioxidant Activity",
-   "journal": "Molecules",
-   "date": "2026-11-12",
-   "authors": "Chiara Collevecchio, F. Epifano, S. Genovese, Serena Fiorito",
-   "abstract": "Bee pollen is a complex natural matrix rich in bioactive compounds, a valuable source with high nutritional value. Its chemical composition is highly variable and is influenced by botanical origin and geographical area, posing significant challenges for quality control and authentication. In this study, the volatile and semi-volatile fingerprints of Abruzzo bee pollen samples were investigated by HS–GC–MS and GC–MS, enabling the identification of 61 compounds. GC–MS profiling revealed distinct chemical patterns among the investigated bee-pollen samples, with multifloral samples (MP7–MP13) and chestnut pollen (CP1–CP2) showing a similar profile associated with the occurrence of linoleic acid. Moreover, the aldehydic volatile fingerprint further contributed potential chemical markers of botanical and territorial origin, particularly hexanal and nonanal, which may represent characteristic volatile markers of this botanical source, while 3-methylbutanal as well as sulphureous compounds contributed to the distinctive volatile profile of MP1 and MP2. These latter exhibited a distinctive phytochemical profile characterized by umbelliferon (UMB) and 7-isopentenyloxycoumarin (7-IPC), compounds with recognized bioactive properties that may contribute to the functional value of bee pollen. Antioxidant capacity was evaluated using ABTS and DPPH radical scavenging assays. The highest antioxidant activity was observed in MP1 and MP2, potentially reflecting the contribution of oxyprenylated coumarins. The presence of these coumarin derivatives may also provide insights into the botanical origin of the samples and their potential chemotaxonomic relevance. Principal component analysis (PCA) revealed clear chemical distinctions associated with botanical origin, effectively discriminating…",
-   "url": "https://doi.org/10.3390/molecules31224077"
-  },
-  {
-   "key": "doi:10.1094/pdis-09-26-1757-re",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43018667",
-   "doi": "10.1094/pdis-09-26-1757-re",
-   "pmid": "43018667",
-   "title": "A novel partitivirus induces hypovirulence and increases pyraclostrobin sensitivity in the phytopathogenic fungus &lt;i&gt;Lasiodiplodia ziziphi&lt;/i&gt;.",
-   "journal": "Plant Disease",
-   "date": "2026-11-12",
-   "authors": "Wang Y, Gao X, Xie S, Guo Y, Wu H, Zhou F, Yu H, Zhang M.",
-   "abstract": "Lasiodiplodia ziziphi causes canker disease in jujube and other woody plants. Its control relies mainly on fungicides. Mycoviruses that cause hypovirulence are an emerging option for the biological control of fungal diseases. In this study, we identified a novel double-stranded RNA (dsRNA) mycovirus, Lasiodiplodia ziziphi partitivirus 1 (LzPV1), from L. ziziphi strain CDZM004. The LzPV1 genome consists of two dsRNA segments. dsRNA1 (1,905 bp) encodes an RNA-dependent RNA polymerase (RdRp), and dsRNA2 (1,773 bp) encodes a capsid protein (CP). The genome is packaged into isometric virions about 32 nm in diameter. Phylogenetic analysis of the RdRp and CP placed LzPV1 in the genus Alphapartitivirus of the family Partitiviridae. LzPV1 was transmitted horizontally through hyphal anastomosis and vertically through conidia. LzPV1 infection reduced the virulence of L. ziziphi, changed its hyphal morphology, and increased fungal sensitivity to the fungicide pyraclostrobin. This is the first mycovirus reported in L. ziziphi and the first partitivirus described in the genus Lasiodiplodia. LzPV1 is a promising biocontrol resource for jujube canker disease.",
-   "url": "https://doi.org/10.1094/pdis-09-26-1757-re"
-  },
-  {
-   "key": "doi:10.3390/nu18223760",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "f7b6eff823bc9f1e1c5f5570859a5e0b6a3a722c",
-   "doi": "10.3390/nu18223760",
-   "pmid": "",
-   "title": "Protective Effects of Ziziphus jujuba Mill. Leaves Against Metabolic Dysfunction-Associated Steatotic Liver Disease Are Associated with Gut Microbiota and Hepatic Metabolic Remodeling",
-   "journal": "Nutrients",
-   "date": "2026-11-12",
-   "authors": "Tian-Shuo Zhang, Dong-Sheng Jia, Hui-Yi Zhang, Guang-Zhao Zhou, Jie Liu, Jia-Tian Gu",
-   "abstract": "Background: Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent chronic liver disorder with limited effective pharmacological treatments. Ziziphus jujuba Mill. leaves (ZJL) contain multiple bioactive compounds, but their effects on MASLD and underlying mechanisms remain unclear. Methods: The chemical constituents of ethanolic ZJL extract were characterized using UHPLC-Q-Orbitrap MS. A high-fat diet (HFD)-induced MASLD mouse model was used to evaluate its protective effects. Serum biochemical parameters, liver histopathology, and inflammatory indicators were assessed. Gut microbiota and hepatic metabolic alterations were investigated using 16S rDNA sequencing and untargeted metabolomics, respectively. Potential microbiota–metabolite associations and key regulatory targets were further explored by correlation analysis, molecular docking, and qRT-PCR. Results: Fifty-five compounds were identified in ZJL, mainly flavonoids, organic acids, and triterpenoids. ZJL treatment significantly reduced HFD-induced body weight gain, dyslipidemia, hyperglycemia, hepatic injury, inflammation, and lipid accumulation. ZJL also partially restored gut microbial homeostasis, particularly by decreasing the abundances of Blautia and Dorea. Metabolomic analysis indicated that glycerophospholipid metabolism was the major affected pathway, together with fatty acid biosynthesis and cytochrome P450-related metabolism. Microbial alterations were closely associated with lipid-related metabolites. Moreover, ZJL downregulated key genes, including Pla2g2a, Fasn, and Cyp2e1. Conclusions: ZJL alleviated HFD-induced MASLD, accompanied by coordinated alterations in gut microbiota composition, hepatic metabolism, and lipid-related gene expression, suggesting that these changes may…",
-   "url": "https://doi.org/10.3390/nu18223760"
-  },
-  {
-   "key": "doi:10.1038/s42003-026-11289-3",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43020862",
-   "doi": "10.1038/s42003-026-11289-3",
-   "pmid": "43020862",
-   "title": "Multi-omics analyses reveal dynamic interactions between DNA methylation and transcriptional regulation during black raspberry ripening.",
-   "journal": "",
-   "date": "2026-11-12",
-   "authors": "Hsieh WH, Hung YH, Zhang JH, Cui Q, Chen HY, Lin LP, He MH, Wang YC, Ho YY, Ballington J, Fernandez G, Perkins-Veazie P, H Le B, Li X, Hsieh TF, Lin JY.",
-   "abstract": "Fruit ripening is a complex developmental process involving coordinated changes in gene expression, metabolism, and epigenetic regulation. How DNA methylation dynamics influence gene transcription and metabolite accumulation during black raspberry (Rubus occidentalis) fruit ripening remains poorly understood. Here, we performed developmental-series transcriptome, methylome, and metabolome analysis; the results from this analysis reveal extensive epigenetic reprogramming during black raspberry fruit ripening. Fruit tissues exhibit globally higher DNA methylation than leaves, particularly in CHG and CHH contexts. Local methylation in all cytosine contexts progressively decreases in promoter regions during ripening, whereas CHG and CHH methylation increase in transposon-rich regions. Two primary methylation transitions-promoter hypomethylation and CHH hypermethylation-govern transcriptional shifts in genes involved in ripening processes. Methyl-binding transcription factors with activation potential likely promote CHH hypermethylation-linked transcriptional activation. Multi-omics integration reveals that coordinated anthocyanin accumulation parallels expression of biosynthetic and regulatory genes within coherent networks. Elevated non-CG methylation in heterochromatin coincides with increased transcription of histone variants mediating chromatin compaction, suggesting chromatin remodelers fine-tune accessibility for methyltransferases. Our study highlights both genome-wide and locus-specific epigenetic reprogramming and demonstrates a coordinated interplay between DNA methylation and transcriptional regulation during black raspberry fruit ripening.",
-   "url": "https://doi.org/10.1038/s42003-026-11289-3"
   }
  ]
 }
