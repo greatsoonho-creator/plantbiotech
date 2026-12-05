@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-05T06:52:46+09:00",
-  "latest_run": "2026-12-05",
+  "generated_at": "2026-12-06T06:55:03+09:00",
+  "latest_run": "2026-12-06",
   "runs": [
+    {
+      "run": "2026-12-06",
+      "at": "2026-12-06T06:55:03+09:00",
+      "count": 8,
+      "note": "논문 6(fruit 5·pvp 1)·policy 1·pvp 뉴스 1. 피드 후보 25건(7일 이내·미수록) 중 6건 채택(밤 키워드 후보 다수는 물밤·염료흡착·기계·무관 매칭으로 제외, 밤 응애 논문은 기수록). 초록 없는 논문 5건(doi.org DNS 차단으로 미보완). 원문 미열람 2건(youngnong·viacampesina DNS 차단). 소나무림 이중안전망·ITMO 학술회의·산불예보 심포지엄은 기수록. 일본 종묘법 개정(12.1 시행)은 발행일 확인 불가로 제외."
+    },
     {
       "run": "2026-12-05",
       "at": "2026-12-05T06:52:46+09:00",
@@ -355,15 +361,52 @@
       "at": "2026-10-10T06:52:47+09:00",
       "count": 0,
       "note": "genome 0, fruit 0, pvp 0, policy 0 (WebFetch DNS 오류로 원문 열람 불가, 48시간 내 개별 URL 미확인)"
-    },
-    {
-      "run": "2026-10-09",
-      "at": "2026-10-09T23:55:20+09:00",
-      "count": 1,
-      "note": "genome 0, fruit 0, pvp 0, policy 1 (원문 접속 차단으로 검색결과 기반)"
     }
   ],
   "items": [
+    {
+      "id": "20261205-c643f797",
+      "cat": "policy",
+      "title": "산림청·소방청 예산, 무인 산불진화에 방점… 진화소요시간 더욱 줄여야",
+      "title_ko": "산림청·소방청 2027년 예산, 무인 산불진화에 방점…주불진화 평균 1시간 29분으로 58% 단축",
+      "source": "한국영농신문",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72512",
+      "date": "2026-12-05",
+      "date_key": "2026-12-05",
+      "type": "news",
+      "summary_ko": "대형 산불이 잦아지면서 산림청과 소방청은 초동 진화와 무인 장비 확충에 예산을 집중하고 있다. 한국영농신문은 산림청 2027년 예산안 총 3조 1,582억 원 가운데 산불진화헬기 2대 신규 도입과 헬기 중요 예비부품 사전 확보에 119억 원이 반영됐다고 보도했다. 산림청 집계로 2026년 주불진화 평균 소요시간은 1시간 29분으로 전년(3시간 32분)보다 약 58% 줄었고, 강원특별자치도의 2026년 봄철 평균 진화시간도 1시간 17분으로 단축됐다. 두 기관은 발생 초기 30분 안에 헬기와 진화자원을 집중 투입하는 초동 대응 체계를 단축 요인으로 들었다. 소방청 예산안에는 무인소방로봇 9대 108억 원, 4족 보행로봇 40대 160억 원, 대형 산불전문진화차 3대 11억 원이 포함됐다(국회 통과 후 소방청 소관 예산은 5,949억 원으로 확정 보도). 산림재난 대응·민방위 계획 수립 시 2027년 장비 도입 규모와 진화시간 목표치를 반영하는 데 참고할 수 있다. (원문 미열람)",
+      "tags": [
+        "산불",
+        "예산",
+        "2027",
+        "무인진화",
+        "산림청",
+        "소방청"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
+    },
+    {
+      "id": "20261204-6f373b57",
+      "cat": "pvp",
+      "title": "STOP UPOV: Seeds are Life, Not Corporate Property. A Global Call in Defence of Seed Sovereignty",
+      "title_ko": "비아캄페시나 'STOP UPOV' 국제 공동성명…UPOV 체제 반대·종자주권 수호 촉구",
+      "source": "La Via Campesina",
+      "url": "https://viacampesina.org/en/2026/12/stop-upov-seeds-are-life-not-corporate-property-a-global-call-in-defence-of-seed-sovereignty/",
+      "date": "2026-12-04",
+      "date_key": "2026-12-04",
+      "type": "news",
+      "summary_ko": "UPOV 1991년 협약 가입이 자유무역협정을 통해 개도국에 요구되면서 농민단체의 반발이 이어지고 있다. 국제 농민운동 단체 비아캄페시나(La Via Campesina)는 2026년 12월 4일 'STOP UPOV' 국제 공동성명을 내고 1961년 설립된 UPOV를 종자 사유화의 주된 동력으로 규정했다. 성명은 수백 개 농민·시민사회단체가 10년 넘게 UPOV 해체를 요구해 왔다고 밝히고, UPOV 거부·철회, 종자 특허와 유전정보 추출 중단, 공적 자금의 농민 종자체계·농생태학 전환을 요구했다. 마다가스카르·짐바브웨 등에서 EU 자유무역협정을 통한 UPOV 가입 압력에 저항하고 있다는 내용도 담겼으며, 가톨릭 개발협력 연대 CIDSE 등도 서명해 12월 2~3일 온라인 '디지털 랠리'를 진행했다. 품종보호 제도에 대한 국제적 비판 논리(농민 자가채종권 등)를 파악해, 국내 산림 신품종 보호·통상실시 정책 설명 자료를 준비할 때 참고할 수 있다. (원문 미열람)",
+      "tags": [
+        "UPOV",
+        "품종보호",
+        "종자주권",
+        "농민권",
+        "국제"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
+    },
     {
       "id": "20261203-b8351926",
       "cat": "policy",
@@ -468,6 +511,27 @@
       ],
       "collected_at": "2026-12-04",
       "run": "2026-12-04"
+    },
+    {
+      "id": "20261202-53fc1c75",
+      "cat": "fruit",
+      "title": "Discovery and genome characterization of Rubus sadwavirus 1: a novel stramovirus infecting wild blackberry",
+      "title_ko": "야생 블랙베리를 감염하는 신종 스트라모바이러스 'Rubus sadwavirus 1'의 발견과 유전체 특성 규명",
+      "source": "Journal of Plant Pathology",
+      "url": "https://doi.org/10.1007/s42161-026-02372-z",
+      "date": "2026-12-02",
+      "date_key": "2026-12-02",
+      "type": "paper",
+      "summary_ko": "Rubus속(산딸기·블랙베리) 작물은 여러 바이러스의 복합감염으로 수량과 품질이 떨어지는 경우가 많아 신규 바이러스의 목록화가 중요하다. 이 논문은 야생 블랙베리에서 세코비리대(Secoviridae) 사드와바이러스속 스트라모바이러스 아속에 해당하는 신종 바이러스 'Rubus sadwavirus 1'을 발견하고 그 유전체 구성을 분석한 것으로 Journal of Plant Pathology에 게재되었다. 제목상 고처리량 염기서열 분석 기반의 유전체 특성 규명 연구로 보이나, 구체적 유전체 길이·검출 지역·표본 수 등 수치는 피드에 초록이 없어 확인하지 못했다. 야생 Rubus 집단이 재배 산딸기류로 전파될 수 있는 바이러스의 저장소 역할을 한다는 점에서 의미가 있다. 산딸기 품종보호 출원·증식 시 무병 모수 관리와 바이러스 검정 대상 목록을 갱신하는 참고자료로 쓸 수 있다. (초록 없음)",
+      "tags": [
+        "산딸기",
+        "Rubus",
+        "바이러스",
+        "유전체",
+        "병해"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
     },
     {
       "id": "20261201-b5feae8f",
@@ -807,6 +871,90 @@
       "run": "2026-12-05"
     },
     {
+      "id": "20261201-ef9fcdfa",
+      "cat": "fruit",
+      "title": "Valorisation of chestnut burrs as a source of bioactive compounds: A comparative study of conventional and green extraction techniques",
+      "title_ko": "밤송이(밤 가시껍질)의 생리활성물질 자원화: 기존 추출법과 친환경 추출법의 비교",
+      "source": "Green Technologies and Sustainability",
+      "url": "https://doi.org/10.1016/j.grets.2026.100485",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "밤 수확 후 대량으로 버려지는 밤송이는 폴리페놀 등 생리활성물질을 함유해 부산물 자원화 대상으로 주목받고 있다. 이 연구는 밤송이를 원료로 기존 용매 추출법과 친환경(그린) 추출 기술을 비교해 생리활성물질 회수 효율을 평가했으며 Green Technologies and Sustainability에 게재되었다. 피드에 초록이 없어 사용한 추출 기법의 종류, 수율·총페놀 함량·항산화 활성 등 구체적 수치는 확인하지 못했다. 밤 가공·수확 부산물의 고부가가치 활용 경로를 제시한다는 점에서 의미가 있다. 밤나무 자원 연구에서 부산물 기능성 평가나 임가 소득 연계 과제 기획 시 참고할 수 있다. (초록 없음)",
+      "tags": [
+        "밤",
+        "밤송이",
+        "부산물",
+        "추출",
+        "기능성"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
+    },
+    {
+      "id": "20261201-f58bc001",
+      "cat": "fruit",
+      "title": "Preparation, characterization, and in vitro digestion of chestnut flower polyphenol-loaded microcapsules",
+      "title_ko": "밤꽃 폴리페놀 함유 마이크로캡슐의 제조·특성 분석과 체외 소화 거동",
+      "source": "Future Foods",
+      "url": "https://doi.org/10.1016/j.fufo.2026.101261",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "밤꽃은 폴리페놀이 풍부하지만 이용되지 않고 버려지는 경우가 많고, 폴리페놀은 가공·소화 과정에서 불안정하다는 한계가 있다. 이 연구는 밤꽃 폴리페놀을 마이크로캡슐화하여 물리화학적 특성을 분석하고 체외 소화 모델에서 방출·안정성을 평가했으며 Future Foods에 게재되었다. 피드에 초록이 없어 벽재 종류, 캡슐화 효율, 소화 단계별 방출률 등 수치는 확인하지 못했다. 밤나무의 꽃이라는 미활용 부위를 기능성 식품 소재로 활용하는 방안을 보여준다. 밤나무 자원의 부위별 기능성 활용과 산업화 연계 연구의 참고자료가 된다. (초록 없음)",
+      "tags": [
+        "밤",
+        "밤꽃",
+        "폴리페놀",
+        "마이크로캡슐",
+        "기능성"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
+    },
+    {
+      "id": "20261201-d5e8e8de",
+      "cat": "fruit",
+      "title": "Glucolipid metabolic regulation by fermentation–enzymatic debranching modified chestnut powder: From molecular interactions to metabolic regulation in zebrafish",
+      "title_ko": "발효·효소 탈분지 개질 밤가루의 당지질 대사 조절: 분자 상호작용에서 제브라피시 대사 조절까지",
+      "source": "Food Bioscience",
+      "url": "https://doi.org/10.1016/j.fbio.2026.110539",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "밤은 전분 함량이 높아 혈당 부담이 우려되므로 전분 구조를 개질해 기능성을 높이려는 연구가 이어지고 있다. 이 연구는 발효와 효소 탈분지 처리를 결합해 밤가루를 개질하고, 분자 상호작용 분석과 제브라피시 모델을 이용해 당·지질 대사 조절 효과를 평가했으며 Food Bioscience에 게재되었다. 피드에 초록이 없어 저항전분 함량 변화, 혈당·지질 지표 수치 등은 확인하지 못했다. 밤 가공품의 저혈당지수·대사 개선 기능성 소재화 가능성을 보여준다. 밤 품종별 전분 특성 평가나 가공 적성 형질을 육종 목표로 검토할 때 참고할 수 있다. (초록 없음)",
+      "tags": [
+        "밤",
+        "밤가루",
+        "전분",
+        "기능성",
+        "대사"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
+    },
+    {
+      "id": "20261201-fc6e3406",
+      "cat": "pvp",
+      "title": "What do the 1991 Act of the UPOV Convention and EU legislation protect, and what does the Law of Ukraine \"On the Protection of Rights to Plant Varieties\" protect? Legal and linguistic problems of Ukrainian legislation",
+      "title_ko": "UPOV 1991년 협약·EU 법령과 우크라이나 「식물품종권 보호법」은 각각 무엇을 보호하는가: 우크라이나 법률의 법적·언어적 문제",
+      "source": "DICTUM FACTUM",
+      "url": "https://doi.org/10.33744/2663-6352/2026-2-20-93-109",
+      "date": "2026-12-01",
+      "date_key": "2026-12-01",
+      "type": "paper",
+      "summary_ko": "EU 가입을 추진하는 우크라이나는 식물품종보호 제도를 UPOV 1991년 협약 및 EU 공동체품종보호규정과 조화시켜야 하는 과제를 안고 있다. 이 논문은 UPOV 1991년 협약, EU 법령, 우크라이나 「식물품종권 보호법」의 보호 대상 규정을 비교하고, 번역·용어 차이에서 생기는 법적·언어적 문제를 검토했으며 DICTUM FACTUM에 게재되었다. 피드에 초록이 없어 구체적으로 지적된 조항과 개선 제안은 확인하지 못했다. 보호 대상을 '품종'으로 볼지 '품종에 대한 권리'로 볼지 등 용어 정의가 권리 범위 해석에 영향을 준다는 점을 다룬 것으로 보인다. 산딸기 등 품종보호 출원 시 국내 식물신품종보호법 용어와 UPOV 원문 개념의 대응 관계를 점검하는 참고자료가 된다. (초록 없음)",
+      "tags": [
+        "UPOV",
+        "품종보호",
+        "EU",
+        "우크라이나",
+        "법령"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
+    },
+    {
       "id": "20261130-4caa6ff3",
       "cat": "fruit",
       "title": "Antioxidant, Anti-Wrinkle, and Anti-Melanogenic Activities of Hot-Water Extract from Sweet Persimmon (Diospyros kaki L.) Leaves",
@@ -910,6 +1058,27 @@
       ],
       "collected_at": "2026-12-04",
       "run": "2026-12-04"
+    },
+    {
+      "id": "20261130-f0b4e16f",
+      "cat": "fruit",
+      "title": "Food & Medicine Homology substances for sleep: a narrative review of evidence, safety, and the brain-clearance question",
+      "title_ko": "수면 보조용 약식동원(食藥同源) 소재 7종에 대한 근거·안전성·뇌 청소 기능 문제의 서술적 고찰(산조인 포함)",
+      "source": "Frontiers in Nutrition",
+      "url": "https://doi.org/10.3389/fnut.2026.2029433",
+      "date": "2026-11-30",
+      "date_key": "2026-11-30",
+      "type": "paper",
+      "summary_ko": "중국의 약식동원(FMH) 목록에 오른 여러 소재가 수면 보조제로 판매되지만, 수면 측정 방식과 함께 근거가 검토된 적은 드물었다. 이 서술적 고찰은 묏대추 씨(산조인, Ziziphus jujuba var. spinosa), 복령, 영지, 천마, 백합, 연자육, 황정 등 7종을 대상으로 규제, 전통 사용, 성분, 경구 흡수, 수면 근거, 안전성, 수면 의존성 뇌 청소와의 연관성을 검토했다. 관련 배당체·다당류 대부분은 흡수가 낮고(천마의 gastrodin은 예외), 동물실험은 주로 펜토바르비탈 시험으로 GABA-A 수용체·세로토닌계 작용을 시사했으나 직접적 수용체 근거는 부족했다. 인체시험은 대부분 설문 기반이었고, 액티그래피를 쓴 위약대조 시험은 3건, 수면다원검사 연구는 7건이었으나 이질성이 커 통합할 수 없었으며, 식품 수준 섭취량은 동물실험 용량보다 훨씬 낮았다. 고령·다약제 복용자의 안전성 자료는 거의 없고 영지 트리테르페노이드의 CYP450 억제, 간손상 사례가 보고되었다. 대추류 기능성(수면 개선) 소재 개발 시 근거 수준과 안전성 공백을 점검하는 참고자료가 된다.",
+      "tags": [
+        "대추",
+        "산조인",
+        "수면",
+        "기능성",
+        "리뷰"
+      ],
+      "collected_at": "2026-12-06",
+      "run": "2026-12-06"
     },
     {
       "id": "20261128-4aa61207",
