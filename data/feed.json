@@ -1,17 +1,137 @@
 {
- "generated_at": "2026-12-06T20:33:15.247Z",
+ "generated_at": "2026-12-07T20:35:18.946Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 113,
+ "count": 121,
  "errors": [
+  "semanticscholar:hardy-kiwi: HTTP 429",
+  "semanticscholar:jujube: HTTP 429",
   "semanticscholar:raspberry: HTTP 429",
-  "semanticscholar:forest-genomics: HTTP 429",
-  "semanticscholar:dus-pvp: HTTP 429"
+  "semanticscholar:pine: HTTP 429"
  ],
  "items": [
+  {
+   "key": "doi:10.1007/s00217-026-05346-8",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "a9180a73b919da11735c7e1ef927adf57471e93f",
+   "doi": "10.1007/s00217-026-05346-8",
+   "pmid": "",
+   "title": "Valorization of non-commercial persimmon (Diospyros kaki cv. ‘Coroa de Rei’) through vinegar production: performance of indigenous acetic acid bacteria isolates and antioxidant properties",
+   "journal": "European Food Research and Technology",
+   "date": "2026-12-07",
+   "authors": "Bárbara Ferreira, Luís Giraldo, L. Simões, M. Sousa, A. Dias",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s00217-026-05346-8"
+  },
+  {
+   "key": "doi:10.3389/fpls.2026.2036146",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "e4ec9ca4fc179d0a214219ee2d26d94ecad5ffe3",
+   "doi": "10.3389/fpls.2026.2036146",
+   "pmid": "",
+   "title": "Hyperspectral prediction and GWAS identify genomic loci controlling starch quality in Chinese chestnut",
+   "journal": "Frontiers in Plant Science",
+   "date": "2026-12-04",
+   "authors": "Ning-Wei Liu, Yi-Fan Wang, Qi Fu, Ming-Yue Chen, Yu Li, Bang-Chu Gong",
+   "abstract": "Chinese chestnut ( Castanea mollissima Bl.) is a woody food crop with starch-rich kernels. The genetic basis of kernel starch quality remains poorly understood. We analyzed 177 Chinese chestnut accessions using biochemical phenotyping and short-wave infrared hyperspectral imaging. We developed partial least-squares regression models for amylopectin, amylose, total starch, soluble sugar, and soluble protein contents. Whole-genome resequencing was used to characterize population structure and conduct exploratory genome-wide association studies (GWAS). The accessions formed three geographic groups from southern, central, and northern China, with patterns consistent with historical admixture and low-to-moderate differentiation. Within the held-out subset of the 177 accessions, hyperspectral prediction performed well for total starch, while performance was weaker for amylose. The GWAS identified regions associated with starch quality traits that contained candidate SWEET sugar transporter genes ( CmSWEET1 , CmSWEET6 , CmSWEET16 , and CmSWEET17 ) and WRKY transcription factor genes ( CmWRKY32 and CmWRKY75 ). Hyperspectral phenotyping can support rapid screening of chestnut kernel quality. The associated regions provide candidates for functional validation and future breeding for improved kernel quality.",
+   "url": "https://doi.org/10.3389/fpls.2026.2036146"
+  },
+  {
+   "key": "doi:10.3389/fbinf.2026.1993406",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "d891c2751e3ee8d5ba338a2eea1ffb9baac4487f",
+   "doi": "10.3389/fbinf.2026.1993406",
+   "pmid": "",
+   "title": "Integrating protein language models and homology-based methods for functional annotation in non-model forest trees: a case study in Castanea sativa Mill.",
+   "journal": "Frontiers in Bioinformatics",
+   "date": "2026-12-04",
+   "authors": "Rafael Postigo-Luque, Iñigo de Martín-Agirre, P. Castro, M. A. Martín, A. Bombarely, J. Die",
+   "abstract": "Functional annotation of protein sequences is a fundamental step in genome biology; however, homology-based methods leave a substantial fraction of non-model species proteomes uncharacterized. In this study, we present a systematic comparison of FANTASIA v1.0, a protein language model-based annotation tool, and two homology-based approaches, Blast2GO and AHRD, applied to the complete haplotype 1 proteome of Castanea sativa . FANTASIA annotated 99.99% of the 57,653 proteins, compared with 67.3% for Blast2GO, and employed a substantially broader functional vocabulary (10,118 vs. 4,445 unique GO terms). Despite limited exact term overlap, semantic similarity analysis revealed high functional concordance with both homology-based methods. FANTASIA annotations were consistently more specific across three complementary metrics: corpus-based information content, topological information content and GO term depth. Taxonomic reliability analysis showed that FANTASIA assigned a three-fold higher proportion of plant-specific terms, at the cost of a higher rate of taxonomically anomalous annotations, attributable to the underlying model’s predominant training on animal sequences. In a case-study enrichment analysis of C. sativa genes responding to Phytophthora cinnamomi infection, FANTASIA annotations recovered more enriched defense-related functions than either homology-based method, including functions associated with genes left uncharacterized by homology-based annotation.",
+   "url": "https://doi.org/10.3389/fbinf.2026.1993406"
+  },
+  {
+   "key": "doi:10.1079/ejhs.2026.0034",
+   "groups": [
+    "pear-wild"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "c9d576a60b2e6e98012d82d4e310b32d1c8f3ab5",
+   "doi": "10.1079/ejhs.2026.0034",
+   "pmid": "",
+   "title": "Effect of pre-harvest factors on the physicochemical characteristics and quality stability of ‘Abate Fetel’ pears during ULO cold storage",
+   "journal": "European Journal of Horticultural Science",
+   "date": "2026-12-04",
+   "authors": "S. Stanivuković, G. Đurić, R. Vidrih, B. Bosančić, Predrag Ilić, B. Pašalić",
+   "abstract": "Fruit behaviour during the storage period is strongly influenced by pre-harvest production factors. The research was carried out on ‘Abate Fetel’ pear trees grafted onto two rootstocks (wild pear seedling and quince) across three slope positions (top, middle and base) during two consecutive seasons. The analyses included firmness, soluble solids content (SSC), individual sugar profiles (glucose, fructose, sucrose and sorbitol), total phenolic content (TPC) and antioxidant capacity (DPPH). Quality measurements were performed at harvest and two intervals (at 45th and 90th days) during storage in ULO conditions at −0.5 to 0.1°C, 93–95% relative humidity (RH), 1% CO 2 and 3% O 2 . The research indicates the influence of the examined parameters on pear fruit quality during the storage period. The results showed a significant effect of the rootstock on firmness, SSC and individual sugars whereas it had no effect on TPC or antioxidant capacity. Consequently, fruit harvested from the quince rootstock generally exhibited higher values for these parameters compared to those from the seedling rootstock, thereby demonstrating better storability and quality maintenance. Slope position affected the examined quality parameters, though without a consistent pattern. Although fruit behaviour varied among the rootstock-slope position combinations during storage, an enhanced nutritional status was generally observed during the first half of the storage period, which subsequently led to accelerated fruit ripening and reduced the potential for further storage without a decline in fruit quality. This research contributes to the improvement of selective orchard harvesting and storage regimes, aiming to determine optimal harvest timing and establish storage protocols by accounting for pre-harve…",
+   "url": "https://doi.org/10.1079/ejhs.2026.0034"
+  },
+  {
+   "key": "doi:10.1080/23802359.2026.2772949",
+   "groups": [
+    "pear-wild"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "beafe61151e93254cef752101e9c1f668336a6bb",
+   "doi": "10.1080/23802359.2026.2772949",
+   "pmid": "",
+   "title": "Complete mitochondrial genome of cytoplasmic male sterile ‘Whangkeumbae’ pear ( Pyrus pyrifolia )",
+   "journal": "Mitochondrial DNA Part B: Resources",
+   "date": "2026-12-04",
+   "authors": "Hyeondae Han, Youngjae Oh, Dae-il Kim",
+   "abstract": "",
+   "url": "https://doi.org/10.1080/23802359.2026.2772949"
+  },
+  {
+   "key": "doi:10.1007/s13355-026-01011-4",
+   "groups": [
+    "pear-wild"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "a9b894a1eb1c0c4c6ff43d201fccf90c32c87603",
+   "doi": "10.1007/s13355-026-01011-4",
+   "pmid": "",
+   "title": "Effectiveness of the native bumblebee Bombus ignitus (Hymenoptera: Apidae) as a pollinator of Japanese pear (Pyrus pyrifolia var. culta)",
+   "journal": "Applied Entomology and Zoology",
+   "date": "2026-12-04",
+   "authors": "M. Mitsuhata, Shinnosuke Mori, S. Asada, Toshiaki Makabe",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s13355-026-01011-4"
+  },
+  {
+   "key": "doi:10.14738/ejas.1406.12814",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "42277bf46e520356551c21ae466b17c5a50f870c",
+   "doi": "10.14738/ejas.1406.12814",
+   "pmid": "",
+   "title": "Characterization of Mexican Guava (Psidium guajava L.) Germplasm Based on Fruit and Leaf Traits",
+   "journal": "European Journal of Applied Sciences",
+   "date": "2026-12-04",
+   "authors": "J. .. Padilla-Ramírez, E. González-Gaona, L. Reyes-Muro, J. Zegbe-Domínguez, Consuelo de J. Cortés-Penagos, N. Mayek-Pérez",
+   "abstract": "Guava (Psidium guajava L.), with a chromosome number of 2n = 2x = 22, is an important fruit crop in tropical and subtropical regions. Global guava production in 2017 was estimated at 7.8 million metric tons, with India as the leading producer (4.1 million metric tons), followed by Pakistan (0.49 million metric tons), whereas Mexico contributed 0.30 million metric tons. Recent studies suggest that the Brazilian Amazon is the likely center of guava domestication, from which the species spread to northern South America, Central America, and Mexico. Considerable diversity in guava germplasm has been reported in Mexico. The objective of this study was to characterize Mexican guava germplasm based on fruit and leaf traits. The germplasm was collected from different states across the country, covering a wide range of altitudes. This ex-situ collection represents a broad range of guava germplasm diversity. During the 2020 and 2021 production cycles, fruit samples from 80 accessions were characterized using UPOV descriptors for P. guajava. A total of 15 fruit descriptors and six leaf descriptors were considered. Data analysis included descriptive statistics, frequency distributions, and Pearson correlation analysis. The characterization revealed considerable variability in most fruit and leaf traits. Significant correlations (P < 0.01) were found among several fruit traits, including fruit weight, polar and equatorial diameters, pulp thickness, and seed weight, with correlation coefficients ranging from 0.65 to 0.99. Leaf traits showed generally weak associations with fruit characteristics. Total soluble solids content (°Brix) showed negative and generally non-significant correlations with most fruit and leaf traits. Outstanding genotypes were identified for fruit weight and siz…",
+   "url": "https://doi.org/10.14738/ejas.1406.12814"
+  },
   {
    "key": "t:integrated defense strategies of chinese chestnut against oligonychus ununguis coordinated regulation of morphological b",
    "groups": [
@@ -62,6 +182,23 @@
    "authors": "A. Mohite, Neha Sharma",
    "abstract": "",
    "url": "https://doi.org/10.1007/s10341-026-02105-7"
+  },
+  {
+   "key": "doi:10.1002/jsf2.70113",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "8712b29efb266665fbe49b4b1564a5bbc0b79eb0",
+   "doi": "10.1002/jsf2.70113",
+   "pmid": "",
+   "title": "Phenotypic characterization and assessment of genetic variability of foxtail millet in Chitwan, Nepal",
+   "journal": "JSFA Reports",
+   "date": "2026-12-03",
+   "authors": "Srijana Mahar, B. P. Kandel, Sujan Chapagain, Anu Karki",
+   "abstract": "Documentation of genetic variability is a foundational step for any breeding program to identify and utilize traits of economic importance. Although it is a crop of economic importance, there are limited studies and use of foxtail millet. The current study was conducted to document phenotypic diversity and genetic variability in 11 Nepalese foxtail millet genotypes in Khairahani, Nepal. The experiment was carried out from January to May 2025 in a randomized complete block design with three replications. Thirteen qualitative and eight quantitative traits were recorded based on International Board for Plant Genetic Resources (IBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) descriptors. Brace root color, grain color, leaf pedestal anthocyanin coloration, and flag leaf anthocyanin showed significant variation ( p 80%) with high phenotypic coefficient of variation (PCV), genotypic coefficient of variation (GCV) (>20%), and genetic advance as a percentage of the mean (GAM). In summary, this study reported high phenotypic diversity in Nepalese foxtail millet and NGRC06659 and Bariyo Kaguno as potential genotypes to use in yield improvement and breeding programs.",
+   "url": "https://doi.org/10.1002/jsf2.70113"
   },
   {
    "key": "doi:10.62476/abes113949",
@@ -370,6 +507,193 @@
    "url": "https://doi.org/10.3390/insects17121254"
   },
   {
+   "key": "doi:10.70961/ekrl5906",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "e6d1ad3bbcab4f36af41ca59ba9e467eb309a980",
+   "doi": "10.70961/ekrl5906",
+   "pmid": "",
+   "title": "Optimizing Resources and Reducing Waste, Recycling Fruit (Apples, Pineapples, Persimmons, Watermelon) in the Vakinankaratra Region, Madagascar: Towards High-Quality Wine Production",
+   "journal": "International Journal of Engineering, Sciences and Technologies",
+   "date": "2026-12-01",
+   "authors": "Miarantsoa Tinah Herimanantena, F. N. R. Razafindrakoto, B. Robijaona Rahelivololoniaina",
+   "abstract": "Madagascar, a tropical Island known for its richness and abundance of fruit resources, has a seasonal production pattern typified by unequal distribution and tragic waste. The primary goal of this project is to turn surplus fruits, particularly apples, pineapples, persimmons, and watermelons, into nutritious, high-quality wines. Four specific fruits were chosen for fermentation, and batch-processing procedures were used to generate wine. The wines were analyzed to determine alcohol level and physicochemical and organoleptic qualities. The resulting wines are classed as white. The watermelon wine stands out, with a noteworthy processing yield of 68.46% and an alcohol concentration of 14%. The remaining wines, however, have a steady alcohol concentration of 10% vol. Analytical investigations revealed that the specified physicochemical and organoleptic standards were met. Sensory studies found that customers enjoyed the wines. This study demonstrates the potential for Madagascar's underutilized tropical fruits to be valued. Encouraging preliminary findings point to future industrialization opportunities, which could significantly contribute to the country's economic development by increasing agricultural incomes and catalyzing growth in small—to large-scale industrial sectors. Significant research efforts are required to optimize tropical fruit processing and generate high-value-added byproducts. Nonetheless, this initiative is a promising first step towards the sustainable utilization of Madagascar's unique natural resources.",
+   "url": "https://doi.org/10.70961/ekrl5906"
+  },
+  {
+   "key": "doi:10.3390/ijms272310856",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d8b1ba3eb66e63066f5bc0aa05d2ecb1c7c63bfb",
+   "doi": "10.3390/ijms272310856",
+   "pmid": "",
+   "title": "Green-Synthesized Mn-Doped Zinc Ferrite Nanoparticles Using Diospyros kaki Leaf Extract: Mn-Enhanced Anticancer Activity and Osteopontin Suppression in Human Ovarian Cancer Cells",
+   "journal": "International Journal of Molecular Sciences",
+   "date": "2026-12-01",
+   "authors": "Celal Cengiz, H. Kutlu, Adnan Ayhancı, Canan Vejselova Sezer, Bahri Gür, O. Baytar",
+   "abstract": "This study aimed to synthesize Mn-substituted zinc ferrite (Zn1−xMnxFe2O4; x = 0.1–0.9) nanoparticles using Diospyros kaki leaf extract through a green synthesis approach and to investigate their physicochemical characteristics and in vitro biological effects in human ovarian cancer (OVCAR-3) cells. The synthesized nanoparticles were characterized using field-emission scanning electron microscopy (FESEM), energy-dispersive X-ray spectroscopy (EDS), Raman spectroscopy, X-ray diffraction (XRD), zeta potential analysis, and dynamic light scattering (DLS). Cellular metabolic activity was evaluated using the MTT assay after 24, 48, 72, and 96 h of exposure. Apoptotic responses, caspase-3/7 activation, colony-forming capacity, and extracellular osteopontin (OPN-1C) protein concentrations were assessed using Annexin V staining, a caspase-3/7 assay, a colony formation assay, and ELISA, respectively. FESEM analysis revealed formulation-dependent differences in particle morphology and aggregation, ranging from compact granular assemblies to larger, irregular agglomerates. EDS confirmed the presence of the constituent elements, while Raman spectroscopy and XRD supported the formation of spinel ferrite structures. DLS and zeta potential analyses revealed differences in hydrodynamic particle characteristics and colloidal behavior, with the Zn0.5Mn0.5Fe2O4 formulation exhibiting the smallest observed hydrodynamic particle size and narrowest size distribution. MTT results indicated reductions in cellular metabolic activity that varied with nanoparticle formulation, concentration, and exposure duration. The X0.7 and X0.9 formulations exhibited relatively pronounced increases in Annexin V-positive apoptotic populations and caspase-3/7 activation, accompanied by reduced colony formation.…",
+   "url": "https://doi.org/10.3390/ijms272310856"
+  },
+  {
+   "key": "doi:10.1016/j.indcrop.2026.124725",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "7042ef672e0074aad42656aebffc03775e9ba568",
+   "doi": "10.1016/j.indcrop.2026.124725",
+   "pmid": "",
+   "title": "Persimmon polysaccharide alleviates DSS-induced colitis in mice by restoring gut microbiota homeostasis and intestinal barrier function",
+   "journal": "Industrial crops and products (Print)",
+   "date": "2026-12-01",
+   "authors": "W. Han, Meng Li, Yi-Jun Wang, Rong-Lin Guo, Hua-Wei Li, Man Gong",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.indcrop.2026.124725"
+  },
+  {
+   "key": "doi:10.59467/ijass.2026.22.671",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "48ea030ac9908c6a1ba68d70405dec0ce8269193",
+   "doi": "10.59467/ijass.2026.22.671",
+   "pmid": "",
+   "title": "Major Fungal Diseases of Persimmon (Diospyros kaki L.) in the Subtropical Zone of Western Georgia",
+   "journal": "International journal of agricultural and statistical sciences",
+   "date": "2026-12-01",
+   "authors": "N. Jabnidze, L. Gorgiladze, R. Dumbadze, S. Meparishvili, G. Meparishvili, L. Koiava",
+   "abstract": "Persimmon (Diospyros kaki L.) is an important subtropical fruit crop in western Georgia, where fungal diseases may reduce plant vigor, fruit yield, and marketable quality. This study investigated the occurrence, development intensity, and causal agents of major fungal diseases in persimmon orchards in Adjara, Guria, and Samegrelo during the 2025 growing season. Phytosanitary surveys were conducted in 34 villages and 600 plants were assessed across the three regions. Diseased samples were examined under laboratory conditions, fungal pathogens were isolated and identified on the basis of cultural and morphological characteristics, and pathogenicity was confirmed under controlled laboratory conditions according to Koch's postulates. Six major fungal diseases were recorded: Phomopsis leaf spot associated with Phomopsis diospyri, anthracnose associated with Colletotrichum horii, Alternaria leaf spot associated with Alternaria alternata, Pestalotiopsis leaf spot associated with Pestalotiopsis diospyri, gray mold associated with Botrytis cinerea, and Phoma leaf spot associated with Phoma kaki. Where detected, disease incidence ranged from 25.0% to 92.5% and disease development intensity ranged from 3.3% to 33.3%. Incidence differed significantly among regions for Phoma, Pestalotiopsis, Phomopsis and Alternaria leaf spot (-- test, Holm-adjusted p < 0.001), but not for anthracnose or gray mold. The highest descriptive values were recorded for Phomopsis leaf spot, particularly in Guria, whereas comparatively lower disease levels were observed in Samegrelo. The warm and humid agrometeorological conditions recorded in 2025 may have favored fungal disease development; however, this relationship was not tested statistically in the present single-season survey. These findings provide …",
+   "url": "https://doi.org/10.59467/ijass.2026.22.671"
+  },
+  {
+   "key": "doi:10.1016/j.jxh.2026.100022",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "483f09ec5883834fd3d176069a810f4393362fa7",
+   "doi": "10.1016/j.jxh.2026.100022",
+   "pmid": "",
+   "title": "Investigate the impact of potassium carbonate and sodium bicarbonate as a novel technique on the quality, shelf life, and elimination of astringency of ‘Costata’ persimmon fruits (Diospyros kaki Thunb.)",
+   "journal": "Journal of Experimental Horticulture",
+   "date": "2026-12-01",
+   "authors": "Galal I. Eliwa, M. Aboryia, S. A. Elhendawy",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jxh.2026.100022"
+  },
+  {
+   "key": "doi:10.1016/j.afres.2026.102822",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "234e9b5db91219038b246238cf2805d02ee6866d",
+   "doi": "10.1016/j.afres.2026.102822",
+   "pmid": "",
+   "title": "Functionalization of persimmon fruit leathers with garlic (Allium sativum) paste: Effects on physicochemical quality, oxidative and microbial stability, and antidiabetic potential",
+   "journal": "Applied Food Research",
+   "date": "2026-12-01",
+   "authors": "Freeha, Muhammad Muzamil, S. Shakoor, Noor-ul-Huda, Muhammad Kashif Iqbal Khan, Muhammad Asif",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.afres.2026.102822"
+  },
+  {
+   "key": "doi:10.1111/mec.70692",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43145996",
+   "doi": "10.1111/mec.70692",
+   "pmid": "43145996",
+   "title": "Parallel Genomic Divergence Across a Deep Phylogenetic Divide in Sympatric Oak Species Pairs.",
+   "journal": "",
+   "date": "2026-12-01",
+   "authors": "Lazić D, Hipp AL, Budde KB, Cao H, Carlson JE, Gailing O.",
+   "abstract": "Understanding how species diverge and maintain their integrity despite ongoing gene flow is crucial for understanding the evolution of biodiversity. Oaks are known for forming multispecies syngameons, in which species hybridize yet remain ecologically and genomically distinct. We investigated the genomic basis of species divergence in two sympatric oak species pairs-Quercus robur L.-Quercus petraea (Matt.) Liebl. (section Quercus) and Quercus rubra L.-Quercus ellipsoidalis E.J. Hill (section Lobatae)-which diverged approximately 48 million years ago, to explore whether similar selective pressures led to parallel genomic divergence across a deep phylogenetic divide. Using whole-genome resequencing of 249 individuals, we first characterized the landscape of interspecific differentiation within each pair and then asked whether the two pairs are differentiated in the same regions of the genome. Both sections showed a highly heterogeneous divergence landscape with numerous outlier regions dispersed across the genome. Despite comprising only 2% of the genome, 20.6% of all detected outlier regions were shared between white oaks and red oaks exceeding what would be expected by chance. Shared peaks showed reduced within-species diversity and elevated sweep signals in both sections, but no reduction in absolute divergence, no elevation in gene density, and reduced recombination in only one of the two sections. This combination indicates that repeated selection, rather than conserved genome architecture alone, has shaped divergence at similar regions of the genome across two widely diverged oak sections.",
+   "url": "https://doi.org/10.1111/mec.70692"
+  },
+  {
+   "key": "doi:10.1016/j.foreco.2026.124297",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "fd9c9dfb6bbb0fb4349f1f40ff53038b87280964",
+   "doi": "10.1016/j.foreco.2026.124297",
+   "pmid": "",
+   "title": "Corrigendum to “Highly informative SNP markers for routine individual identification and certification of forest reproductive material in Quercus ilex and Q. suber and their hybrids” [For. Ecol. Manag. 544 (2023), 121243]",
+   "journal": "Forest Ecology and Management",
+   "date": "2026-12-01",
+   "authors": "Julia Cosín-Roldán, U. López de Heredia, Álvaro Soto",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.foreco.2026.124297"
+  },
+  {
+   "key": "doi:10.1002/nzc2.70285",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "e74c19640fa65acd60d71d4090f9a3528b44ca89",
+   "doi": "10.1002/nzc2.70285",
+   "pmid": "",
+   "title": "Integrating Distinctness, Uniformity and Stability Descriptors and Multivariate Analyses to Unravel Genetic Diversity in Paprika Chilli ( Capsicum annuum L.) Across Contrasting Environments",
+   "journal": "New Zealand journal of crop and horticultural science",
+   "date": "2026-12-01",
+   "authors": "S. K., Aneesa Rani, M. M, K. R., A. D, B. N.",
+   "abstract": "Paprika chilli ( Capsicum annuum L.) is valued for its pigments and suitability for food processing. Phenotypic variation among 25 paprika genotypes was assessed using Distinctness, Uniformity and Stability (DUS) descriptors and quantitative‐trait analyses at Coimbatore and Paiyur, Tamil Nadu, during 2024–2025. The experiments followed a randomised block design with three replications at each location. Data were analysed using genetic variability parameters, correlation, principal component and hierarchical cluster analyses. Genotypes varied in qualitative and quantitative characteristics at both locations. Fruit length, fruit diameter, pericarp thickness, thousand‐seed weight and seed recovery showed high broad‐sense heritability and genetic advance as a percentage of the mean, indicating their potential as selection criteria under the evaluated conditions. Positive correlations among pericarp thickness, seed recovery, thousand‐seed weight and number of locules suggested scope for simultaneous improvement. The first four principal components explained 93.01% of variation at Coimbatore and 93.60% at Paiyur; fruit morphology, plant vigour and seed traits contributed prominently to genotype differentiation. Hierarchical clustering grouped the genotypes into four clusters at each location. The findings identify phenotypically diverse germplasm and candidate parental materials for further evaluation. Because the study covered one cropping season, additional seasons and environments are needed to assess the consistency and broader breeding value of these genotypes.",
+   "url": "https://doi.org/10.1002/nzc2.70285"
+  },
+  {
+   "key": "doi:10.33744/2663-6352/2026-2-20-93-109",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "b15a82295189f765f7ab219984bc0aa7e69355f1",
+   "doi": "10.33744/2663-6352/2026-2-20-93-109",
+   "pmid": "",
+   "title": "What do the 1991 Act of the UPOV Convention and EU legislation protect, and what does the Law of Ukraine \"On the Protection of Rights to Plant Varieties\" protect? Legal and linguistic problems of Ukrainian legislation",
+   "journal": "DICTUM FACTUM",
+   "date": "2026-12-01",
+   "authors": "A. Kodynets, S. Lytvyn, O. V. Pichkur, M. Danylchenko",
+   "abstract": "",
+   "url": "https://doi.org/10.33744/2663-6352/2026-2-20-93-109"
+  },
+  {
+   "key": "doi:10.21273/hortsci19646-26",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "9683408e8977f06254e15e82938e2fa7bf7c594e",
+   "doi": "10.21273/hortsci19646-26",
+   "pmid": "",
+   "title": "‘Hualien No. 2’ and ‘Hualien No. 4’: New Platostoma palustre Cultivars with Ornamental and Ecological Value for Sustainable Landscapes",
+   "journal": "Hortscience",
+   "date": "2026-12-01",
+   "authors": "Chih-Ying Yu, Cheng-Hsuan Chen, Hsing-I Lin, Yu-Che Yeh, Yue Yang, Yu-Sen Chang",
+   "abstract": "Platostoma palustre (Blume) A. J. Paton is a multifunctional native herb in East and Southeast Asia whose ecological potential in sustainable landscapes remains underutilized. To address the need for biodiversity restoration and ornamental diversification, two cultivars, P. palustre ‘Hualien No. 2’ and ‘Hualien No. 4’, were developed from native Taiwanese populations and validated through multiyear trials and Distinctness, Uniformity, and Stability testing. ‘Hualien No. 2’ shows vigorous, erect growth with rapid canopy formation for effective establishment and weed suppression, whereas ‘Hualien No. 4’ exhibits a compact, semierect form suited to diverse landscape applications. The cultivars differ in floral pigmentation (pale to deep violet) and provide staggered flowering, with ‘Hualien No. 2’ blooming at high floret production and ‘Hualien No. 4’ flowering from late autumn into late winter. Field observations recorded several groups of insects, including pollinators and natural enemies. Together, these cultivars expand the ornamental diversity of a native Taiwanese herb and provide a basis for further assessment of its applications in sustainable landscapes.",
+   "url": "https://doi.org/10.21273/hortsci19646-26"
+  },
+  {
    "key": "doi:10.1016/j.fochms.2026.100484",
    "groups": [
     "hardy-kiwi"
@@ -455,108 +779,6 @@
    "url": "https://doi.org/10.1016/j.agwat.2026.110913"
   },
   {
-   "key": "doi:10.70961/ekrl5906",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "e6d1ad3bbcab4f36af41ca59ba9e467eb309a980",
-   "doi": "10.70961/ekrl5906",
-   "pmid": "",
-   "title": "Optimizing Resources and Reducing Waste, Recycling Fruit (Apples, Pineapples, Persimmons, Watermelon) in the Vakinankaratra Region, Madagascar: Towards High-Quality Wine Production",
-   "journal": "International Journal of Engineering, Sciences and Technologies",
-   "date": "2026-12-01",
-   "authors": "Miarantsoa Tinah Herimanantena, F. N. R. Razafindrakoto, B. Robijaona Rahelivololoniaina",
-   "abstract": "Madagascar, a tropical Island known for its richness and abundance of fruit resources, has a seasonal production pattern typified by unequal distribution and tragic waste. The primary goal of this project is to turn surplus fruits, particularly apples, pineapples, persimmons, and watermelons, into nutritious, high-quality wines. Four specific fruits were chosen for fermentation, and batch-processing procedures were used to generate wine. The wines were analyzed to determine alcohol level and physicochemical and organoleptic qualities. The resulting wines are classed as white. The watermelon wine stands out, with a noteworthy processing yield of 68.46% and an alcohol concentration of 14%. The remaining wines, however, have a steady alcohol concentration of 10% vol. Analytical investigations revealed that the specified physicochemical and organoleptic standards were met. Sensory studies found that customers enjoyed the wines. This study demonstrates the potential for Madagascar's underutilized tropical fruits to be valued. Encouraging preliminary findings point to future industrialization opportunities, which could significantly contribute to the country's economic development by increasing agricultural incomes and catalyzing growth in small—to large-scale industrial sectors. Significant research efforts are required to optimize tropical fruit processing and generate high-value-added byproducts. Nonetheless, this initiative is a promising first step towards the sustainable utilization of Madagascar's unique natural resources.",
-   "url": "https://doi.org/10.70961/ekrl5906"
-  },
-  {
-   "key": "doi:10.3390/ijms272310856",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "d8b1ba3eb66e63066f5bc0aa05d2ecb1c7c63bfb",
-   "doi": "10.3390/ijms272310856",
-   "pmid": "",
-   "title": "Green-Synthesized Mn-Doped Zinc Ferrite Nanoparticles Using Diospyros kaki Leaf Extract: Mn-Enhanced Anticancer Activity and Osteopontin Suppression in Human Ovarian Cancer Cells",
-   "journal": "International Journal of Molecular Sciences",
-   "date": "2026-12-01",
-   "authors": "Celal Cengiz, H. Kutlu, Adnan Ayhancı, Canan Vejselova Sezer, Bahri Gür, O. Baytar",
-   "abstract": "This study aimed to synthesize Mn-substituted zinc ferrite (Zn1−xMnxFe2O4; x = 0.1–0.9) nanoparticles using Diospyros kaki leaf extract through a green synthesis approach and to investigate their physicochemical characteristics and in vitro biological effects in human ovarian cancer (OVCAR-3) cells. The synthesized nanoparticles were characterized using field-emission scanning electron microscopy (FESEM), energy-dispersive X-ray spectroscopy (EDS), Raman spectroscopy, X-ray diffraction (XRD), zeta potential analysis, and dynamic light scattering (DLS). Cellular metabolic activity was evaluated using the MTT assay after 24, 48, 72, and 96 h of exposure. Apoptotic responses, caspase-3/7 activation, colony-forming capacity, and extracellular osteopontin (OPN-1C) protein concentrations were assessed using Annexin V staining, a caspase-3/7 assay, a colony formation assay, and ELISA, respectively. FESEM analysis revealed formulation-dependent differences in particle morphology and aggregation, ranging from compact granular assemblies to larger, irregular agglomerates. EDS confirmed the presence of the constituent elements, while Raman spectroscopy and XRD supported the formation of spinel ferrite structures. DLS and zeta potential analyses revealed differences in hydrodynamic particle characteristics and colloidal behavior, with the Zn0.5Mn0.5Fe2O4 formulation exhibiting the smallest observed hydrodynamic particle size and narrowest size distribution. MTT results indicated reductions in cellular metabolic activity that varied with nanoparticle formulation, concentration, and exposure duration. The X0.7 and X0.9 formulations exhibited relatively pronounced increases in Annexin V-positive apoptotic populations and caspase-3/7 activation, accompanied by reduced colony formation.…",
-   "url": "https://doi.org/10.3390/ijms272310856"
-  },
-  {
-   "key": "doi:10.1016/j.indcrop.2026.124725",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "7042ef672e0074aad42656aebffc03775e9ba568",
-   "doi": "10.1016/j.indcrop.2026.124725",
-   "pmid": "",
-   "title": "Persimmon polysaccharide alleviates DSS-induced colitis in mice by restoring gut microbiota homeostasis and intestinal barrier function",
-   "journal": "Industrial crops and products (Print)",
-   "date": "2026-12-01",
-   "authors": "W. Han, Meng Li, Yi-Jun Wang, Rong-Lin Guo, Hua-Wei Li, Man Gong",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.indcrop.2026.124725"
-  },
-  {
-   "key": "doi:10.1016/j.jxh.2026.100022",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "483f09ec5883834fd3d176069a810f4393362fa7",
-   "doi": "10.1016/j.jxh.2026.100022",
-   "pmid": "",
-   "title": "Investigate the impact of potassium carbonate and sodium bicarbonate as a novel technique on the quality, shelf life, and elimination of astringency of ‘Costata’ persimmon fruits (Diospyros kaki Thunb.)",
-   "journal": "Journal of Experimental Horticulture",
-   "date": "2026-12-01",
-   "authors": "Galal I. Eliwa, M. Aboryia, S. A. Elhendawy",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.jxh.2026.100022"
-  },
-  {
-   "key": "doi:10.1016/j.afres.2026.102822",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "234e9b5db91219038b246238cf2805d02ee6866d",
-   "doi": "10.1016/j.afres.2026.102822",
-   "pmid": "",
-   "title": "Functionalization of persimmon fruit leathers with garlic (Allium sativum) paste: Effects on physicochemical quality, oxidative and microbial stability, and antidiabetic potential",
-   "journal": "Applied Food Research",
-   "date": "2026-12-01",
-   "authors": "Freeha, Muhammad Muzamil, S. Shakoor, Noor-ul-Huda, Muhammad Kashif Iqbal Khan, Muhammad Asif",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.afres.2026.102822"
-  },
-  {
-   "key": "doi:10.1016/j.foreco.2026.124297",
-   "groups": [
-    "oak"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "fd9c9dfb6bbb0fb4349f1f40ff53038b87280964",
-   "doi": "10.1016/j.foreco.2026.124297",
-   "pmid": "",
-   "title": "Corrigendum to “Highly informative SNP markers for routine individual identification and certification of forest reproductive material in Quercus ilex and Q. suber and their hybrids” [For. Ecol. Manag. 544 (2023), 121243]",
-   "journal": "Forest Ecology and Management",
-   "date": "2026-12-01",
-   "authors": "Julia Cosín-Roldán, U. López de Heredia, Álvaro Soto",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.foreco.2026.124297"
-  },
-  {
    "key": "doi:10.21273/hortsci19706-26",
    "groups": [
     "raspberry"
@@ -572,40 +794,6 @@
    "authors": "G. M. Makonya, S. Kiraga, R. Peters, Srikanth Gorthi, D. Bryla, S. Orr",
    "abstract": "Heat stress poses an increasing threat to red raspberry ( Rubus idaeus L.) production, with significant economic impacts on yield and fruit quality. While heat mitigation strategies aim to protect fruit from heat injury, their effectiveness and associated tradeoffs require further investigation. This 2-year study conducted in Prosser, WA, USA, evaluated the impact of overhead cooling and shadecloth on heat injury, yield, fruit quality, and photochemical efficiency across four floricane-fruiting genotypes (‘Meeker’, ‘Wakefield’, ‘Cascade Legacy’, and ORUS 4715-2) under field conditions prone to heat stress. Both heat mitigation treatments effectively reduced fruit sunscald and shriveling, leading to greater marketable yields compared with untreated controls. Shadecloth consistently provided the most significant benefits, increasing marketable yield by up to 30%, whereas overhead cooling enhanced marketable yield by approximately 20% and also increased in-field mold incidence in ‘Meeker’ and ORUS 7715-2. Fruit quality responses were largely genotype-dependent and characterized by significant interactions with heat mitigation treatments. ‘Wakefield’ exhibited the highest total soluble solids (TSS) and titratable acidity (TA), whereas ‘Meeker’ maintained the highest sugar-to-acid ratios. Overhead cooling enhanced TSS in certain genotypes, while shadecloth generally reduced pH and preserved TA during warmer harvests. Both mitigation strategies improved photosystem II efficiency, with ‘Cascade Legacy’ and ORUS 4715-2 showing the greatest physiological responsiveness. These findings underscore the critical importance of integrating effective heat mitigation strategies with judicious cultivar selection to sustain red raspberry productivity and fruit quality amid increasing glob…",
    "url": "https://doi.org/10.21273/hortsci19706-26"
-  },
-  {
-   "key": "doi:10.33744/2663-6352/2026-2-20-93-109",
-   "groups": [
-    "dus-pvp"
-   ],
-   "cat": "pvp",
-   "source": "semanticscholar",
-   "id": "b15a82295189f765f7ab219984bc0aa7e69355f1",
-   "doi": "10.33744/2663-6352/2026-2-20-93-109",
-   "pmid": "",
-   "title": "What do the 1991 Act of the UPOV Convention and EU legislation protect, and what does the Law of Ukraine \"On the Protection of Rights to Plant Varieties\" protect? Legal and linguistic problems of Ukrainian legislation",
-   "journal": "DICTUM FACTUM",
-   "date": "2026-12-01",
-   "authors": "A. Kodynets, S. Lytvyn, O. V. Pichkur, M. Danylchenko",
-   "abstract": "",
-   "url": "https://doi.org/10.33744/2663-6352/2026-2-20-93-109"
-  },
-  {
-   "key": "doi:10.21273/hortsci19646-26",
-   "groups": [
-    "dus-pvp"
-   ],
-   "cat": "pvp",
-   "source": "semanticscholar",
-   "id": "9683408e8977f06254e15e82938e2fa7bf7c594e",
-   "doi": "10.21273/hortsci19646-26",
-   "pmid": "",
-   "title": "‘Hualien No. 2’ and ‘Hualien No. 4’: New Platostoma palustre Cultivars with Ornamental and Ecological Value for Sustainable Landscapes",
-   "journal": "Hortscience",
-   "date": "2026-12-01",
-   "authors": "Chih-Ying Yu, Cheng-Hsuan Chen, Hsing-I Lin, Yu-Che Yeh, Yue Yang, Yu-Sen Chang",
-   "abstract": "Platostoma palustre (Blume) A. J. Paton is a multifunctional native herb in East and Southeast Asia whose ecological potential in sustainable landscapes remains underutilized. To address the need for biodiversity restoration and ornamental diversification, two cultivars, P. palustre ‘Hualien No. 2’ and ‘Hualien No. 4’, were developed from native Taiwanese populations and validated through multiyear trials and Distinctness, Uniformity, and Stability testing. ‘Hualien No. 2’ shows vigorous, erect growth with rapid canopy formation for effective establishment and weed suppression, whereas ‘Hualien No. 4’ exhibits a compact, semierect form suited to diverse landscape applications. The cultivars differ in floral pigmentation (pale to deep violet) and provide staggered flowering, with ‘Hualien No. 2’ blooming at high floret production and ‘Hualien No. 4’ flowering from late autumn into late winter. Field observations recorded several groups of insects, including pollinators and natural enemies. Together, these cultivars expand the ornamental diversity of a native Taiwanese herb and provide a basis for further assessment of its applications in sustainable landscapes.",
-   "url": "https://doi.org/10.21273/hortsci19646-26"
   },
   {
    "key": "doi:10.1016/j.ijpharm.2026.127732",
@@ -676,40 +864,6 @@
    "url": "https://doi.org/10.32782/agrobio.2026.3.21"
   },
   {
-   "key": "doi:10.62985/j.huit_ojs.vol26.no4e.736",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "528759a133baeaec507a8db5600f13e6aa77cc3e",
-   "doi": "10.62985/j.huit_ojs.vol26.no4e.736",
-   "pmid": "",
-   "title": "TỐI ƯU HÓA QUÁ TRÌNH LÊN MEN RƯỢU VANG TỪ TRÁI TÁO GIÓ (Indian jujube)",
-   "journal": "Tạp chí Khoa học Đại học Công Thương",
-   "date": "2026-11-30",
-   "authors": "T. Pham, Mai Thị Hoàng Nguyễn, Linh T. Nguyen, Trúc Thị Thanh Võ, Thảo Vi Thiện Nguyễn, Thư Ngọc Minh Nguyễn",
-   "abstract": "Indian jujube (táo gió) is a characteristic fruit widely cultivated in Ninh Thuan. This study aimed to optimize the fermentation conditions for producing fruit wine from Indian jujube using the yeast strain Saccharomyces cerevisiae RV002. Three factors, total soluble solids (°Bx), pH, and yeast inoculum level, were optimized using response surface methodology (RSM) based on a Box–Behnken design. The model predicted optimal fermentation conditions of 26.44 °Bx, pH 4.68, and 1.05 g/L yeast, yielding an estimated ethanol content of 13.33%. Validation experiments conducted under nearly identical conditions yielded an ethanol level of 13.41% ± 0.01, with a deviation of only 0.63% from the predicted value, confirming the high accuracy of the model. The findings highlight the potential of Indian jujube as a nutritionally rich local raw material for fruit wine production, contributing to product diversification, value-added processing, and improved economic benefits for agricultural products in Ninh Thuan.",
-   "url": "https://doi.org/10.62985/j.huit_ojs.vol26.no4e.736"
-  },
-  {
-   "key": "doi:10.3389/fnut.2026.2029433",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "062c8323992c844be1448a04f20f0f3700d0eab1",
-   "doi": "10.3389/fnut.2026.2029433",
-   "pmid": "",
-   "title": "Food & Medicine Homology substances for sleep: a narrative review of evidence, safety, and the brain-clearance question",
-   "journal": "Frontiers in Nutrition",
-   "date": "2026-11-30",
-   "authors": "Sheng-Jie Li, Jun-Peng Jiang, Zi-Yi Meng, Qi Deng, Meng-Ting Chen, Run-Yuan Ji",
-   "abstract": "Several materials on China’s Food & Medicine Homology (FMH) catalog are sold as sleep aids. These substances are traditionally used as both food and medicine. However, the evidence behind them has rarely been examined along with how sleep was measured. This narrative review covers seven FMH substances, namely Ziziphus jujuba var. spinosa seed, Poria cocos , Ganoderma lucidum , Gastrodia elata , Lilium species, Nelumbo nucifera seed, and Polygonatum sibiricum . We review their regulation, traditional use, chemistry, oral exposure, sleep evidence, safety, and possible links to sleep-dependent brain clearance. The majority of implicated glycosides and polysaccharides are poorly absorbed. Gastrodin is an exception. Animal studies, mostly pentobarbital assays, point to gamma-aminobutyric acid type A (GABA-A) receptor-related and serotonergic effects. Direct receptor-level evidence is scarce. The majority of human trials used questionnaires. Actigraphy appeared in three placebo-controlled trials. We verified seven polysomnographic studies. All used visual stage scoring, but none reported an electroencephalographic spectrum, and they were too heterogeneous to synthesize. Food-level intake of marker compounds falls well below animal-study doses. Safety data in older, polymedicated users are nearly absent. Available signals include in vitro cytochrome P450 inhibition by Ganoderma triterpenoids and case reports of liver injury. A 2026 crossover trial found higher morning plasma amyloid-beta and tau after sleep than after sleep deprivation. This indirect, single-trial result does not establish brain clearance because plasma concentrations reflect production, transport, and peripheral elimination as well as release from the brain. Whether any FMH substance affects sleep-dependent b…",
-   "url": "https://doi.org/10.3389/fnut.2026.2029433"
-  },
-  {
    "key": "doi:10.3746/jkfn.2026.55.11.997",
    "groups": [
     "persimmon"
@@ -742,6 +896,40 @@
    "authors": "A. Sarkar, K. Suman, A. K. Kuruba, C. Nitisha, R. Abhijit, M. Lovely",
    "abstract": "Wild banana species in Nagaland were explored, collected and characterised to assess the extent of morphological diversity within their natural populations. The wild species viz., Musa itinerans Cheesman, Musa velutina H.Wendl. & Drude, Musa aurantiaca G.Mann ex Baker, Musa laterita Cheesman, Musa cheesmanii N.W.Simmonds (Type-1 and Type-2), Musa flaviflora N.W.Simmonds (type-1 and type-2), three Musa balbisiana Colla groups and Ensete glaucum (Roxb.) Cheesman were systematically characterised in situ to delineate their distinct morphological and ecological features and systematically conserved in a germplasm repository to ensure sustainable utilisation of this valuable taxon and its potential implications for future research prospects. Characterisation was carried out following the guidelines of the International Plant Genetic Resources Institute (IPGRI), National Bureau of Plant Genetic Resources (NBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) for Distinctness, Uniformity and Stability (DUS) testing in banana, considering plant attributes, floral and fruit characters, along with ethnobotanical information collected from tribal healers. A total of 13 species collected from five districts of Nagaland. The study revealed that the male inflorescence and pseudostem of several species are consumed as vegetables by local communities, forming an important part of their traditional diet. The fruits also serve as a key food source for wildlife, with M. itinerans being a staple for Asian elephants. Musa cheesmanii exhibited strong tolerance to abiotic stresses, thriving under frost, cool and dry environmental conditions. The yellowish orange pseudostem sap of E. glaucum is traditionally used for treating diarrhoea and dysentery, while the see…",
    "url": "https://doi.org/10.14719/pst.14869"
+  },
+  {
+   "key": "doi:10.62985/j.huit_ojs.vol26.no4e.736",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "528759a133baeaec507a8db5600f13e6aa77cc3e",
+   "doi": "10.62985/j.huit_ojs.vol26.no4e.736",
+   "pmid": "",
+   "title": "TỐI ƯU HÓA QUÁ TRÌNH LÊN MEN RƯỢU VANG TỪ TRÁI TÁO GIÓ (Indian jujube)",
+   "journal": "Tạp chí Khoa học Đại học Công Thương",
+   "date": "2026-11-30",
+   "authors": "T. Pham, Mai Thị Hoàng Nguyễn, Linh T. Nguyen, Trúc Thị Thanh Võ, Thảo Vi Thiện Nguyễn, Thư Ngọc Minh Nguyễn",
+   "abstract": "Indian jujube (táo gió) is a characteristic fruit widely cultivated in Ninh Thuan. This study aimed to optimize the fermentation conditions for producing fruit wine from Indian jujube using the yeast strain Saccharomyces cerevisiae RV002. Three factors, total soluble solids (°Bx), pH, and yeast inoculum level, were optimized using response surface methodology (RSM) based on a Box–Behnken design. The model predicted optimal fermentation conditions of 26.44 °Bx, pH 4.68, and 1.05 g/L yeast, yielding an estimated ethanol content of 13.33%. Validation experiments conducted under nearly identical conditions yielded an ethanol level of 13.41% ± 0.01, with a deviation of only 0.63% from the predicted value, confirming the high accuracy of the model. The findings highlight the potential of Indian jujube as a nutritionally rich local raw material for fruit wine production, contributing to product diversification, value-added processing, and improved economic benefits for agricultural products in Ninh Thuan.",
+   "url": "https://doi.org/10.62985/j.huit_ojs.vol26.no4e.736"
+  },
+  {
+   "key": "doi:10.3389/fnut.2026.2029433",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "062c8323992c844be1448a04f20f0f3700d0eab1",
+   "doi": "10.3389/fnut.2026.2029433",
+   "pmid": "",
+   "title": "Food & Medicine Homology substances for sleep: a narrative review of evidence, safety, and the brain-clearance question",
+   "journal": "Frontiers in Nutrition",
+   "date": "2026-11-30",
+   "authors": "Sheng-Jie Li, Jun-Peng Jiang, Zi-Yi Meng, Qi Deng, Meng-Ting Chen, Run-Yuan Ji",
+   "abstract": "Several materials on China’s Food & Medicine Homology (FMH) catalog are sold as sleep aids. These substances are traditionally used as both food and medicine. However, the evidence behind them has rarely been examined along with how sleep was measured. This narrative review covers seven FMH substances, namely Ziziphus jujuba var. spinosa seed, Poria cocos , Ganoderma lucidum , Gastrodia elata , Lilium species, Nelumbo nucifera seed, and Polygonatum sibiricum . We review their regulation, traditional use, chemistry, oral exposure, sleep evidence, safety, and possible links to sleep-dependent brain clearance. The majority of implicated glycosides and polysaccharides are poorly absorbed. Gastrodin is an exception. Animal studies, mostly pentobarbital assays, point to gamma-aminobutyric acid type A (GABA-A) receptor-related and serotonergic effects. Direct receptor-level evidence is scarce. The majority of human trials used questionnaires. Actigraphy appeared in three placebo-controlled trials. We verified seven polysomnographic studies. All used visual stage scoring, but none reported an electroencephalographic spectrum, and they were too heterogeneous to synthesize. Food-level intake of marker compounds falls well below animal-study doses. Safety data in older, polymedicated users are nearly absent. Available signals include in vitro cytochrome P450 inhibition by Ganoderma triterpenoids and case reports of liver injury. A 2026 crossover trial found higher morning plasma amyloid-beta and tau after sleep than after sleep deprivation. This indirect, single-trial result does not establish brain clearance because plasma concentrations reflect production, transport, and peripheral elimination as well as release from the brain. Whether any FMH substance affects sleep-dependent b…",
+   "url": "https://doi.org/10.3389/fnut.2026.2029433"
   },
   {
    "key": "doi:10.3390/agronomy16232411",
@@ -829,40 +1017,6 @@
    "url": "https://doi.org/10.3390/plants15233725"
   },
   {
-   "key": "doi:10.3390/molecules31234344",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "9fe2bbbc654e5985cbb12cf931c442bbbd41b9b3",
-   "doi": "10.3390/molecules31234344",
-   "pmid": "",
-   "title": "Bioactive Compounds in Ziziphus jujuba Mill. Pulp/Peel and Stone: An Integrated Analytical Characterization",
-   "journal": "Molecules",
-   "date": "2026-11-27",
-   "authors": "F. Sabatini, M. di Berardino, Veronica Termopoli, H. Lange",
-   "abstract": "Ziziphus jujuba Mill., Rhamnaceae family, is an Asian native fruit of nutritional and phytochemical interest. This study applied a multi-analytical approach combining headspace solid-phase microextraction, pyrolysis, and gas and liquid chromatography coupled by mass spectrometry (HS-SPME-GC-MS, GC-MS, Py-GC-MS, HPLC-MS), together with infrared, UV-visible, and phosphorus 31 nuclear magnetic resonance spectroscopy (ATR-FTIR, UV-Vis, 31P NMR), to investigate the molecular profile of pulp/peel and stone (consisting of woody endocarp and the enclosed seed) fractions. The results revealed marked differences in chemical composition and extraction behavior. Pulp/peel, mainly characterized by a saccharide composition, is also rich in bioactive and volatile compounds, including terpenes, phenolic acids, flavonoids and anthocyanins, responsible for the red color. The stone is mainly lipidic, with a high content of polyphenols, compatible with hydrolysable tannins, and a lignocellulosic matrix. The combined chromatographic and spectroscopic results showed the different accessibility of these chemical fractions depending on the extraction strategy selected, highlighting the complementarity of different solvent extractions and thermal analysis. Overall, the study provides an integrated chemical characterization of Ziziphus jujube fractions, highlighting the potentiality of specific and separated future valorization strategies.",
-   "url": "https://doi.org/10.3390/molecules31234344"
-  },
-  {
-   "key": "doi:10.4081/jbr.2026.14029",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "8bc09dd0c020be3c7f8a8916ff3ed759ac980b24",
-   "doi": "10.4081/jbr.2026.14029",
-   "pmid": "",
-   "title": "UV–visible spectroscopy combined with chemometric tools for rapid and effective Moroccan honey authentication and adulteration detection",
-   "journal": "Journal of Biological Research - Bollettino della Società Italiana di Biologia Sperimentale",
-   "date": "2026-11-27",
-   "authors": "Asmaa Zriouel, Nisrine Tahori, Safaa Lahbabi, M. Afechtal, Matike Ganoudi, H. Majdoub",
-   "abstract": "Honey is a highly valued natural sweetener widely used in both medicine and food due to its rich composition of carbohydrates, antioxidants, vitamins, and enzymes. However, in Morocco, relatively low honey yields combined with high market prices have encouraged fraudulent practices, particularly honey adulteration with commercial sugar syrups. This phenomenon is becoming increasingly prevalent and represents a major challenge for honey authenticity control. The present study aims to develop a rapid, efficient, and non-destructive method for detecting honey adulteration through the intentional addition of commercial sucrose syrup. Ultraviolet–Visible (UV–Vis) spectroscopy combined with chemometric tools was employed to monitor adulteration in three Moroccan honey varieties: Jujube, Euphorbia, and Eucalyptus. A total of 150 samples were analyzed, and Partial Least Squares (PLS) regression models were developed using The Unscrambler software. The results demonstrated excellent model performance, with coefficients of determination (R²) exceeding 0.97, 0.95, and 0.98, and low Root Mean Square Error (RMSE) values below 2.51, 3.41, and 2.32 for Jujube, Euphorbia, and Eucalyptus honeys, respectively, in both calibration and cross-validation. External validation further confirmed model robustness, yielding R² values of 0.98, 0.98, and 0.97, with RMSE values of 2.16, 2.14, and 2.52 for the three honey varieties, respectively. Overall, the proposed approach proved to be simple, fast, cost-effective, and reliable for quantifying honey adulteration, making it a promising tool for routine honey authenticity verification.",
-   "url": "https://doi.org/10.4081/jbr.2026.14029"
-  },
-  {
    "key": "doi:10.1007/s13399-026-07359-5",
    "groups": [
     "persimmon"
@@ -895,6 +1049,40 @@
    "authors": "Tae-Gyu Min, Jae-Woon Baek, Da-Geon Lee, Yong-Won Cho, Yoon-Hee Lee, Won-Geun Oh",
    "abstract": "",
    "url": "https://doi.org/10.1007/s10068-026-02386-4"
+  },
+  {
+   "key": "doi:10.3390/molecules31234344",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "9fe2bbbc654e5985cbb12cf931c442bbbd41b9b3",
+   "doi": "10.3390/molecules31234344",
+   "pmid": "",
+   "title": "Bioactive Compounds in Ziziphus jujuba Mill. Pulp/Peel and Stone: An Integrated Analytical Characterization",
+   "journal": "Molecules",
+   "date": "2026-11-27",
+   "authors": "F. Sabatini, M. di Berardino, Veronica Termopoli, H. Lange",
+   "abstract": "Ziziphus jujuba Mill., Rhamnaceae family, is an Asian native fruit of nutritional and phytochemical interest. This study applied a multi-analytical approach combining headspace solid-phase microextraction, pyrolysis, and gas and liquid chromatography coupled by mass spectrometry (HS-SPME-GC-MS, GC-MS, Py-GC-MS, HPLC-MS), together with infrared, UV-visible, and phosphorus 31 nuclear magnetic resonance spectroscopy (ATR-FTIR, UV-Vis, 31P NMR), to investigate the molecular profile of pulp/peel and stone (consisting of woody endocarp and the enclosed seed) fractions. The results revealed marked differences in chemical composition and extraction behavior. Pulp/peel, mainly characterized by a saccharide composition, is also rich in bioactive and volatile compounds, including terpenes, phenolic acids, flavonoids and anthocyanins, responsible for the red color. The stone is mainly lipidic, with a high content of polyphenols, compatible with hydrolysable tannins, and a lignocellulosic matrix. The combined chromatographic and spectroscopic results showed the different accessibility of these chemical fractions depending on the extraction strategy selected, highlighting the complementarity of different solvent extractions and thermal analysis. Overall, the study provides an integrated chemical characterization of Ziziphus jujube fractions, highlighting the potentiality of specific and separated future valorization strategies.",
+   "url": "https://doi.org/10.3390/molecules31234344"
+  },
+  {
+   "key": "doi:10.4081/jbr.2026.14029",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "8bc09dd0c020be3c7f8a8916ff3ed759ac980b24",
+   "doi": "10.4081/jbr.2026.14029",
+   "pmid": "",
+   "title": "UV–visible spectroscopy combined with chemometric tools for rapid and effective Moroccan honey authentication and adulteration detection",
+   "journal": "Journal of Biological Research - Bollettino della Società Italiana di Biologia Sperimentale",
+   "date": "2026-11-27",
+   "authors": "Asmaa Zriouel, Nisrine Tahori, Safaa Lahbabi, M. Afechtal, Matike Ganoudi, H. Majdoub",
+   "abstract": "Honey is a highly valued natural sweetener widely used in both medicine and food due to its rich composition of carbohydrates, antioxidants, vitamins, and enzymes. However, in Morocco, relatively low honey yields combined with high market prices have encouraged fraudulent practices, particularly honey adulteration with commercial sugar syrups. This phenomenon is becoming increasingly prevalent and represents a major challenge for honey authenticity control. The present study aims to develop a rapid, efficient, and non-destructive method for detecting honey adulteration through the intentional addition of commercial sucrose syrup. Ultraviolet–Visible (UV–Vis) spectroscopy combined with chemometric tools was employed to monitor adulteration in three Moroccan honey varieties: Jujube, Euphorbia, and Eucalyptus. A total of 150 samples were analyzed, and Partial Least Squares (PLS) regression models were developed using The Unscrambler software. The results demonstrated excellent model performance, with coefficients of determination (R²) exceeding 0.97, 0.95, and 0.98, and low Root Mean Square Error (RMSE) values below 2.51, 3.41, and 2.32 for Jujube, Euphorbia, and Eucalyptus honeys, respectively, in both calibration and cross-validation. External validation further confirmed model robustness, yielding R² values of 0.98, 0.98, and 0.97, with RMSE values of 2.16, 2.14, and 2.52 for the three honey varieties, respectively. Overall, the proposed approach proved to be simple, fast, cost-effective, and reliable for quantifying honey adulteration, making it a promising tool for routine honey authenticity verification.",
+   "url": "https://doi.org/10.4081/jbr.2026.14029"
   },
   {
    "key": "doi:10.1177/18785093261510636",
@@ -1881,57 +2069,6 @@
    "authors": "D. Ayate, M. Jain, Jaipal Sharma, Sneha Dobhal, Yogesh Yadavrao Sumthane",
    "abstract": "The present study evaluated variation in leaf morphological traits of Populus deltoides clones grown at three locations: Naganji Nursery, Nauni; RH&TS, Dhaula Kuan; and Ladhowal, PAU, Ludhiana. Fifteen clones were planted in a randomised block design with three replications at each site, and leaf traits were recorded using measurement scales and UPOV guidelines. The assessed traits included leaf blade length, maximum width, the distance from the petiole junction to the point of maximum leaf width, midrib length, petiole length, the distance from the petiole junction to the leaf base, selected trait ratios, total leaf length, leaf area, the angle between the midrib and the second lower lateral vein, and apex angle. Principal component analysis was used to identify traits contributing to total variation across the combined sites. The first three principal components had eigenvalues greater than unity and together explained 90.07% of the total variation. The first component accounted for 56.52% of the variation and was mainly associated with midrib length, leaf blade length, leaf area, total leaf length, maximum width, and the distance from the petiole junction to the point of maximum leaf width. The second component explained 19.35% of the variation and was mainly associated with petiole length and apex angle, whereas the third component explained 14.20% and was influenced by the distance from the petiole junction to the leaf base and the vein angle. These results indicate that leaf size and shape traits are contributors to morphological variation among poplar clones.",
    "url": "https://doi.org/10.9734/jabb/2026/v29i114688"
-  },
-  {
-   "key": "doi:10.3329/bjb.v55i30.94515",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "52e2aa719428dd5c3e4149e9b450da1df7bd5a9a",
-   "doi": "10.3329/bjb.v55i30.94515",
-   "pmid": "",
-   "title": "Current status of the fruit industry in beijing based on agricultural big data",
-   "journal": "Bangladesh Journal of Botany",
-   "date": "2026-11-15",
-   "authors": "Zhao-Quan Gao",
-   "abstract": "This study used 2020 agricultural big data to systematically characterise spatial patterns, production performance, marketing channels, and key bottlenecks for the city’s fresh and dried‑fruit industries. In 2020, Beijing’s total area under fruit-tree cultivation reached 125,657 ha. Fresh-fruit orchards were predominantly located in Pinggu, Daxing and Changping Districts, while dried-fruit production was concentrated in Miyun and Huairou Districts. Peaches and chestnuts were the dominant commercial fresh and dried-fruit crops. The city produced 513,800 t of fruit valued at 523.12 million US dollars. Local fruit production could satisfy only a small share of Beijing’s municipal fruit consumption demand. Major limiting factors included low orchard modernisation, suppressed fruit prices, insufficient grower incomes, and imbalanced industrial development across administrative districts. This big-data-driven spatial analysis provides practical references for optimising fruit-tree resource allocation and advancing sustainable fruit-production systems for megacity contexts. Bangladesh J. Bot. 55(3): 659-669, 2026 (September) Special",
-   "url": "https://doi.org/10.3329/bjb.v55i30.94515"
-  },
-  {
-   "key": "doi:10.3329/bjb.v55i30.94352",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "c5f808aa7ad6c352a1278b9f1ab171be9cbe6639",
-   "doi": "10.3329/bjb.v55i30.94352",
-   "pmid": "",
-   "title": "Effects of arbuscular mycorrhizal fungi on seedling growth and protective enzyme system of actinidia arguta",
-   "journal": "Bangladesh Journal of Botany",
-   "date": "2026-11-15",
-   "authors": "Wen-Quan Zhang, Qian Dai, Li-Hua Li, Ru-Lai He, Lin Zhu, Yan-Ming Wang",
-   "abstract": "A pot experiment was conducted to evaluate the effects of two arbuscular mycorrhizal fungi (AMF) species, Glomus mosseae (G.m) and G. versiforme (G.v), on the growth, mineral nutrition, photosynthetic performance, and leaf antioxidant enzyme systems of Actinidia arguta seedlings. AMF inoculation significantly enhanced the uptake of N, P and K. Inoculation also substantially improved photosynthetic capacity and elevated the activities of key antioxidant enzymes. G.m inoculation resulted in higher root colonization rates, greater P accumulation, increased chlorophyll concentration, enhanced net photosynthetic rate, and elevated peroxidase (POD) and superoxide dismutase (SOD) activities. In contrast, G.v was more effective in increasing N and K contents, as well as catalase (CAT) activity. AMF inoculation is a promising biotechnological approach to promote the growth and physiological performance of A. arguta seedlings. Bangladesh J. Bot. 55(3): 867-871, 2026 (September) Special",
-   "url": "https://doi.org/10.3329/bjb.v55i30.94352"
-  },
-  {
-   "key": "doi:10.3390/agronomy16222306",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "01b4146f65c920e4bd8d20e40eaf528358a2de07",
-   "doi": "10.3390/agronomy16222306",
-   "pmid": "",
-   "title": "Optimizing Irrigation Salinity for Ziziphus jujuba ‘Dongzao’ Production Through Jujube Yield, Quality and Soil Health in the Yellow River Delta: A Three-Year Field Experiment",
-   "journal": "Agronomy",
-   "date": "2026-11-15",
-   "authors": "Yu-Cai Xie, Rong-Zhen Wang, Zheng-He Xu, X. Cong, G. Pang",
-   "abstract": "Brackish water is usually abundant and regarded as a potential irrigation water resource in the Yellow River Delta, China, but may cause soil salt accumulation and potentially compromise crop quality. The tolerable salinity threshold of irrigation water for Ziziphus jujuba ‘Dongzao’ in saline–alkali soil remains uncertain. To use the brackish water safely and effectively, a comprehensive three-year field investigation (2020–2022) was conducted in Zhanhua, Binzhou, utilizing a drip irrigation system under five irrigation water salinity regimes: 1 g·L−1 (control), 2 g·L−1, 3 g·L−1, 4 g·L−1, and 5 g·L−1. The study systematically evaluated the impact of brackish irrigation on the spatiotemporal distribution of soil salinity, jujube physiological traits, yield, and quality to identify the optimal salinity range for enhanced productivity and resource efficiency. Results showed that increasing salt concentration increased soil conductivity (EC1:5), but rainfall reduced EC1:5. Compared to the first sampling conducted in April 2020, due to the increased rainfall in 2021 and 2022, a balance in soil salinity has been achieved within the 0–100 cm soil layer. Higher salt concentrations reduced jujube branch length and fruit yield, with the most significant decreases occurring at concentrations exceeding 4 g·L−1. Specifically, compared to T1, the yields of T2, T3, T4, and T5 decreased by 0.5% to 6.4%, 2.0% to 8.6%, 5.3% to 14.1%, and 12.1% to 20.3%, respectively, over the three-year period. Interestingly, fruit quality improved as salt concentrations increased, reaching an optimum at 4 g·L−1. At a salinity of 3 g·L−1, physiological indicators such as chlorophyll content, photosynthetic and transpiration rates, and quantum efficiency showed improvements compared with 1 g·L−1. However,…",
-   "url": "https://doi.org/10.3390/agronomy16222306"
   }
  ]
 }
