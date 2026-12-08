@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-08T06:52:28+09:00",
-  "latest_run": "2026-12-08",
+  "generated_at": "2026-12-09T06:54:10+09:00",
+  "latest_run": "2026-12-09",
   "runs": [
+    {
+      "run": "2026-12-09",
+      "at": "2026-12-09T06:54:10+09:00",
+      "count": 8,
+      "note": "논문 7(genome 2, fruit 4, pvp 1) + 뉴스·정책 1(policy 1, pvp 0) / 피드 후보 13건(최근 7일·미수록) 중 7건 선정(밤 응애 논문은 기수록, 물밤·꿀·아카시아·판례·배 건조 등 무관 매칭 제외) / 초록 없는 논문 3건(link.springer.com DNS 차단으로 보완 불가) / 원문 미열람 1건 / 12월 pvp 신규 공고·UPOV 소식 미확인, 대부분의 12월 정책 기사는 기수록 / Semantic Scholar persimmon 그룹 HTTP 429"
+    },
     {
       "run": "2026-12-08",
       "at": "2026-12-08T06:52:28+09:00",
@@ -355,15 +361,30 @@
       "at": "2026-10-11T21:20:00+09:00",
       "count": 8,
       "note": "genome 2, fruit 5, pvp 0, policy 1 (피드 후보 17건 중 관련 7건 선별; 원문 미열람 1건; 초록 없음 2건; 품종보호·UPOV 신규 없음)"
-    },
-    {
-      "run": "2026-10-11",
-      "at": "2026-10-11T20:55:00+09:00",
-      "count": 1,
-      "note": "genome 0, fruit 0, pvp 0, policy 1 (feed.json 접근 불가: 프록시 차단·DNS 오류, 피드 후보 0건; 원문 미열람 1건; 7일 내 신규 개별 URL 대부분 기존 수록)"
     }
   ],
   "items": [
+    {
+      "cat": "genome",
+      "title": "Climate adaptation in northern red oak (Quercus rubra L.) from provenance trials to genomics",
+      "title_ko": "북미 붉은참나무(Quercus rubra)의 기후 적응: 산지시험에서 유전체까지",
+      "source": "New Forests",
+      "url": "https://doi.org/10.1007/s11056-026-10247-5",
+      "date": "2026-12-08",
+      "type": "paper",
+      "tags": [
+        "참나무",
+        "Quercus rubra",
+        "산지시험",
+        "기후적응",
+        "유전체"
+      ],
+      "summary_ko": "북미 붉은참나무(Quercus rubra)의 기후 적응을 산지시험부터 유전체 연구까지 다룬 논문으로 New Forests에 실렸다. 피드에 초록이 없고 출판사 페이지(link.springer.com)도 이 세션에서 열리지 않아 연구 대상 집단, 분석 방법, 수치 결과는 확인하지 못했다. 제목으로 보아 산지(provenance) 간 생장·내한성·건조 반응 차이와 이를 설명하는 유전체 변이를 종합한 리뷰 또는 통합 분석으로 보인다. 국내 참나무류 유전체 연구와 기후변화 대응 종자 이동 지침을 만들 때 산지시험 자료와 유전체 자료를 연결하는 틀로 참고할 수 있다. (초록 없음)",
+      "id": "20261208-b30f2b45",
+      "date_key": "2026-12-08",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
+    },
     {
       "id": "20261207-2977e331",
       "cat": "policy",
@@ -403,6 +424,48 @@
       ],
       "collected_at": "2026-12-08",
       "run": "2026-12-08"
+    },
+    {
+      "cat": "fruit",
+      "title": "Valorization of non-commercial persimmon (Diospyros kaki cv. ‘Coroa de Rei’) through vinegar production: performance of indigenous acetic acid bacteria isolates and antioxidant properties",
+      "title_ko": "비상품 감(‘Coroa de Rei’)의 식초 가공을 통한 고부가가치화: 토착 초산균 분리주의 성능과 항산화 특성",
+      "source": "European Food Research and Technology",
+      "url": "https://doi.org/10.1007/s00217-026-05346-8",
+      "date": "2026-12-07",
+      "type": "paper",
+      "tags": [
+        "감",
+        "식초",
+        "초산균",
+        "항산화",
+        "부산물 활용"
+      ],
+      "summary_ko": "규격 외·비상품 감의 폐기 손실을 줄이기 위해 식초 원료로 활용하는 방안을 다룬 논문이다. 대상은 감 품종 'Coroa de Rei'이며, 토착 초산균 분리주를 이용한 식초 발효 성능과 항산화 특성을 평가한 것으로 제목에 나와 있다. 피드에 초록이 없고 출판사 페이지(link.springer.com)가 이 세션에서 열리지 않아 산도, 발효 기간, 항산화 수치 같은 구체 결과는 확인하지 못했다. 국내 떫은감·곶감 가공 과정에서 나오는 비상품과·부산물의 식초 가공이나 지역 특화 초산균 활용 연구에 참고할 수 있다. (초록 없음)",
+      "id": "20261207-1bdce814",
+      "date_key": "2026-12-07",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
+    },
+    {
+      "cat": "policy",
+      "title": "산림청, 울진·삼척 금강소나무림 보호 위한 특별관리 TF 가동",
+      "title_ko": "산림청, 울진·삼척 금강소나무림 산림재난 특별관리 TF 첫 회의…재선충병 인접 방어구역 1,200ha 우선 관리",
+      "source": "천지일보",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3455480",
+      "date": "2026-12-07",
+      "type": "news",
+      "tags": [
+        "소나무재선충병",
+        "산불",
+        "금강소나무",
+        "산림재난",
+        "TF"
+      ],
+      "summary_ko": "산림청은 최근 발표한 '중요 소나무림 산림재난대응 관리대책'의 후속 조치로 12월 7일 경북 울진국유림관리소에서 '울진·삼척 금강소나무림 산림재난 특별관리전담팀(TF)' 회의를 열었다. 산림청과 소속기관, 울진군·삼척시 등 지방정부, 민간 전문가가 참여해 핵심·방어구역 설정과 관리 방향, 기관별 예방·방제사업 계획, 예찰정보 공유와 긴급 대응 체계를 논의하고 기관별 역할과 TF 운영 방안을 정했다. 재선충병 발생지와 인접한 방어구역 1,200ha를 우선 관리하며, 이 구역에서는 산불예방 숲가꾸기와 드론 정밀예찰을 강화한다. 핵심구역은 민간 전문가와 함께 건강성 모니터링과 정밀예찰을 하며 현 상태를 유지하는 데 중점을 둔다. 앞서 발표된 대책은 2027년 울진·삼척에 먼저 적용하고 2030년까지 전국 중요 소나무림 10개소로 확대하는 계획이다. 기관 간 상시 협력체계와 예찰정보 공유 방식은 산사태·산불 등 복합 산림재난 대응 계획과 기관 간 역할 분담을 정할 때 참고할 수 있다. (원문 미열람)",
+      "id": "20261207-e03eccd1",
+      "date_key": "2026-12-07",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
     },
     {
       "id": "20261205-c643f797",
@@ -446,6 +509,27 @@
       ],
       "collected_at": "2026-12-07",
       "run": "2026-12-07"
+    },
+    {
+      "cat": "fruit",
+      "title": "Physicochemical, structural, nutritional and flavor evolution of sour jujube seed congee during fermentation with Monascus purpureus",
+      "title_ko": "홍국균(Monascus purpureus) 발효 중 산조인(묏대추 씨) 죽의 이화학·구조·영양·풍미 변화",
+      "source": "Food Chemistry",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152400",
+      "date": "2026-12-05",
+      "type": "paper",
+      "tags": [
+        "대추",
+        "산조인",
+        "발효",
+        "가공",
+        "풍미"
+      ],
+      "summary_ko": "묏대추(산조인) 씨 죽은 전통 곡물 기반 식품이지만 발효 중 기질 특성과 풍미 변화의 관계는 밝혀지지 않았다. 연구진은 홍국균(Monascus purpureus)으로 발효시키며 성분, 유변학, 구조, GC-MS·LC-MS 분석을 함께 수행했다. 발효로 전분 함량은 21.94에서 8.29 mg/mL로 줄었고, 모나콜린 K는 6.67 mg/kg에 이르렀으며, 알코올류가 전체 휘발성분 존재량의 66.87%를 차지했다. 점조도 계수는 27.84에서 1907.78 Pa·sⁿ으로 크게 늘었고, 열 겔화는 약해지고 입자 크기는 작아졌다. 전분 함량·입자 크기·유동지수는 페닐에틸알코올, 에틸팔미테이트 등 대표 휘발성분과 음의 상관을, 점조도 계수는 대부분의 풍미 대사물과 양의 상관을 보였다. 대추·묏대추 부산물(씨)의 발효 가공 제품 개발과 품질 지표 설정에 참고할 수 있다.",
+      "id": "20261205-db0afb25",
+      "date_key": "2026-12-05",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
     },
     {
       "id": "20261204-6f373b57",
@@ -617,6 +701,69 @@
       "run": "2026-12-08"
     },
     {
+      "cat": "genome",
+      "title": "MOCA: A Multi-Algorithm Machine Learning Tool for Varietal Attribution Using Genetic Data in Sweet Chestnut (Castanea sativa Mill.)",
+      "title_ko": "MOCA: 유럽밤(Castanea sativa) 유전자 데이터 기반 품종 판별을 위한 다중 알고리즘 머신러닝 도구",
+      "source": "Preprints.org",
+      "url": "https://doi.org/10.20944/preprints202612.0561.v1",
+      "date": "2026-12-04",
+      "type": "paper",
+      "tags": [
+        "밤나무",
+        "SSR",
+        "머신러닝",
+        "품종판별",
+        "유전자원"
+      ],
+      "summary_ko": "지역 재래 밤 유전자원의 보존·관리를 위해서는 신뢰할 수 있는 품종 진위 판별법이 필요하다. 연구진은 유전형이 확인된 유럽밤 278주를 15개 SSR 마커로 분석한 참조 데이터셋을 만들고, 특성 선택법 4종과 분류기 4종을 조합한 16개 지도학습 파이프라인(MOCA)을 학습시켰다. 이를 전통적으로 'Marroni'로 불려온 미확인 43주에 적용하고 STRUCTURE 베이지안 군집 결과와 비교했다. ML 합의 결과 43주 중 36주(83.7%)가 참조 'Marrone' 2개 품종으로 분류됐고, STRUCTURE로 확실히 배정된 37주와의 일치율은 개별 품종 수준 70.3%, 'Marroni'와 기타 품종 구분 수준 97.3%(Cohen's κ = 0.893)였다. 특성 선택에는 랜덤포레스트와 그래디언트 부스팅이, 분류에는 k-최근접이웃이 가장 안정적이었다. 국내 밤나무 리시퀀싱·SNP 데이터로 재래 품종이나 출원 품종의 동정·구별성 보조 판정 모델을 만들 때 참고할 만한 파이프라인 설계 사례다(프리프린트, 동료심사 전).",
+      "id": "20261204-df9ef691",
+      "date_key": "2026-12-04",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
+    },
+    {
+      "cat": "fruit",
+      "title": "The Colorectal Tumor-Associated Macrophage Polarization Modulatory Effect of Jujube Saccharide Fraction by Dectin-1/Syk Pathway",
+      "title_ko": "대추 당 분획(ZJPr3-1-1)의 Dectin-1/Syk 경로를 통한 대장암 종양연관대식세포 분극 조절 효과",
+      "source": "International Journal of Molecular Sciences",
+      "url": "https://doi.org/10.3390/ijms272310980",
+      "date": "2026-12-04",
+      "type": "paper",
+      "tags": [
+        "대추",
+        "기능성",
+        "다당",
+        "항암",
+        "면역조절"
+      ],
+      "summary_ko": "종양연관대식세포(TAM)는 대장암 면역치료의 표적인데, 대추의 항대장암 활성을 내는 당 성분은 분명하지 않았다. 연구진은 대추(Ziziphus jujuba)에서 알코올 침전·한외여과·DEAE-52·Sephadex G-75 크로마토그래피로 주요 분획 ZJPr3-1-1을 분리하고, UHPLC-ESI-Q-Orbitrap MS와 NMR로 구조를 분석했다. ZJPr3-1-1은 포도당·과당·자당이 1.42:1.30:1.00 몰비로 구성됐으며, AOM/DSS 유도 대장암 마우스에서 50 mg/kg 투여 시 종양 수 감소, 결장 길이 회복, 생존율 개선을 보였고 주요 장기에 뚜렷한 독성 소견은 없었다. 기전적으로 M1 표지(CD86, iNOS, TNF-α)는 높이고 M2 표지(CD206)는 낮췄으며, 분자도킹·CETSA·웨스턴블롯으로 Dectin-1/Syk 신호 활성화와의 연관을 제시했다. 개별 당은 효과가 없었지만 같은 몰비의 재구성 당 혼합물은 비슷한 활성을 보여, 구성 당의 조합이 활성의 기반임을 시사했다. 대추 기능성 소재화나 품종별 당 조성 비교 연구에서 지표 성분 설정에 참고할 수 있다.",
+      "id": "20261204-c620f4ed",
+      "date_key": "2026-12-04",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
+    },
+    {
+      "cat": "fruit",
+      "title": "Effectiveness of the native bumblebee Bombus ignitus (Hymenoptera: Apidae) as a pollinator of Japanese pear (Pyrus pyrifolia var. culta)",
+      "title_ko": "재래 호박벌(Bombus ignitus)의 일본배(Pyrus pyrifolia) 수분 매개 효과",
+      "source": "Applied Entomology and Zoology",
+      "url": "https://doi.org/10.1007/s13355-026-01011-4",
+      "date": "2026-12-04",
+      "type": "paper",
+      "tags": [
+        "배",
+        "돌배",
+        "수분",
+        "호박벌",
+        "재배"
+      ],
+      "summary_ko": "배는 자가불화합성이 강해 인공수분 노동력 부담이 큰데, 이를 대체할 화분매개 곤충의 효과를 검증할 필요가 있다. 이 연구는 동아시아 재래종 호박벌(Bombus ignitus)이 일본배(Pyrus pyrifolia var. culta)의 수분 매개자로서 얼마나 효과적인지를 평가했다. 피드에 초록이 없고 출판사 페이지(link.springer.com)가 이 세션에서 열리지 않아 착과율, 방화 빈도 같은 구체 수치는 확인하지 못했다. 돌배·산돌배 재배지침에서 개화기 수분 관리(방화곤충 활용, 수분수 배치) 항목을 작성할 때 참고 문헌 후보로 볼 수 있다. (초록 없음)",
+      "id": "20261204-7a5809df",
+      "date_key": "2026-12-04",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
+    },
+    {
       "id": "20261203-b8351926",
       "cat": "policy",
       "title": "국립산림과학원, 산림분야 국제감축실적 신뢰도 제고 방안 학술회의 개최",
@@ -679,6 +826,27 @@
       ],
       "collected_at": "2026-12-07",
       "run": "2026-12-07"
+    },
+    {
+      "cat": "pvp",
+      "title": "Phenotypic characterization and assessment of genetic variability of foxtail millet in Chitwan, Nepal",
+      "title_ko": "네팔 치트완 지역 조(foxtail millet) 유전자원의 표현형 특성 평가와 유전변이 분석",
+      "source": "JSFA Reports",
+      "url": "https://doi.org/10.1002/jsf2.70113",
+      "date": "2026-12-03",
+      "type": "paper",
+      "tags": [
+        "UPOV",
+        "특성조사",
+        "형질평가",
+        "유전변이",
+        "육종"
+      ],
+      "summary_ko": "육종 프로그램의 첫 단계는 경제형질의 유전변이를 기록하는 것이지만, 조(foxtail millet)는 관련 연구가 적다. 연구진은 2025년 1~5월 네팔 Khairahani에서 네팔산 조 11개 유전자형을 난괴법 3반복으로 재배했다. 질적 형질 13개와 양적 형질 8개를 IBPGR와 UPOV 특성조사 기준(descriptor)에 따라 조사했다. 지주근 색, 종실 색, 잎자루·지엽 안토시아닌 착색에서 유의한 변이가 나타났고, 일부 양적 형질은 유전력 80% 이상, 표현형·유전형 변이계수(PCV·GCV) 20% 이상, 높은 유전획득률(GAM)을 보였다. NGRC06659와 'Bariyo Kaguno'가 수량 개량용 유망 유전자형으로 제시됐다. 작물은 다르지만, UPOV 특성조사 기준으로 질적·양적 형질을 함께 평가하는 설계여서 산딸기 등 산림 신품종의 DUS 특성표 작성과 형질 변이 분석 방법의 참고 사례가 된다.",
+      "id": "20261203-9e902490",
+      "date_key": "2026-12-03",
+      "collected_at": "2026-12-09",
+      "run": "2026-12-09"
     },
     {
       "cat": "policy",
