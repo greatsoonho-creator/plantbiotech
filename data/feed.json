@@ -1,15 +1,34 @@
 {
- "generated_at": "2026-12-08T20:32:27.630Z",
+ "generated_at": "2026-12-09T20:35:04.289Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 121,
+ "count": 123,
  "errors": [
-  "semanticscholar:persimmon: HTTP 429"
+  "semanticscholar:jujube: HTTP 429",
+  "semanticscholar:persimmon: HTTP 429",
+  "semanticscholar:forest-genomics: HTTP 429"
  ],
  "items": [
+  {
+   "key": "doi:10.1016/j.jare.2026.12.003",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43154465",
+   "doi": "10.1016/j.jare.2026.12.003",
+   "pmid": "43154465",
+   "title": "Biointerface mineralization generates ultraresistant plant-derived exosome-like nanovesicles as oral biotherapeutics for ulcerative colitis.",
+   "journal": "",
+   "date": "2026-12-08",
+   "authors": "Shi R, Tan W, Jin H, Cui G, Song Y, Zhang K, Li N, Li P, Farag MA, Xie B, Zhong Z.",
+   "abstract": "Despite the plant-derived exosome-like nanovesicles (PDELNs)' potential as oral drug carriers, they have several limitations, including degradation and instability from production to intestinal delivery. Inspired by the protective mechanism of natural biomineralization, this study aimed to develop a cytocompatible biointerface mineralization strategy that can yield an ultra resistant yet self-removable coating on nanovesicles' surface to address these challenges. A dual-layered protective architecture, consisting of a polydopamine (PDA) inner coating and a calcium carbonate (CaCO3) outer shell, endows PDELNs with enhanced resistance against the gastrointestinal environment and biological barriers. The PDA/CaCO3 coating improved resistance to simulated gastric conditions, with acid-responsive Ca2+ release and preservation of vesicle-associated proteins. In a colitis mouse model, the combined Euodia rutaecarpa (ER)- and Ziziphus jujuba (ZJ)-derived formulations improved colon length, inflammatory markers, histological appearance, and gut microbiota profiles. Mineralized formulations showed greater therapeutic benefit than the uncoated and PDA-coated formulations under the tested conditions. Biointerface mineralization offers a biomimetic and naturally inspired strategy for oral delivery of PDELNs. The therapeutic effects and short-term tolerability observed in mice support further preclinical investigation for ulcerative colitis (UC) patients.",
+   "url": "https://doi.org/10.1016/j.jare.2026.12.003"
+  },
   {
    "key": "doi:10.1007/s11056-026-10247-5",
    "groups": [
@@ -26,6 +45,74 @@
    "authors": "Naga Spurthi Acharam, G. Arseniou, Hao Chen",
    "abstract": "",
    "url": "https://doi.org/10.1007/s11056-026-10247-5"
+  },
+  {
+   "key": "doi:10.1094/pdis-08-26-1516-pdn",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "b1892ee2a3f3067f0ec558217bb35f46f49b8012",
+   "doi": "10.1094/pdis-08-26-1516-pdn",
+   "pmid": "",
+   "title": "First Report of Sirococcus mengyinensis Causing Castanea crenata Postharvest Nut Rot in China",
+   "journal": "Plant Disease",
+   "date": "2026-12-07",
+   "authors": "Juan-Juan Liu, Yan-Hong Cui, Ze-Yang Zheng, Li-Yuan Lu, Xiaoliang Shan, Jun Sun",
+   "abstract": "Japanese chestnut (Castanea crenata) is an economically important nut crop and a pillar industry in Liaoning Province, China, accounting for > 90% of the province's chestnut planting area and yield. In December 2025, a postharvest soft rot disease was observed in cold-stored C. crenata nuts in a commercial warehouse in Songmudao, Dalian, Liaoning Province, China (39.43°N, 121.76°E). Disease incidence reached 13%. Infected nuts showed severe tissue softening, white powdery mycelia, and a distinct alcoholic odor. Severely infected nuts lost all commercial value, and severity increased during storage. To identify the causal agent, tissues (5 × 5 mm) excised from the advancing lesions margins of 33 individual nuts were surface-sterilized in 1% NaOCl for 1 min and 75% ethanol for 30 s, rinsed three times in sterile distilled water, and plated onto potato dextrose agar (PDA). After 5 days at 25°C in the dark, 15 morphologically identical isolates were obtained via hyphal tip purification. Two representative isolates (DLCC2501, DLCC2502) were characterized further. On PDA, colonies were initially white to off-white, later pale yellow to brownish at the center, producing amber-colored mucilaginous conidial masses; conidia were hyaline, aseptate, ovoid to elliptical, rounded at both ends, 2.5 to 5.5 × 1.5 to 2.0 μm (mean = 3.7 × 1.9 μm, n = 50). Morphology was consistent with Sirococcus (Jiang et al. 2026). Genomic DNA from fresh mycelia was used to amplify the ITS region and tef1 with ITS1/ITS4 (White et al. 1990) and EF1-728F/EF1-986R (Carbone and Kohn 1999). These loci resolve species within this genus (Jiang et al. 2026). Sequences were deposited in GenBank (ITS: PZ593546, PZ593545; tef1: PZ600701, PZ600700). BLASTn showed 100% identity with Gnomoniopsis mengyinensis strains…",
+   "url": "https://doi.org/10.1094/pdis-08-26-1516-pdn"
+  },
+  {
+   "key": "doi:10.31467/uluaricilik.2030641",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "382fb9aa44367c215302d41e7710249812a8b3e6",
+   "doi": "10.31467/uluaricilik.2030641",
+   "pmid": "",
+   "title": "Quality attributes and price premiums in the Turkish online honey market: A hedonic price analysis",
+   "journal": "Uludağ Arıcılık Dergisi",
+   "date": "2026-12-07",
+   "authors": "H. Ceylan",
+   "abstract": "This study investigates the implicit prices of intrinsic and extrinsic quality attributes of honey in the Turkish online retail market. The study aims to identify the attributes that generate price premiums and provide insights into consumer valuation of differentiated honey products. The analysis is based on a dataset of 193 honey products gathered from two major Turkish e-commerce marketplaces. A semi-logarithmic hedonic pricing model was estimated using ordinary least squares with HC3 heteroskedasticity-robust standard errors. The results indicate that several product attributes generate significant price premiums. Chestnut honey commands the highest premium, followed by karakovan production, strained form, organic certification, national branding, and highland claim. The premium associated with karakovan honey decreases when it is marketed in strained rather than comb form. By identifying the effects of product attributes on honey prices and the associated price premiums in the Turkish online market, this study offers practical insights for beekeepers and marketers seeking to develop value-added marketing and product differentiation strategies, as well as for policymakers aiming to support such efforts.",
+   "url": "https://doi.org/10.31467/uluaricilik.2030641"
+  },
+  {
+   "key": "doi:10.3390/microorganisms14122880",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "2255d3eff7edfc4b9efca607ff0b7ac66cee1335",
+   "doi": "10.3390/microorganisms14122880",
+   "pmid": "",
+   "title": "Isolation and Identification of Chaetomium globosum from Chestnuts, and a Study on the Total Phenolic Content and Antimicrobial Activity of Its Fermentation",
+   "journal": "Microorganisms",
+   "date": "2026-12-07",
+   "authors": "Yin-Gao Zhang, Xing-Yuan Zhang, Jing-Hua Qi, Ying Wei",
+   "abstract": "Chaetomium globosum is an important biological control fungus. However, research on its metabolites has primarily focused on macromolecules and complex components, and the role of phenolic compounds, particularly phenolic acids, remains unclear. This study aimed to isolate a high-phenolic-producing endophytic Chaetomium globosum strain from chestnut, preliminarily explore the temporal changes in key metabolic intermediates associated with phenolic accumulation, and evaluate its antibacterial potential. HPLC was applied to detect phenolic acid metabolites produced by the isolate. The dynamic profiles of PAL and C4H protein abundance and metabolic intermediates were monitored, and their covariation with total phenolic accumulation was analyzed. The Oxford cup method was adopted to assess the antibacterial activity of fermentation extracts. The strain BLZ-6 produced high levels of total phenolics (up to 1040.84 mg/L, expressed as p-hydroxybenzoic acid equivalents) and could synthesize protocatechuic acid and p-hydroxybenzoic acid. The PAL and C4H protein abundance and intermediate metabolites exhibited temporal covariation with total phenolic accumulation. The fermentation extract showed inhibitory effects against four spoilage-related bacterial isolates (Bacillus sp., Proteus sp., Staphylococcus sp., and Serratia sp.), with inhibition zone diameters ranging from 17.00 ± 0.01 mm to 19.75 ± 0.25 mm. Although the fermentation extract is rich in phenolic compounds, the specific contribution of phenolics to the observed antibacterial activity remains to be verified via further separation and single-component tests. This study extends research on the secondary metabolites of Chaetomium globosum and identifies a candidate strain for the development of phenolic-producing and anti…",
+   "url": "https://doi.org/10.3390/microorganisms14122880"
+  },
+  {
+   "key": "doi:10.3389/fpls.2026.2028938",
+   "groups": [
+    "hardy-kiwi"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "ab48cc3eef75102642319e46bc6f77a8c25346cd",
+   "doi": "10.3389/fpls.2026.2028938",
+   "pmid": "",
+   "title": "Deep learning-assisted phenotyping of visible surface traits in Actinidia arguta fruit using RGB imaging",
+   "journal": "Frontiers in Plant Science",
+   "date": "2026-12-07",
+   "authors": "Ren Zhang, Yingkun Bu, Jia-Xin Wang, Chao-Qian Yang, Ding-Hai Xia, Cheng Zhou",
+   "abstract": "Accurate recognition of visible fruit surface conditions can support postharvest quality assessment of Actinidia arguta . This study aimed to develop a deep learning-based approach for recognizing healthy, wrinkled-browning, and indentation conditions in kiwiberry fruit using RGB imaging. A dataset comprising 3,200 original RGB images acquired from 1,600 fruits under controlled imaging conditions was used. An adapted You Only Look Once version 8 small (YOLOv8s) model, termed YOLOv8-CWFP, was developed by incorporating convolutional block attention modules (CBAM), Wise intersection-over-union version 2 (WIoU v2) bounding-box regression, and enhanced fusion of shallow spatial features. Model performance was evaluated using precision, recall, F1-score, and average precision at an intersection-over-union threshold of 0.5 (AP@0.5). Computational performance was also assessed through model complexity analysis and actual deployment testing on a Raspberry Pi 4 Model B. YOLOv8-CWFP achieved a precision of 96.5%, recall of 95.2%, F1-score of 95.8%, and mAP@0.5 of 97.1%. Class-specific AP@0.5 reached 97.2% for wrinkled browning and 95.4% for indentation, compared with 90.3% and 86.2%, respectively, for YOLOv8s. The adapted model contained 12.8 million parameters and required 32.5 GFLOPs per inference, compared with 11.2 million parameters and 28.8 GFLOPs for the baseline. Actual Raspberry Pi 4 Model B testing yielded an end-to-end throughput of approximately 4.6 frames per second (FPS). YOLOv8-CWFP improved the recognition of visible surface conditions in A. arguta fruit under controlled RGB imaging conditions, although these improvements were accompanied by increased computational cost. The findings indicate the potential of the proposed approach for automated fruit surface-condi…",
+   "url": "https://doi.org/10.3389/fpls.2026.2028938"
   },
   {
    "key": "doi:10.1007/s00217-026-05346-8",
@@ -164,23 +251,6 @@
    "url": "https://doi.org/10.1007/s13355-026-01011-4"
   },
   {
-   "key": "doi:10.3390/ijms272310980",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "aa37c93575457ea3f1222ceb6e8920663f2a80da",
-   "doi": "10.3390/ijms272310980",
-   "pmid": "",
-   "title": "The Colorectal Tumor-Associated Macrophage Polarization Modulatory Effect of Jujube Saccharide Fraction by Dectin-1/Syk Pathway",
-   "journal": "International Journal of Molecular Sciences",
-   "date": "2026-12-04",
-   "authors": "Ping Zhang, Jing-Ya Ruan, Kelibinuer Tulufu, Yi-Jin Wu, Le-Quan Yu, Yangfeimeng Song",
-   "abstract": "Tumor-associated macrophages (TAMs) are promising targets for colorectal cancer (CRC) immunotherapy. Jujubes (Ziziphus jujuba Mill.) are a widely consumed edible fruit with documented health benefits, yet the specific saccharide components responsible for its anti-CRC activity remain unclear. This study aimed to identify the main anti-CRC saccharide fraction from Jujubes and elucidate its mechanism. The major fraction, named ZJPr3-1-1, was isolated using aqueous alcohol precipitation through ultrafiltration, DEAE-52, and Sephadex G-75 chromatography. Structural analysis by UHPLC-ESI-Q-Orbitrap MS and NMR revealed that ZJPr3-1-1 is a saccharide fraction composed of glucose, fructose, and sucrose in a molar ratio of 1.42:1.30:1.00. In an AOM/DSS-induced CRC mouse model, ZJPr3-1-1 (50 mg/kg) significantly reduced tumor multiplicity, restored colon length, improved survival, and alleviated pathological damage to the colon, spleen, and thymus with no obvious histopathological abnormalities observed in the heart, liver, lung, or kidney of surviving animals. Mechanistically, ZJPr3-1-1 up-regulated M1-type markers (CD86, iNOS, TNF-α) and down-regulated the M2-type marker (CD206) both in vivo and in vitro using H&E, IF, Western blot, flow cytometry, and IHC technologies. ZJPr3-1-1 was associated with activation of the Dectin-1/Syk signaling pathway, as supported by molecular docking, CETSA, and Western blot assays. Comparative experiments showed that the individual sugars did not reproduce ZJPr3-1-1’s immunomodulatory activity, whereas the reconstituted sugar mixture (1.42:1.30:1.00) exhibited activity comparable to that of ZJPr3-1-1 (carbohydrates 80.6%), indicating that its constituent sugars constitute the main basis of the activity. Among isolated jujube fractions, ZJPr3-1-1…",
-   "url": "https://doi.org/10.3390/ijms272310980"
-  },
-  {
    "key": "doi:10.14738/ejas.1406.12814",
    "groups": [
     "dus-pvp"
@@ -196,6 +266,23 @@
    "authors": "J. .. Padilla-Ramírez, E. González-Gaona, L. Reyes-Muro, J. Zegbe-Domínguez, Consuelo de J. Cortés-Penagos, N. Mayek-Pérez",
    "abstract": "Guava (Psidium guajava L.), with a chromosome number of 2n = 2x = 22, is an important fruit crop in tropical and subtropical regions. Global guava production in 2017 was estimated at 7.8 million metric tons, with India as the leading producer (4.1 million metric tons), followed by Pakistan (0.49 million metric tons), whereas Mexico contributed 0.30 million metric tons. Recent studies suggest that the Brazilian Amazon is the likely center of guava domestication, from which the species spread to northern South America, Central America, and Mexico. Considerable diversity in guava germplasm has been reported in Mexico. The objective of this study was to characterize Mexican guava germplasm based on fruit and leaf traits. The germplasm was collected from different states across the country, covering a wide range of altitudes. This ex-situ collection represents a broad range of guava germplasm diversity. During the 2020 and 2021 production cycles, fruit samples from 80 accessions were characterized using UPOV descriptors for P. guajava. A total of 15 fruit descriptors and six leaf descriptors were considered. Data analysis included descriptive statistics, frequency distributions, and Pearson correlation analysis. The characterization revealed considerable variability in most fruit and leaf traits. Significant correlations (P < 0.01) were found among several fruit traits, including fruit weight, polar and equatorial diameters, pulp thickness, and seed weight, with correlation coefficients ranging from 0.65 to 0.99. Leaf traits showed generally weak associations with fruit characteristics. Total soluble solids content (°Brix) showed negative and generally non-significant correlations with most fruit and leaf traits. Outstanding genotypes were identified for fruit weight and siz…",
    "url": "https://doi.org/10.14738/ejas.1406.12814"
+  },
+  {
+   "key": "doi:10.3390/ijms272310980",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "aa37c93575457ea3f1222ceb6e8920663f2a80da",
+   "doi": "10.3390/ijms272310980",
+   "pmid": "",
+   "title": "The Colorectal Tumor-Associated Macrophage Polarization Modulatory Effect of Jujube Saccharide Fraction by Dectin-1/Syk Pathway",
+   "journal": "International Journal of Molecular Sciences",
+   "date": "2026-12-04",
+   "authors": "Ping Zhang, Jing-Ya Ruan, Kelibinuer Tulufu, Yi-Jin Wu, Le-Quan Yu, Yangfeimeng Song",
+   "abstract": "Tumor-associated macrophages (TAMs) are promising targets for colorectal cancer (CRC) immunotherapy. Jujubes (Ziziphus jujuba Mill.) are a widely consumed edible fruit with documented health benefits, yet the specific saccharide components responsible for its anti-CRC activity remain unclear. This study aimed to identify the main anti-CRC saccharide fraction from Jujubes and elucidate its mechanism. The major fraction, named ZJPr3-1-1, was isolated using aqueous alcohol precipitation through ultrafiltration, DEAE-52, and Sephadex G-75 chromatography. Structural analysis by UHPLC-ESI-Q-Orbitrap MS and NMR revealed that ZJPr3-1-1 is a saccharide fraction composed of glucose, fructose, and sucrose in a molar ratio of 1.42:1.30:1.00. In an AOM/DSS-induced CRC mouse model, ZJPr3-1-1 (50 mg/kg) significantly reduced tumor multiplicity, restored colon length, improved survival, and alleviated pathological damage to the colon, spleen, and thymus with no obvious histopathological abnormalities observed in the heart, liver, lung, or kidney of surviving animals. Mechanistically, ZJPr3-1-1 up-regulated M1-type markers (CD86, iNOS, TNF-α) and down-regulated the M2-type marker (CD206) both in vivo and in vitro using H&E, IF, Western blot, flow cytometry, and IHC technologies. ZJPr3-1-1 was associated with activation of the Dectin-1/Syk signaling pathway, as supported by molecular docking, CETSA, and Western blot assays. Comparative experiments showed that the individual sugars did not reproduce ZJPr3-1-1’s immunomodulatory activity, whereas the reconstituted sugar mixture (1.42:1.30:1.00) exhibited activity comparable to that of ZJPr3-1-1 (carbohydrates 80.6%), indicating that its constituent sugars constitute the main basis of the activity. Among isolated jujube fractions, ZJPr3-1-1…",
+   "url": "https://doi.org/10.3390/ijms272310980"
   },
   {
    "key": "t:integrated defense strategies of chinese chestnut against oligonychus ununguis coordinated regulation of morphological b",
@@ -266,23 +353,6 @@
    "url": "https://doi.org/10.15294/jcs.v9i3s.67087"
   },
   {
-   "key": "doi:10.62476/abes113949",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "f784224353baa96c65c31fcf095c5a97f64b62bb",
-   "doi": "10.62476/abes113949",
-   "pmid": "",
-   "title": "Stem Anatomy and Pollen Morphology of Ziziphus jujuba Cultivars: A Microscopic Study",
-   "journal": "Advances in Biology &amp; Earth Sciences",
-   "date": "2026-12-03",
-   "authors": "",
-   "abstract": "",
-   "url": "https://doi.org/10.62476/abes113949"
-  },
-  {
    "key": "doi:10.1002/jsf2.70113",
    "groups": [
     "dus-pvp"
@@ -298,6 +368,23 @@
    "authors": "Srijana Mahar, B. P. Kandel, Sujan Chapagain, Anu Karki",
    "abstract": "Documentation of genetic variability is a foundational step for any breeding program to identify and utilize traits of economic importance. Although it is a crop of economic importance, there are limited studies and use of foxtail millet. The current study was conducted to document phenotypic diversity and genetic variability in 11 Nepalese foxtail millet genotypes in Khairahani, Nepal. The experiment was carried out from January to May 2025 in a randomized complete block design with three replications. Thirteen qualitative and eight quantitative traits were recorded based on International Board for Plant Genetic Resources (IBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) descriptors. Brace root color, grain color, leaf pedestal anthocyanin coloration, and flag leaf anthocyanin showed significant variation ( p 80%) with high phenotypic coefficient of variation (PCV), genotypic coefficient of variation (GCV) (>20%), and genetic advance as a percentage of the mean (GAM). In summary, this study reported high phenotypic diversity in Nepalese foxtail millet and NGRC06659 and Bariyo Kaguno as potential genotypes to use in yield improvement and breeding programs.",
    "url": "https://doi.org/10.1002/jsf2.70113"
+  },
+  {
+   "key": "doi:10.62476/abes113949",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "f784224353baa96c65c31fcf095c5a97f64b62bb",
+   "doi": "10.62476/abes113949",
+   "pmid": "",
+   "title": "Stem Anatomy and Pollen Morphology of Ziziphus jujuba Cultivars: A Microscopic Study",
+   "journal": "Advances in Biology &amp; Earth Sciences",
+   "date": "2026-12-03",
+   "authors": "",
+   "abstract": "",
+   "url": "https://doi.org/10.62476/abes113949"
   },
   {
    "key": "doi:10.3390/foods15234347",
@@ -606,74 +693,6 @@
    "url": "https://doi.org/10.1016/j.fochms.2026.100484"
   },
   {
-   "key": "doi:10.1016/j.jafr.2026.103370",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "7fda944855bd605c319aaf389c59c925fd9a5a98",
-   "doi": "10.1016/j.jafr.2026.103370",
-   "pmid": "",
-   "title": "Intercropping systems of jujube and cotton in arid regions: synergistic effects of nitrogen application on greenhouse gas emissions, soil quality, and system sustainability",
-   "journal": "Journal of Agriculture and Food Research",
-   "date": "2026-12-01",
-   "authors": "Ya-Ru Zhao, Jin-Bin Wang, Tian-Tian Li, Qiu-Ying Song, Zheng-Jun Cui, Hang Qiao",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.jafr.2026.103370"
-  },
-  {
-   "key": "doi:10.1016/j.foodres.2026.120580",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "6be2925d62598dd6158efaa2df3912e6d56e3b70",
-   "doi": "10.1016/j.foodres.2026.120580",
-   "pmid": "42914315",
-   "title": "AcmA-mediated non-GMO probiotic engineering for functional jujube juice fermentation.",
-   "journal": "Food Research International",
-   "date": "2026-12-01",
-   "authors": "Kai-Ge Peng, Gui-Fang Tian, Ke-Ming Mao, Xiang-Hong Wang, Fang-Kun Zhao, Ya-Xin Sang",
-   "abstract": "Probiotics are indispensable functional microorganisms in food fermentation with increasingly promising application prospects. Although genetically modified probiotics show great potential in improving the quality of fermented foods, their practical application is hampered by ethical controversies and safety concerns. To address these issues, the sacB gene encoding levansucrase was cloned from Bacillus atrophaeus in this study. Three non-genetically modified (non-GMO) engineered strains were constructed via the binding of AcmA to peptidoglycan through key hydrogen-bonding residues. In jujube juice fermentation, these strains catalyze the synthesis of levan with β - (2,6) glycosidic linkages. Untargeted metabolomics analysis demonstrated that this strategy rewires the sucrose metabolic pathway and activates secondary metabolic pathways, thereby promoting prebiotic synthesis and enabling systematic regulation of the microbial metabolic network. This innovative non-GMO technology circumvents potential risks associated with genetic modification and provides new avenues for the development of functional foods and the industrial application of probiotics.",
-   "url": "https://doi.org/10.1016/j.foodres.2026.120580"
-  },
-  {
-   "key": "doi:10.1016/j.foodres.2026.120669",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "3fc05f28e1451c5f7c69cabb15692d21c5245a3e",
-   "doi": "10.1016/j.foodres.2026.120669",
-   "pmid": "42914361",
-   "title": "Chemical characterization and therapeutic potential of PHB in hyperuricemia based on network pharmacology and animal studies.",
-   "journal": "Food Research International",
-   "date": "2026-12-01",
-   "authors": "Shi-Qin Peng, Xiang Gao, Dong-Hai Huang, Qing-Fang Wang, Jie Guo, Lun-Qiang Ai",
-   "abstract": "Hyperuricemia (HUA) is a metabolic disease characterized by abnormal purine metabolism. Due to safety and abundant antioxidant content, plant-based beverages are a promising option for managing metabolic disorders. In previous study, we developed a powdered herbal beverage (PHB) containing Polygonatum sibiricum rhizomes, Chaenomeles speciosa (Sweet) Nakai leaves, and Ziziphus jujuba fruit. Thus, this study systematically investigated the anti-HUA effect and underlying mechanisms of PHB through an integrated experimental strategy. The xanthine oxidase inhibitory activity was quantitatively assessed using in vitro enzymatic inhibition assays. UPLC-ESI-QTRAP-MS/MS-based chemical profiling was performed to characterize the bioactive constituents, complemented by network pharmacology analysis to elucidate potential therapeutic targets and critical signaling pathways. Furthermore, the in vivo efficacy and mechanistic basis were rigorously validated in a HUA mouse model. The results showed that PHB exhibited inhibitory activity against xanthine oxidase in vitro. Network pharmacology has revealed that the active components in PHB may alleviate the HUA progression by suppressing inflammatory pathways such as the tumor necrosis factor signaling pathway. In HUA mice, PHB effectively reduced serum uric acid by modulating xanthine oxidase activity and urate transporters, while mitigating hepatic and renal injury. Notably, PHB exerted renal protection through suppressing TNF signaling pathway. Additionally, PHB administration restored gut microbiota diversity and composition. These findings collectively establish PHB as a promising multi-target therapeutic approach for HUA management.",
-   "url": "https://doi.org/10.1016/j.foodres.2026.120669"
-  },
-  {
-   "key": "doi:10.1016/j.agwat.2026.110913",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "2a9a516a32cf7cabe70f02f122b64bc02729109e",
-   "doi": "10.1016/j.agwat.2026.110913",
-   "pmid": "",
-   "title": "Co-application of carboxymethyl cellulose and biochar enhances soil hydrophysical properties and water use efficiency in a drip-irrigated jujube orchard under arid conditions",
-   "journal": "Agricultural Water Management",
-   "date": "2026-12-01",
-   "authors": "Fan-Fan Shao, Yi-Wen Liu, Quan-Jiu Wang, Hao-Kui Yan, Wang-Hai Tao, Jun-Hu Wu",
-   "abstract": "",
-   "url": "https://doi.org/10.1016/j.agwat.2026.110913"
-  },
-  {
    "key": "doi:10.21273/hortsci19706-26",
    "groups": [
     "raspberry"
@@ -774,6 +793,74 @@
    "authors": "Chih-Ying Yu, Cheng-Hsuan Chen, Hsing-I Lin, Yu-Che Yeh, Yue Yang, Yu-Sen Chang",
    "abstract": "Platostoma palustre (Blume) A. J. Paton is a multifunctional native herb in East and Southeast Asia whose ecological potential in sustainable landscapes remains underutilized. To address the need for biodiversity restoration and ornamental diversification, two cultivars, P. palustre ‘Hualien No. 2’ and ‘Hualien No. 4’, were developed from native Taiwanese populations and validated through multiyear trials and Distinctness, Uniformity, and Stability testing. ‘Hualien No. 2’ shows vigorous, erect growth with rapid canopy formation for effective establishment and weed suppression, whereas ‘Hualien No. 4’ exhibits a compact, semierect form suited to diverse landscape applications. The cultivars differ in floral pigmentation (pale to deep violet) and provide staggered flowering, with ‘Hualien No. 2’ blooming at high floret production and ‘Hualien No. 4’ flowering from late autumn into late winter. Field observations recorded several groups of insects, including pollinators and natural enemies. Together, these cultivars expand the ornamental diversity of a native Taiwanese herb and provide a basis for further assessment of its applications in sustainable landscapes.",
    "url": "https://doi.org/10.21273/hortsci19646-26"
+  },
+  {
+   "key": "doi:10.1016/j.jafr.2026.103370",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "7fda944855bd605c319aaf389c59c925fd9a5a98",
+   "doi": "10.1016/j.jafr.2026.103370",
+   "pmid": "",
+   "title": "Intercropping systems of jujube and cotton in arid regions: synergistic effects of nitrogen application on greenhouse gas emissions, soil quality, and system sustainability",
+   "journal": "Journal of Agriculture and Food Research",
+   "date": "2026-12-01",
+   "authors": "Ya-Ru Zhao, Jin-Bin Wang, Tian-Tian Li, Qiu-Ying Song, Zheng-Jun Cui, Hang Qiao",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jafr.2026.103370"
+  },
+  {
+   "key": "doi:10.1016/j.foodres.2026.120580",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "6be2925d62598dd6158efaa2df3912e6d56e3b70",
+   "doi": "10.1016/j.foodres.2026.120580",
+   "pmid": "42914315",
+   "title": "AcmA-mediated non-GMO probiotic engineering for functional jujube juice fermentation.",
+   "journal": "Food Research International",
+   "date": "2026-12-01",
+   "authors": "Kai-Ge Peng, Gui-Fang Tian, Ke-Ming Mao, Xiang-Hong Wang, Fang-Kun Zhao, Ya-Xin Sang",
+   "abstract": "Probiotics are indispensable functional microorganisms in food fermentation with increasingly promising application prospects. Although genetically modified probiotics show great potential in improving the quality of fermented foods, their practical application is hampered by ethical controversies and safety concerns. To address these issues, the sacB gene encoding levansucrase was cloned from Bacillus atrophaeus in this study. Three non-genetically modified (non-GMO) engineered strains were constructed via the binding of AcmA to peptidoglycan through key hydrogen-bonding residues. In jujube juice fermentation, these strains catalyze the synthesis of levan with β - (2,6) glycosidic linkages. Untargeted metabolomics analysis demonstrated that this strategy rewires the sucrose metabolic pathway and activates secondary metabolic pathways, thereby promoting prebiotic synthesis and enabling systematic regulation of the microbial metabolic network. This innovative non-GMO technology circumvents potential risks associated with genetic modification and provides new avenues for the development of functional foods and the industrial application of probiotics.",
+   "url": "https://doi.org/10.1016/j.foodres.2026.120580"
+  },
+  {
+   "key": "doi:10.1016/j.foodres.2026.120669",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "3fc05f28e1451c5f7c69cabb15692d21c5245a3e",
+   "doi": "10.1016/j.foodres.2026.120669",
+   "pmid": "42914361",
+   "title": "Chemical characterization and therapeutic potential of PHB in hyperuricemia based on network pharmacology and animal studies.",
+   "journal": "Food Research International",
+   "date": "2026-12-01",
+   "authors": "Shi-Qin Peng, Xiang Gao, Dong-Hai Huang, Qing-Fang Wang, Jie Guo, Lun-Qiang Ai",
+   "abstract": "Hyperuricemia (HUA) is a metabolic disease characterized by abnormal purine metabolism. Due to safety and abundant antioxidant content, plant-based beverages are a promising option for managing metabolic disorders. In previous study, we developed a powdered herbal beverage (PHB) containing Polygonatum sibiricum rhizomes, Chaenomeles speciosa (Sweet) Nakai leaves, and Ziziphus jujuba fruit. Thus, this study systematically investigated the anti-HUA effect and underlying mechanisms of PHB through an integrated experimental strategy. The xanthine oxidase inhibitory activity was quantitatively assessed using in vitro enzymatic inhibition assays. UPLC-ESI-QTRAP-MS/MS-based chemical profiling was performed to characterize the bioactive constituents, complemented by network pharmacology analysis to elucidate potential therapeutic targets and critical signaling pathways. Furthermore, the in vivo efficacy and mechanistic basis were rigorously validated in a HUA mouse model. The results showed that PHB exhibited inhibitory activity against xanthine oxidase in vitro. Network pharmacology has revealed that the active components in PHB may alleviate the HUA progression by suppressing inflammatory pathways such as the tumor necrosis factor signaling pathway. In HUA mice, PHB effectively reduced serum uric acid by modulating xanthine oxidase activity and urate transporters, while mitigating hepatic and renal injury. Notably, PHB exerted renal protection through suppressing TNF signaling pathway. Additionally, PHB administration restored gut microbiota diversity and composition. These findings collectively establish PHB as a promising multi-target therapeutic approach for HUA management.",
+   "url": "https://doi.org/10.1016/j.foodres.2026.120669"
+  },
+  {
+   "key": "doi:10.1016/j.agwat.2026.110913",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "2a9a516a32cf7cabe70f02f122b64bc02729109e",
+   "doi": "10.1016/j.agwat.2026.110913",
+   "pmid": "",
+   "title": "Co-application of carboxymethyl cellulose and biochar enhances soil hydrophysical properties and water use efficiency in a drip-irrigated jujube orchard under arid conditions",
+   "journal": "Agricultural Water Management",
+   "date": "2026-12-01",
+   "authors": "Fan-Fan Shao, Yi-Wen Liu, Quan-Jiu Wang, Hao-Kui Yan, Wang-Hai Tao, Jun-Hu Wu",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.agwat.2026.110913"
   },
   {
    "key": "doi:10.70961/ekrl5906",
@@ -878,6 +965,23 @@
    "url": "https://doi.org/10.1016/j.afres.2026.102822"
   },
   {
+   "key": "doi:10.1016/j.fochx.2026.104896",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43152014",
+   "doi": "10.1016/j.fochx.2026.104896",
+   "pmid": "43152014",
+   "title": "Effect of dynamic high-pressure microfluidization on the physicochemical, structural, and digestive properties of a chlorogenic acid-chestnut protein-starch complex.",
+   "journal": "",
+   "date": "2026-11-30",
+   "authors": "Sun Y, Chen Y, Wang Y, Cui H, He M, Chang X, Liu S, Dong L.",
+   "abstract": "Dynamic high-pressure microfluidization (DHPM) was employed to construct a chlorogenic acid-chestnut protein-starch ternary complex (CA-CP-CS). DHPM treatment at 150 MPa induced the depolymerization of CS molecular chains. CA and CP promoted the formation of V-type crystalline and double-helical structures. 150 MPa-6% CA-CP-CS exhibited the highest complexation index (65.7%) and short-range order, while 150 MPa-9% CA-CP-CS had a higher gelatinization enthalpy and more significant long-range order. The resistant starch content in the 150 MPa-6% CA-CP-CS increased by 2.5-fold relative to that of native starch, reaching 59.26%, with an estimated glycemic index (eGI) reduced to 50.6 (low eGI). The postprandial area under the curve (AUC) of the ternary complex was 668.3 mmol·min/L, representing a 32.2% reduction, with dense gastric and intestinal microstructures. Overall, this study confirms that DHPM, synergistically with chlorogenic acid and chestnut protein, significantly retards starch hydrolysis and confers slow-digestion characteristics to CS, thereby providing a theoretical foundation for developing low-eGI food products.",
+   "url": "https://doi.org/10.1016/j.fochx.2026.104896"
+  },
+  {
    "key": "doi:10.1016/j.ijpharm.2026.127732",
    "groups": [
     "chestnut"
@@ -946,6 +1050,23 @@
    "url": "https://doi.org/10.32782/agrobio.2026.3.21"
   },
   {
+   "key": "doi:10.14719/pst.14869",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "ad50e2577597a90d6460d45ad4d5e5e1505fe618",
+   "doi": "10.14719/pst.14869",
+   "pmid": "",
+   "title": "Unveiling wild banana landraces: A repository of genetic diversity in Nagaland",
+   "journal": "Plant Science Today",
+   "date": "2026-11-30",
+   "authors": "A. Sarkar, K. Suman, A. K. Kuruba, C. Nitisha, R. Abhijit, M. Lovely",
+   "abstract": "Wild banana species in Nagaland were explored, collected and characterised to assess the extent of morphological diversity within their natural populations. The wild species viz., Musa itinerans Cheesman, Musa velutina H.Wendl. & Drude, Musa aurantiaca G.Mann ex Baker, Musa laterita Cheesman, Musa cheesmanii N.W.Simmonds (Type-1 and Type-2), Musa flaviflora N.W.Simmonds (type-1 and type-2), three Musa balbisiana Colla groups and Ensete glaucum (Roxb.) Cheesman were systematically characterised in situ to delineate their distinct morphological and ecological features and systematically conserved in a germplasm repository to ensure sustainable utilisation of this valuable taxon and its potential implications for future research prospects. Characterisation was carried out following the guidelines of the International Plant Genetic Resources Institute (IPGRI), National Bureau of Plant Genetic Resources (NBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) for Distinctness, Uniformity and Stability (DUS) testing in banana, considering plant attributes, floral and fruit characters, along with ethnobotanical information collected from tribal healers. A total of 13 species collected from five districts of Nagaland. The study revealed that the male inflorescence and pseudostem of several species are consumed as vegetables by local communities, forming an important part of their traditional diet. The fruits also serve as a key food source for wildlife, with M. itinerans being a staple for Asian elephants. Musa cheesmanii exhibited strong tolerance to abiotic stresses, thriving under frost, cool and dry environmental conditions. The yellowish orange pseudostem sap of E. glaucum is traditionally used for treating diarrhoea and dysentery, while the see…",
+   "url": "https://doi.org/10.14719/pst.14869"
+  },
+  {
    "key": "doi:10.62985/j.huit_ojs.vol26.no4e.736",
    "groups": [
     "jujube"
@@ -978,23 +1099,6 @@
    "authors": "Sheng-Jie Li, Jun-Peng Jiang, Zi-Yi Meng, Qi Deng, Meng-Ting Chen, Run-Yuan Ji",
    "abstract": "Several materials on China’s Food & Medicine Homology (FMH) catalog are sold as sleep aids. These substances are traditionally used as both food and medicine. However, the evidence behind them has rarely been examined along with how sleep was measured. This narrative review covers seven FMH substances, namely Ziziphus jujuba var. spinosa seed, Poria cocos , Ganoderma lucidum , Gastrodia elata , Lilium species, Nelumbo nucifera seed, and Polygonatum sibiricum . We review their regulation, traditional use, chemistry, oral exposure, sleep evidence, safety, and possible links to sleep-dependent brain clearance. The majority of implicated glycosides and polysaccharides are poorly absorbed. Gastrodin is an exception. Animal studies, mostly pentobarbital assays, point to gamma-aminobutyric acid type A (GABA-A) receptor-related and serotonergic effects. Direct receptor-level evidence is scarce. The majority of human trials used questionnaires. Actigraphy appeared in three placebo-controlled trials. We verified seven polysomnographic studies. All used visual stage scoring, but none reported an electroencephalographic spectrum, and they were too heterogeneous to synthesize. Food-level intake of marker compounds falls well below animal-study doses. Safety data in older, polymedicated users are nearly absent. Available signals include in vitro cytochrome P450 inhibition by Ganoderma triterpenoids and case reports of liver injury. A 2026 crossover trial found higher morning plasma amyloid-beta and tau after sleep than after sleep deprivation. This indirect, single-trial result does not establish brain clearance because plasma concentrations reflect production, transport, and peripheral elimination as well as release from the brain. Whether any FMH substance affects sleep-dependent b…",
    "url": "https://doi.org/10.3389/fnut.2026.2029433"
-  },
-  {
-   "key": "doi:10.14719/pst.14869",
-   "groups": [
-    "dus-pvp"
-   ],
-   "cat": "pvp",
-   "source": "semanticscholar",
-   "id": "ad50e2577597a90d6460d45ad4d5e5e1505fe618",
-   "doi": "10.14719/pst.14869",
-   "pmid": "",
-   "title": "Unveiling wild banana landraces: A repository of genetic diversity in Nagaland",
-   "journal": "Plant Science Today",
-   "date": "2026-11-30",
-   "authors": "A. Sarkar, K. Suman, A. K. Kuruba, C. Nitisha, R. Abhijit, M. Lovely",
-   "abstract": "Wild banana species in Nagaland were explored, collected and characterised to assess the extent of morphological diversity within their natural populations. The wild species viz., Musa itinerans Cheesman, Musa velutina H.Wendl. & Drude, Musa aurantiaca G.Mann ex Baker, Musa laterita Cheesman, Musa cheesmanii N.W.Simmonds (Type-1 and Type-2), Musa flaviflora N.W.Simmonds (type-1 and type-2), three Musa balbisiana Colla groups and Ensete glaucum (Roxb.) Cheesman were systematically characterised in situ to delineate their distinct morphological and ecological features and systematically conserved in a germplasm repository to ensure sustainable utilisation of this valuable taxon and its potential implications for future research prospects. Characterisation was carried out following the guidelines of the International Plant Genetic Resources Institute (IPGRI), National Bureau of Plant Genetic Resources (NBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) for Distinctness, Uniformity and Stability (DUS) testing in banana, considering plant attributes, floral and fruit characters, along with ethnobotanical information collected from tribal healers. A total of 13 species collected from five districts of Nagaland. The study revealed that the male inflorescence and pseudostem of several species are consumed as vegetables by local communities, forming an important part of their traditional diet. The fruits also serve as a key food source for wildlife, with M. itinerans being a staple for Asian elephants. Musa cheesmanii exhibited strong tolerance to abiotic stresses, thriving under frost, cool and dry environmental conditions. The yellowish orange pseudostem sap of E. glaucum is traditionally used for treating diarrhoea and dysentery, while the see…",
-   "url": "https://doi.org/10.14719/pst.14869"
   },
   {
    "key": "doi:10.3746/jkfn.2026.55.11.997",
@@ -1998,74 +2102,6 @@
    "authors": "X. Cong, Yu-Cai Xie, Rong-Zhen Wang, Zheng-He Xu, G. Pang",
    "abstract": "Optimizing saline drip irrigation to protect soil conditions and maintain Ziziphus jujuba ‘Dongzao’ yield is critical for freshwater-scarce regions with shallow saline groundwater. This study incorporated groundwater table variations and their long-term effects into the irrigation scheduling optimization framework to develop a saline drip irrigation regulation pattern suitable for jujube under shallow groundwater conditions. To this end, simulated hydraulic heads from MODFLOW were used to update the bottom boundary condition of HYDRUS-2D, to quantify soil water–salt transport and optimize irrigation management. A three-year field experiment was conducted in the Yellow River Delta. Five saline drip irrigation treatments (1 (control), 2, 3, 4, and 5 g·L−1) were established to investigate their influences on soil water content, soil salinity, jujube yield and fruit quality. Based on the experimental data, the MODFLOW and HYDRUS models were then calibrated and validated to simulate different saline water irrigation scenarios over a 10-year period, and the effects on the spatiotemporal variations in water and salt transport processes were analyzed. The main results were as follows: (1) The yield exhibited an inverse relationship with irrigation water salinity, with significant yield reductions (p < 0.05) observed only at the 4 and 5 g·L−1 treatments compared to the control. (2) The relative yield declined to 50% and 85% when the average saturated paste extract electrical conductivity (ECe) of soil reached 12.64 dS·m−1 (0.27%) and 8.85 dS·m−1 (0.19%), respectively. Moderate saline irrigation improved fruit quality, and the treatment of 4 g·L−1 achieved the best performance. (3) For consecutive dry years, the seasonal total irrigation quota is 216–240 mm, with 3 g·L−1 as the b…",
    "url": "https://doi.org/10.3390/agriculture16222538"
-  },
-  {
-   "key": "doi:10.3390/foods15224116",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43089853",
-   "doi": "10.3390/foods15224116",
-   "pmid": "43089853",
-   "title": "Effects of Withering Duration on Quality Characteristics and the Volatile Metabolome of Green Tea and Black Tea from the New Cultivar \"Chanjin No. 3\".",
-   "journal": "",
-   "date": "2026-11-17",
-   "authors": "Zeng P, Liu Y, Zhou K, Li G, Han X, Guo H, Wang Y, Huang L.",
-   "abstract": "Withering is a vital preliminary process in determining tea quality. To explore the effects of withering duration (2 h, 6 h, 10 h) on green tea and black tea from the new cultivar \"Chanjin No. 3\", leaf moisture dynamics, sensory attributes, pigment profiles, major quality components, and volatile metabolites were systematically evaluated. Leaf relative water content continuously declined with prolonged withering. Sensory evaluation showed that 6 h withering yielded high overall quality for both teas. However, excessive 10 h withering impaired green-tea sensory performance, whereas black tea maintained acceptable quality. Withering exerted distinct regulatory effects on pigment and intrinsic metabolites: 6 h treatment favored theaflavin and theabrownin accumulation in black tea, while overwithering caused substantial total pigment loss. Prolonged withering elevated water extract and soluble sugar contents in black tea, yet reduced water extracts and increased polyphenols in green tea. Gas chromatography/mass spectrometry (GC-MS) identified 173 volatile compounds. Withering increased volatile counts and the content of alcohols in green tea and promoted grassy-leaf, floral-honey, and chestnut-nutty aroma substances in black tea. This study indicates that 6 h natural withering is an appropriate option for producing high-quality \"Chanjin No. 3\" tea and provides processing references for this cultivar.",
-   "url": "https://doi.org/10.3390/foods15224116"
-  },
-  {
-   "key": "doi:10.1002/ece3.74750",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43047807",
-   "doi": "10.1002/ece3.74750",
-   "pmid": "43047807",
-   "title": "Shifts in Biomass Allocation and Trait Correlations Under the Combined Effects of Drought and Shade.",
-   "journal": "",
-   "date": "2026-11-17",
-   "authors": "Fazlioglu F, Higgins S.",
-   "abstract": "Biomass allocation in plants is mainly interpreted through two major theories: Allometric Partitioning Theory (APT) and Optimal Partitioning Theory (OPT). Under a specific environmental condition where drought and shade co-occur, biomass allocation can also be explained by trade-off, facilitation, and uncoupled hypotheses. These theories and hypotheses make contradictory predictions regarding the direction of biomass allocation to above- versus belowground organs. Because empirical support can be found for each of them, it remains unresolved which framework better explains biomass allocation strategies under combined effects of drought and shade. Moreover, we lack a unified understanding of how these frameworks may integrate. To test these five frameworks, we examined three Fagaceae species with contrasting tolerances: drought-tolerant Quercus pubescens , shade-tolerant Fagus sylvatica , and Castanea sativa with moderate shade and drought tolerance. We conducted a greenhouse experiment to detect seedling responses to simulated drought and shade using an experimental design controlling water-table gradients, light quality and quantity. We analyzed aboveground growth via LiDAR, aboveground/belowground biomass allocations, and resource acquisition strategies of these three species. We found that individual seedling responses were highly nuanced along continuous gradients, and no single theory and hypothesis adequately explained the observed biomass allocation. Moreover, we developed a novel decision chart that systematically links these disparate theories and hypotheses, rather than treating them as mutually exclusive frameworks.",
-   "url": "https://doi.org/10.1002/ece3.74750"
-  },
-  {
-   "key": "doi:10.1016/j.ijbiomac.2026.155328",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43044806",
-   "doi": "10.1016/j.ijbiomac.2026.155328",
-   "pmid": "43044806",
-   "title": "Regulation of the physicochemical properties, structure, and long-term retrogradation behavior of Lonicera caerulea berry polyphenol-chestnut starch complexes using high hydrostatic pressure.",
-   "journal": "",
-   "date": "2026-11-17",
-   "authors": "Yang M, Wang X, Chen Y, Lu Z, Liu S, Dong L.",
-   "abstract": "Starch retrogradation affects the quality of starch-based foods. In this study, high hydrostatic pressure (HHP) was used as a nonthermal pretreatment to promote interactions between Lonicera caerulea berry polyphenols (LCBP) and chestnut starch (CS), with particular emphasis on their combined effects on physicochemical, structural, and long-term retrogradation properties over 7 days. HHP treatments at 200, 400, and 600 MPa and LCBP concentrations of 0%, 4%, 8%, and 12% (on a starch dry basis) were evaluated during storage at 4 °C. Based on the complexation index (CI) and Fourier-transform infrared (FTIR) spectroscopy screening results, the 600 MPa-8% LCBP treatment was selected as the representative combined treatment for detailed characterization. FTIR spectroscopy, scanning electron microscopy, and water separation analyses further showed reduced short-range molecular order, relatively loose porous structures, and improved water retention in HHP-treated LCBP-CS systems during storage. After 7 days of refrigerated storage at 4 °C, compared with untreated CS stored under the same conditions, the 600 MPa-8% LCBP treatment reduced the relative crystallinity and enthalpy of recrystallization by 32.24% and 50.98%, respectively, while increasing the calculated nonhydrolyzed fraction by 66.85% (P < 0.05). Correlation analysis showed that a higher complexation index was associated with lower retrogradation-related indices and rapidly digestible starch content, consistent with greater resistance to long-term retrogradation and in vitro enzymatic digestion. This study provides further insights into the effects of HHP-treated LCBP-CS complexes on long-term retrogradation and in vitro digestion behavior.",
-   "url": "https://doi.org/10.1016/j.ijbiomac.2026.155328"
-  },
-  {
-   "key": "doi:10.1894/0038-4909-70.4.13",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "bd2b26beb4c319c5e07822f785910b549e1c7583",
-   "doi": "10.1894/0038-4909-70.4.13",
-   "pmid": "",
-   "title": "PROGRESSION OF A KNEMIDOCOPTIASIS-LIKE DERMATITIS IN A WILD CHESTNUT-BELLIED SCALED QUAIL (CALLIPEPLA SQUAMATA CASTANOGASTRIS)",
-   "journal": "The Southwestern naturalist",
-   "date": "2026-11-17",
-   "authors": "Levi D. Sweeten, E. Tanner, Alynn M. Martin, Maydeliz Ramos-Gonzalez, Ashley M. Tanner, F. Hernández",
-   "abstract": "La dermatitis aviar abarca una variedad de afecciones que causan irritación e inflamación de la piel en las aves y puede surgir de diversos agentes causales. Los reportes de enfermedades en especies aviares silvestres suelen ser incidentales y aislados, pero proporcionan información de referencia valiosa para la investigación de enfermedades en la vida silvestre. En febrero de 2024, durante un estudio de captura-marcaje-recaptura en Duval, Texas, EE. UU., se capturó una hembra adulta de codorniz escamosa ventricastaña (Callipepla squamata castanogastris) que presentaba síntomas compatibles con dermatitis. Se observaron lesiones hiperqueratósicas en las patas, con reducción parcial de los halluxes. El mismo fue recapturado en mayo de 2024 con síntomas que evidenciaban una mayor gravedad de la enfermedad, incluyendo lesiones más extensas en las patas y piernas, y pérdida de múltiples dedos, tanto total en los posteriores como parcial en los demás. Los intentos por confirmar el agente causal de la enfermedad resultaron infructuosos. Sin embargo, la presentación y la progresión de la enfermedad fueron compatibles con la knemidocoptiasis (sarna aviar), una dermatitis causada por ácaros parásitos que excavan la epidermis sin plumas. Este informe representa uno de los escasos documentos que describen síntomas de dermatitis en codornices silvestres y, hasta donde sabemos, el primer reporte y la primera observación longitudinal de una dermatitis de tipo sarnoso en la codorniz escamosa silvestre.",
-   "url": "https://doi.org/10.1894/0038-4909-70.4.13"
   }
  ]
 }
