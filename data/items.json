@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-09T06:54:10+09:00",
-  "latest_run": "2026-12-09",
+  "generated_at": "2026-12-10T06:54:21+09:00",
+  "latest_run": "2026-12-10",
   "runs": [
+    {
+      "run": "2026-12-10",
+      "at": "2026-12-10T06:54:21+09:00",
+      "count": 5,
+      "note": "논문 4(genome 1, fruit 3) + 뉴스·정책 1(policy 1, pvp 0) / 피드 후보 9건(최근 7일·미수록) 중 4건 선정(밤 응애 논문 기수록, 꿀·아카시아·물밤·배 건조 등 무관 매칭 제외) / 원문 미열람 1건(nate·youngnong DNS 차단) / 12월 8~10일 신규 산림청 보도·pvp 공고·UPOV 소식 미확인, 최근 정책 기사 대부분 기수록"
+    },
     {
       "run": "2026-12-09",
       "at": "2026-12-09T06:54:10+09:00",
@@ -355,12 +361,6 @@
       "at": "2026-10-12T06:52:36+09:00",
       "count": 5,
       "note": "genome 1, fruit 4, pvp 0, policy 0 (피드 후보 14건 중 5건 선별; 원문 미열람 0건; 초록 없음 2건; 뉴스·정책은 발행일 확인 불가로 제외, 웹 원문 DNS 차단)"
-    },
-    {
-      "run": "2026-10-11",
-      "at": "2026-10-11T21:20:00+09:00",
-      "count": 8,
-      "note": "genome 2, fruit 5, pvp 0, policy 1 (피드 후보 17건 중 관련 7건 선별; 원문 미열람 1건; 초록 없음 2건; 품종보호·UPOV 신규 없음)"
     }
   ],
   "items": [
@@ -384,6 +384,27 @@
       "date_key": "2026-12-08",
       "collected_at": "2026-12-09",
       "run": "2026-12-09"
+    },
+    {
+      "cat": "fruit",
+      "type": "paper",
+      "title": "Biointerface mineralization generates ultraresistant plant-derived exosome-like nanovesicles as oral biotherapeutics for ulcerative colitis",
+      "title_ko": "생체계면 광물화로 만든 고내성 식물 유래 엑소좀 유사 나노소포(대추 등)의 궤양성 대장염 경구 치료 효과",
+      "source": "Journal of Advanced Research",
+      "url": "https://doi.org/10.1016/j.jare.2026.12.003",
+      "date": "2026-12-08",
+      "tags": [
+        "대추",
+        "Ziziphus jujuba",
+        "나노소포",
+        "기능성",
+        "대장염"
+      ],
+      "summary_ko": "식물 유래 엑소좀 유사 나노소포(PDELN)는 경구 약물 전달체로 주목받지만 생산부터 장 전달까지 분해·불안정 문제가 있다. 연구진은 자연의 생체광물화를 본떠 소포 표면에 폴리도파민(PDA) 내층과 탄산칼슘(CaCO3) 외피의 이중 보호층을 입히는 방법을 개발하고, 오수유(Euodia rutaecarpa)와 대추(Ziziphus jujuba) 유래 나노소포에 적용했다. 코팅은 모사 위액 조건에서 내성을 높였고, 산에 반응해 Ca2+를 방출하며 소포 단백질을 보존했다. 대장염 생쥐 모델에서 두 소재를 함께 쓴 제형은 대장 길이, 염증 지표, 조직 소견, 장내 미생물 구성을 개선했으며, 광물화 제형이 코팅하지 않거나 PDA만 입힌 제형보다 효과가 컸다. 단기 내약성도 확인돼 추가 전임상 연구 근거를 제시했다. 대추를 기능성 원료로 고부가가치화하는 가공 기술 동향으로 참고할 수 있다.",
+      "id": "20261208-8af999ef",
+      "date_key": "2026-12-08",
+      "collected_at": "2026-12-10",
+      "run": "2026-12-10"
     },
     {
       "id": "20261207-2977e331",
@@ -466,6 +487,72 @@
       "date_key": "2026-12-07",
       "collected_at": "2026-12-09",
       "run": "2026-12-09"
+    },
+    {
+      "cat": "genome",
+      "type": "paper",
+      "title": "First Report of Sirococcus mengyinensis Causing Castanea crenata Postharvest Nut Rot in China",
+      "title_ko": "중국에서 Sirococcus mengyinensis에 의한 일본밤(Castanea crenata) 저장 중 견과 부패 첫 보고",
+      "source": "Plant Disease",
+      "url": "https://doi.org/10.1094/pdis-08-26-1516-pdn",
+      "date": "2026-12-07",
+      "tags": [
+        "밤나무",
+        "Castanea crenata",
+        "저장병",
+        "Sirococcus",
+        "Gnomoniopsis",
+        "병해"
+      ],
+      "summary_ko": "일본밤(Castanea crenata)은 중국 랴오닝성 밤 재배면적·생산량의 90% 이상을 차지하는 주력 작물인데, 저온 저장 중 발생하는 연부병이 문제로 떠올랐다. 연구진은 2025년 12월 다롄 쑹무다오의 상업 저온창고에서 저장 밤을 조사했으며, 발병률은 13%였고 감염 견과는 조직이 무르고 흰 가루 같은 균사가 덮이며 알코올 냄새가 났다. 병반 경계부 33개 견과에서 조직을 분리해 PDA 배지에서 형태가 같은 균주 15개를 얻었고, 대표 균주 DLCC2501·DLCC2502의 ITS·tef1 염기서열을 분석했다(GenBank 등록). 분생포자는 무색·단세포의 난형~타원형으로 크기는 평균 3.7×1.9 μm(n=50)였고, BLASTn에서 Gnomoniopsis(=Sirococcus) mengyinensis와 100% 일치해 병원균으로 동정됐다. 이는 C. crenata 저장 견과에서 이 병원균을 보고한 첫 사례로, 감염이 심한 견과는 상품 가치를 완전히 잃고 저장 기간이 길수록 피해가 커졌다. 국내 밤 저장·유통 단계의 Gnomoniopsis류 갈색부패 진단과 밤나무 리시퀀싱 자원의 저장병 저항성 형질 평가에 참고할 만한 병원균 동정 기준이다.",
+      "id": "20261207-7dea4bea",
+      "date_key": "2026-12-07",
+      "collected_at": "2026-12-10",
+      "run": "2026-12-10"
+    },
+    {
+      "cat": "fruit",
+      "type": "paper",
+      "title": "Isolation and Identification of Chaetomium globosum from Chestnuts, and a Study on the Total Phenolic Content and Antimicrobial Activity of Its Fermentation",
+      "title_ko": "밤에서 분리한 내생균 Chaetomium globosum의 동정과 발효물의 총페놀 함량·항균 활성",
+      "source": "Microorganisms",
+      "url": "https://doi.org/10.3390/microorganisms14122880",
+      "date": "2026-12-07",
+      "tags": [
+        "밤나무",
+        "내생균",
+        "Chaetomium globosum",
+        "페놀산",
+        "항균",
+        "생물방제"
+      ],
+      "summary_ko": "생물방제 곰팡이 Chaetomium globosum의 대사물 연구는 주로 고분자·복합 성분에 집중돼 있어 페놀산 같은 페놀 화합물의 역할은 불분명했다. 연구진은 밤에서 페놀 고생산 내생균 균주를 분리하고, HPLC로 페놀산 대사물을 분석했으며 PAL·C4H 단백질 양과 대사 중간체의 시간별 변화를 총페놀 축적과 비교했고, 옥스퍼드컵법으로 발효 추출물의 항균 활성을 평가했다. 분리 균주 BLZ-6은 총페놀을 최대 1040.84 mg/L(p-hydroxybenzoic acid 당량)까지 생산했고 protocatechuic acid와 p-hydroxybenzoic acid를 합성했다. PAL·C4H 단백질 양과 중간 대사물은 총페놀 축적과 시간적으로 함께 변했다. 발효 추출물은 부패 관련 세균 4종(Bacillus, Proteus, Staphylococcus, Serratia)에 대해 17.00~19.75 mm의 억제환을 보였으나, 페놀 성분이 항균에 기여하는 정도는 단일 성분 검정으로 추가 확인이 필요하다고 저자들은 밝혔다. 밤 내생균 자원을 저장 견과 부패 억제나 기능성 소재 개발에 활용하는 방안을 검토할 때 기초 자료가 된다.",
+      "id": "20261207-4ce0378c",
+      "date_key": "2026-12-07",
+      "collected_at": "2026-12-10",
+      "run": "2026-12-10"
+    },
+    {
+      "cat": "fruit",
+      "type": "paper",
+      "title": "Deep learning-assisted phenotyping of visible surface traits in Actinidia arguta fruit using RGB imaging",
+      "title_ko": "RGB 영상과 딥러닝을 이용한 다래(Actinidia arguta) 과실 표면 형질 표현형 분석",
+      "source": "Frontiers in Plant Science",
+      "url": "https://doi.org/10.3389/fpls.2026.2028938",
+      "date": "2026-12-07",
+      "tags": [
+        "다래",
+        "Actinidia arguta",
+        "표현형",
+        "딥러닝",
+        "YOLOv8",
+        "수확후 품질"
+      ],
+      "summary_ko": "다래(kiwiberry, Actinidia arguta)는 수확 후 표면 주름·갈변과 눌림이 품질을 떨어뜨려 이를 자동으로 판별하는 기술이 필요하다. 연구진은 과실 1,600개에서 얻은 RGB 영상 3,200장으로 건전·주름갈변·눌림 3개 상태를 구분하는 데이터셋을 만들고, YOLOv8s에 CBAM 주의 모듈, WIoU v2 박스 회귀, 얕은 공간특징 융합을 더한 YOLOv8-CWFP 모델을 개발했다. 개량 모델은 정밀도 96.5%, 재현율 95.2%, F1 95.8%, mAP@0.5 97.1%를 기록했다. 클래스별 AP@0.5는 주름갈변 97.2%, 눌림 95.4%로 기본 YOLOv8s(90.3%, 86.2%)보다 높았으나, 파라미터는 1,120만→1,280만 개, 연산량은 28.8→32.5 GFLOPs로 늘었다. 라즈베리파이 4B에서 초당 약 4.6프레임으로 구동돼 현장 저가 장비 적용 가능성도 확인했다. 다래 신품종 특성조사나 수확후 품질 등급 기준을 만들 때 표면 형질을 객관적으로 수치화하는 도구로 참고할 수 있다.",
+      "id": "20261207-acb044fa",
+      "date_key": "2026-12-07",
+      "collected_at": "2026-12-10",
+      "run": "2026-12-10"
     },
     {
       "id": "20261205-c643f797",
@@ -762,6 +849,27 @@
       "date_key": "2026-12-04",
       "collected_at": "2026-12-09",
       "run": "2026-12-09"
+    },
+    {
+      "cat": "policy",
+      "type": "news",
+      "title": "12월 '이달의 임업인'에 고봉주 대표 선정",
+      "title_ko": "산림청, 12월 '이달의 임업인'에 순창 피칸 재배 고봉주 대호피칸농원 대표 선정…7ha서 연 4톤·매출 1억 원",
+      "source": "환경일보",
+      "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840409",
+      "date": "2026-12-04",
+      "tags": [
+        "이달의 임업인",
+        "피칸",
+        "단기소득임산물",
+        "임업인 소득",
+        "산림청"
+      ],
+      "summary_ko": "산림청은 수입에 의존하던 견과류를 국내에서 재배해 새 임업 소득원으로 키운 사례를 알리기 위해 12월 '이달의 임업인'으로 전북 순창군 대호피칸농원 고봉주 대표(만 80세)를 선정했다고 12월 4일 밝혔다. 고 대표는 1970년경부터 밤나무·호두나무 묘목을 생산·판매해 왔고, 2010년 피칸나무를 국내에 처음 들여와 재배를 본격화했다. 약 7ha 임야에 국내 기후에 맞는 피칸 품종을 골라 심어 연간 약 4,000kg을 생산하며 연 매출은 약 1억 원이다. 묘목 생산부터 재배 기술 보급, 온·오프라인 효능 홍보를 통한 소비시장 확대까지 해 온 점이 선정 배경이며, 이상익 산림산업정책국장은 관련 지원을 약속했다. 밤나무 묘목 생산에서 출발한 신규 견과 수종 도입 사례로, 수실류 품종 선발·도입과 재배지침 작성 시 현장 사례로 참고할 만하다. (원문 미열람)",
+      "id": "20261204-6ffefbcc",
+      "date_key": "2026-12-04",
+      "collected_at": "2026-12-10",
+      "run": "2026-12-10"
     },
     {
       "id": "20261203-b8351926",
