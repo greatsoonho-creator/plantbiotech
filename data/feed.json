@@ -1,13 +1,49 @@
 {
- "generated_at": "2026-12-10T20:33:32.540Z",
+ "generated_at": "2026-12-11T20:33:08.938Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
  "count": 127,
- "errors": [],
+ "errors": [
+  "semanticscholar:dus-pvp: HTTP 429"
+ ],
  "items": [
+  {
+   "key": "doi:10.1007/s10592-026-01861-z",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "2edccda5dba024ebb278094fe033600a53618e42",
+   "doi": "10.1007/s10592-026-01861-z",
+   "pmid": "",
+   "title": "Genomic differentiation and historical habitat change in a critically endangered microendemic oak",
+   "journal": "Conservation Genetics",
+   "date": "2026-12-11",
+   "authors": "Tania Martínez-León, R. Clark-Tapia, J. V. Von Thaden Ugalde, Jorge E. Campos, Nelly Pacheco-Cruz, V. Aguirre-Hidalgo",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s10592-026-01861-z"
+  },
+  {
+   "key": "doi:10.21203/rs.3.rs-11739204/v1",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "preprint",
+   "id": "PPR1389623",
+   "doi": "10.21203/rs.3.rs-11739204/v1",
+   "pmid": "",
+   "title": "The ZjMYB308-ZjDAHPS1 transcriptional-metabolic module promotes vegetative growth and flowering by enhancing shikimate pathway entry in jujube",
+   "journal": "Research Square",
+   "date": "2026-12-10",
+   "authors": "Zhang Y, Zhou J, Zhao W, Meng X, Zhao J.",
+   "abstract": "Abstract The shikimate pathway is indispensable for the biosynthesis of aromatic amino acids and a wide array of secondary metabolites in plants; however, its regulatory role in developmental phase transitions remains largely unexplored. Here, we investigated the interplay between shikimic acid (ShA) metabolism, vegetative growth, and flowering in Chinese jujube ( Ziziphus jujuba Mill.). Exogenous application of ShA promoted seedling growth and accelerated flowering, whereas phenylalanine treatment elicited opposite phenotypic responses, suggesting that metabolic flux through the shikimate pathway is functionally coupled to jujube development. Integrated transcriptomic and expression analyses identified ZjDAHPS1 , which encodes the entry enzyme of the shikimate pathway, as a positive regulator of ShA accumulation. Overexpression of ZjDAHPS1 increased ShA content in jujube calli, whereas its silencing reduced ShA accumulation and inhibited seedling growth and flowering. Heterologous expression of ZjDAHPS1 in Arabidopsis likewise enhanced ShA accumulation and promoted flowering, while disruption of the endogenous AtDAHPS1 resulted in reduced ShA content and delayed flowering. Furthermore, yeast one-hybrid, electrophoretic mobility shift, and dual-luciferase assays demonstrated that ZjMYB308 directly binds to the ZjDAHPS1 promoter and activates its transcription. Consistent with this, overexpression and silencing of ZjMYB308 altered ShA accumulation and plant growth phenotypes. Collectively, these findings uncover a ZjMYB308- ZjDAHPS1 regulatory module that coordinates shikimate metabolism with vegetative growth and flowering in jujube, providing new insights into the developmental roles of the shikimate pathway in perennial fruit trees.",
+   "url": "https://doi.org/10.21203/rs.3.rs-11739204/v1"
+  },
   {
    "key": "t:morphological diversity dynamics and potential breeding selection signals in chrysanthemum varieties assessed by dus tes",
    "groups": [
@@ -24,6 +60,23 @@
    "authors": "Zhang L, Zhao Q, Teng C, Yao Z, Qiao J, Li J, Yang X, Liu Y.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13848487/?tool=EBI"
+  },
+  {
+   "key": "doi:10.4274/bmj.galenos.2026.2025.8-5",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "dace655c2446875c13dbd834f8c034966c9bef6d",
+   "doi": "10.4274/bmj.galenos.2026.2025.8-5",
+   "pmid": "",
+   "title": "The Relationship of Horse Chestnut Used in Hemorrhoid Disease with IMA and t-SH Parameters",
+   "journal": "Bakirkoy Tip Dergisi / Medical Journal of Bakirkoy",
+   "date": "2026-12-09",
+   "authors": "Maşallah Ermaya, Y. Koçak, Halit Demir, C. Demir",
+   "abstract": "",
+   "url": "https://doi.org/10.4274/bmj.galenos.2026.2025.8-5"
   },
   {
    "key": "doi:10.1371/journal.pone.0364368",
@@ -160,6 +213,23 @@
    "authors": "Juan-Juan Liu, Yan-Hong Cui, Ze-Yang Zheng, Li-Yuan Lu, Xiaoliang Shan, Jun Sun",
    "abstract": "Japanese chestnut (Castanea crenata) is an economically important nut crop and a pillar industry in Liaoning Province, China, accounting for > 90% of the province's chestnut planting area and yield. In December 2025, a postharvest soft rot disease was observed in cold-stored C. crenata nuts in a commercial warehouse in Songmudao, Dalian, Liaoning Province, China (39.43°N, 121.76°E). Disease incidence reached 13%. Infected nuts showed severe tissue softening, white powdery mycelia, and a distinct alcoholic odor. Severely infected nuts lost all commercial value, and severity increased during storage. To identify the causal agent, tissues (5 × 5 mm) excised from the advancing lesions margins of 33 individual nuts were surface-sterilized in 1% NaOCl for 1 min and 75% ethanol for 30 s, rinsed three times in sterile distilled water, and plated onto potato dextrose agar (PDA). After 5 days at 25°C in the dark, 15 morphologically identical isolates were obtained via hyphal tip purification. Two representative isolates (DLCC2501, DLCC2502) were characterized further. On PDA, colonies were initially white to off-white, later pale yellow to brownish at the center, producing amber-colored mucilaginous conidial masses; conidia were hyaline, aseptate, ovoid to elliptical, rounded at both ends, 2.5 to 5.5 × 1.5 to 2.0 μm (mean = 3.7 × 1.9 μm, n = 50). Morphology was consistent with Sirococcus (Jiang et al. 2026). Genomic DNA from fresh mycelia was used to amplify the ITS region and tef1 with ITS1/ITS4 (White et al. 1990) and EF1-728F/EF1-986R (Carbone and Kohn 1999). These loci resolve species within this genus (Jiang et al. 2026). Sequences were deposited in GenBank (ITS: PZ593546, PZ593545; tef1: PZ600701, PZ600700). BLASTn showed 100% identity with Gnomoniopsis mengyinensis strains…",
    "url": "https://doi.org/10.1094/pdis-08-26-1516-pdn"
+  },
+  {
+   "key": "doi:10.54588/cc.2026v31n2a6",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "5a49569667df679e9f8e935d2cb86f4c1eb059a8",
+   "doi": "10.54588/cc.2026v31n2a6",
+   "pmid": "",
+   "title": "Uso y selección de hábitat por especies de aves migratorias en la Reserva ProAves El Paujil – Puerto Boyacá, Colombia",
+   "journal": "Revista Conservación Colombiana",
+   "date": "2026-12-07",
+   "authors": "Daniel A. Rincon-Ortiz, Paula Tatiana Alméciga-Camargo, Juanita Angarita-Ricaurte, Camilo Andrés Arias Gil, G. A. Herrera-Pachón",
+   "abstract": "Las aves migratorias dependen de los hábitats utilizados durante la temporada no reproductiva para mantener su condición corporal y completar exitosamente sus ciclos migratorios; sin embargo, en Colombia aún existe información limitada sobre el uso y la selección de hábitat durante esta etapa, lo que dificulta la implementación de estrategias de conservación. Este estudio evaluó el uso y la selección de hábitat de 12 especies de aves migratorias registradas en la reserva ProAves El Paujil (Puerto Boyacá, Colombia), bajo la hipótesis de que las especies seleccionan los hábitats de manera no aleatoria y que dicha selección está influenciada por las características estructurales de las coberturas. Entre los meses de enero y febrero de 2025 se realizaron muestreos mediante transectos lineales y puntos de observación en cinco tipos de cobertura: bosque ripario, bosque fragmentado, alteración antrópica, potreros y cuerpos de agua. Se obtuvieron 208 registros correspondientes a 12 especies de aves migratorias, los cuales fueron analizados mediante el programa HaviStat v2.3. para evaluar la selección de hábitat. Los resultados evidenciaron diferencias en el uso de las coberturas, con preferencia de Setophaga castanea, Parkesia noveboracensis y Actitis macularius por el bosque ripario, mientras que Myiarchus crinitus, Empidonax virescens y Piranga rubra mostraron un comportamiento generalista (preferencia por más de un tipo de cobertura). Myiodynastes luteiventris se registró principalmente en áreas con alteración antrópica. Las actividades más frecuentes corresponden a desplazamiento, vocalización y alimentación, con predominio del uso de estratos medios y subdosel. Los resultados respaldan la hipótesis planteada y destacan la importancia de conservar hábitats heterogéneos en e…",
+   "url": "https://doi.org/10.54588/cc.2026v31n2a6"
   },
   {
    "key": "doi:10.31467/uluaricilik.2030641",
@@ -874,6 +944,23 @@
    "authors": "Zi-Qi Zhang, Ran Wang, Li Liu, Yun-Song Bai, Ming-Yu Liu, Lei-Ming Sun",
    "abstract": "",
    "url": "https://doi.org/10.1016/j.fochms.2026.100484"
+  },
+  {
+   "key": "doi:10.3724/sp.j.1123.2025.11002",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43168426",
+   "doi": "10.3724/sp.j.1123.2025.11002",
+   "pmid": "43168426",
+   "title": "[Analysis of volatile components and characteristic markers in loquat honey by gas chromatography-mass spectrometry].",
+   "journal": "",
+   "date": "2026-12-01",
+   "authors": "Yu KY, Wang H, Chen L, Xia XY, Ji MQ, Hou Y, Wang XY, Chen XW, Shen WJ.",
+   "abstract": "To elucidate the volatile composition and characteristic markers of loquat honey，samples from four major producing provinces in China （Jiangsu，Anhui，Fujian，and Sichuan） were analyzed，together with eight other types of honey：rapeseed，acacia，jujube blossom，linden，vitex，sunflower，lavender，and Chinese milkvetch honey. A dual-analytical strategy was adopted，integrating qualitative profiling with subsequent targeted quantitative verification. Initial characterization of volatile components was accomplished using headspace solid-phase microextraction coupled with gas chromatography-mass spectrometry （HS-SPME-GC-MS）-a highly sensitive analytical platform ideally suited for capturing and identifying trace-level，thermally stable volatile and semi-volatile constituents in complex matrices such as honey. Through comparative chromatographic profiling and mass spectral matching against the National Institute of Standards and Technology （NIST） spectral library and combined with retention index （RI），a total of 50 distinct volatile compounds were reliably identified across all loquat honey samples. Critical scrutiny of the qualitative dataset revealed five compounds uniquely detected in loquat honey，namely：p-methoxybenzaldehyde （PMBALd），p-methoxybenzyl alcohol （PMBOH），p-methoxybenzoic acid （PMBA），methyl-p-methoxybenzoate （MPMA），ethyl-p-methoxybenzoate （EPEA）. Furthermore，sensory assessment confirmed that the aromatic profiles of these five compounds were consistent with the characteristic organoleptic properties of genuine loquat honey. Consequently，based on their chemical uniqueness and congruence with the distinctive aroma of loquat honey，these compounds are proposed as characteristic volatile markers for loquat honey. Quantitative analysis of the five characteristic components was pe…",
+   "url": "https://doi.org/10.3724/sp.j.1123.2025.11002"
   },
   {
    "key": "doi:10.1016/j.jafr.2026.103370",
@@ -2081,91 +2168,6 @@
    "authors": "Ding Z, Li X, Qin R, Zhang Z, Tang Z, Wang Y, Wen H, Wang L, Liu G, Li H.",
    "abstract": "Siberian pine ( Pinus sibirica Du Tour), a dominant conifer of Eurasian cold-temperate forests with ecological, timber, and nut-production values, was introduced into northeastern China in the late twentieth century. Previous provenance trials have focused primarily on survival and growth, whereas stand productivity, needle traits, and wood properties remain insufficiently evaluated. We assessed 15 growth, needle, and wood traits of seven Russian and Mongolian provenances in a 19-year-old trail at Maoershan, using native Pinus koraiensis as a descriptive benchmark. Linear mixed models, correlation analysis, redundancy analysis, hierarchical partitioning, and the multi-trait genotype-ideotype distance index (MGIDI) were used to evaluate trait integration, environmental associations, and multi-trait performance. Significant differences among provenances were detected for all 15 traits, indicating phenotypic differentiation within the evaluated material. Growth and needle traits were strongly correlated across provenances, whereas correlations with most wood traits were weak. Among the environmental variables examined, soil organic carbon density and vapor pressure deficit showed the strongest exploratory associations with provenance-level phenotypic variation. Candidate identification depended on trait composition and factor retention: Ulan-Ude and Irkutsk were identified under the default four-trait model, whereas Tomsk and Khilok were identified when the wood-stiffness factor was retained. Our findings identify priorities for further provenance testing, germplasm conservation, and breeding evaluation at Maoershan and environmentally comparable sites in northeastern China.",
    "url": "https://doi.org/10.3390/plants15223638"
-  },
-  {
-   "key": "doi:10.21203/rs.3.rs-11405638/v1",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "preprint",
-   "id": "PPR1371396",
-   "doi": "10.21203/rs.3.rs-11405638/v1",
-   "pmid": "",
-   "title": "Drought resilience of Portuguese chestnut cultivars under Mediterranean rainfed conditions​.",
-   "journal": "Research Square",
-   "date": "2026-11-19",
-   "authors": "Marques T, Ferreira-Pinto A, Aires A, Pinto T, Gomes-Laranjo J.",
-   "abstract": "Abstract Increasing summer drought and climatic irregularity threaten sweet chestnut production in Mediterranean regions. However, cultivar-specific drought resilience under field conditions remains insufficiently resolved because the relative roles of hydraulic status, gas exchange and biochemical adjustment are rarely evaluated together. This study aimed to characterise the drought response strategies of three traditional Portuguese chestnut cultivars, Judia, Longal and Martaínha, and the hybrid rootstock ColUTAD®, across four orchards representing a natural edaphoclimatic gradient during the 2023 growing season. Summer drought intensity was described using climatic descriptors combined with plant-based indicators of water status, particularly midday stem water potential ( Ψ wmid ) and relative water content (RWC). Across cultivar-site combinations, Ψ wmid ranged from − 1.75 to − 1.05 MPa, RWC from 78.9 to 91.9%, net photosynthesis from 4.5 to 15.0 µmol CO₂ m⁻² s⁻¹, and transpiration from 1.1 to 3.5 mmol H₂O m⁻² s⁻¹. Less negative Ψ wmid values were associated with higher RWC, photosynthesis and transpiration, whereas electrolyte leakage increased as plant water status declined. Cultivar-dependent responses were particularly evident for transpiration, instantaneous water-use efficiency, soluble sugars, electrolyte leakage and antioxidant-related traits. Martaínha showed the most favourable integrated response under the 2023 climatic configuration, combining less negative Ψ wmid , higher leaf hydration, sustained gas exchange and comparatively controlled biochemical activation. Longal displayed high physiological plasticity and strong antioxidant capacity, whereas Judia showed effective gas-exchange and biochemical responses but greater sensitivity to water limitation.…",
-   "url": "https://doi.org/10.21203/rs.3.rs-11405638/v1"
-  },
-  {
-   "key": "doi:10.1007/s42535-026-01960-9",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "e3bc0225367c878feec429cba45ccce296a5532c",
-   "doi": "10.1007/s42535-026-01960-9",
-   "pmid": "",
-   "title": "Phenotypic and molecular phylgenetic evaluation of kiwi fruit (Actinidia arguta) resources from the Democratic People’s Republic of Korea",
-   "journal": "Vegetos- An International Journal of Plant Research",
-   "date": "2026-11-19",
-   "authors": "Kang-Song Ju, Il-Nam Kim, Yu-Jong Ri, Hyok-Sung Kwon, Yong-Hwan Ri, Un-Hyang Ho",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s42535-026-01960-9"
-  },
-  {
-   "key": "doi:10.1016/j.foodchem.2026.152214",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43072306",
-   "doi": "10.1016/j.foodchem.2026.152214",
-   "pmid": "43072306",
-   "title": "Preparation, characterization and functional evaluation of cottonseed protein-chitosan composite films incorporated with gallic acid for jujube storage.",
-   "journal": "",
-   "date": "2026-11-19",
-   "authors": "Yuan H, Wang T, Wu P, Pan X, Zhao Y, Zhang Q, Du Y, Tang F, Belwal T, Fu X.",
-   "abstract": "To address the limitations of single-component biopolymer packaging materials and meet the urgent demand for eco-friendly food packaging, this study prepared composite films using cottonseed protein (CP), chitosan (CS), and gallic acid (GA) as raw materials. The effects of different GA concentrations on the mechanical properties, rheological characteristics, thermal stability, structural properties, antibacterial activity, and preservation efficacy of the composite films for winter jujubes were systematically investigated. The results indicate that GA significantly enhances the mechanical properties, thermal stability, and antibacterial activity of the film by forming hydrogen bonds with CP and CS, and that the antibacterial efficacy is positively correlated with GA content. A 7-day freshness preservation experiment with winter jujubes demonstrated that the composite film containing 0.5% GA effectively delays quality deterioration, indicating promising application prospects in the field of active packaging for fruits.",
-   "url": "https://doi.org/10.1016/j.foodchem.2026.152214"
-  },
-  {
-   "key": "doi:10.2174/0115734013524216261106051431",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "aafb877fbaa9a4836476e2fad7ee7cdb982fa553",
-   "doi": "10.2174/0115734013524216261106051431",
-   "pmid": "",
-   "title": "Possible Effects of Ziziphus jujuba and Saponins as Its Constituents on Hypertension: A Systematic Review of Preclinical Evidence",
-   "journal": "Current Nutrition &amp; Food Science",
-   "date": "2026-11-19",
-   "authors": "Zeinab Sadat Amiri, Zoya Tahergorabi, M. Khazdair",
-   "abstract": "Introduction: Arterial hypertension, affecting nearly one-third of the global adult population, remains a leading cause of premature mortality despite significant advances in pharmacological therapies. Ziziphus jujuba (Z. jujuba), a valued plant for its rich bioactive composition and long-standing traditional use, has exhibited antioxidant, anti-inflammatory, and cardioprotective properties. This systematic review aimed to synthesize the existing evidence on the antihypertensive efficacy and underlying mechanisms of Z. jujuba in preclinical studies, emphasizing its potential as a natural adjunct in the management of hypertension. Methods: In this systematic review, scientific databases, including PubMed, Web of Science, Google Scholar, Scopus, and Scientific Information Database, were searched following PRISMA guidelines. The original relevant studies that used Z. jujuba on hypertension published between 2010 and September 2025 were evaluated. Results: A total of 305 studies investigating the effects of Z. jujuba and its constituents on the treatment of hypertension were initially identified, and 13 studies were ultimately included. Preclinical studies have demonstrated the potential of Z. jujuba and its components in managing high blood pressure. Discussion: This systematic review highlighted the promising role of Z. jujuba and its bioactive constituents in reducing high blood pressure. Available evidence suggests that it exerts a direct inhibitory effect on vascular smooth muscle receptors and reduces prostaglandin production. Conclusion: The antihypertensive and vasorelaxant effects of Z. jujuba and its ingredients are mediated through eNOS activation and antioxidant effects.",
-   "url": "https://doi.org/10.2174/0115734013524216261106051431"
-  },
-  {
-   "key": "doi:10.1016/j.foodchem.2026.152232",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43084946",
-   "doi": "10.1016/j.foodchem.2026.152232",
-   "pmid": "43084946",
-   "title": "Optimization of cyanidin-3-O-rutinoside and ellagic acid extraction from black raspberry pomace using three-component natural deep eutectic solvents.",
-   "journal": "",
-   "date": "2026-11-19",
-   "authors": "Mudrić J, Krgović N, Pljevljakušić D, Živković J, Nikolić NĆ, Marinović S, Halbwirth H, Šavikin K.",
-   "abstract": "Black raspberry pomace represents a rich source of anthocyanins and ellagic acid, compounds known for their significant health-promoting properties, although their efficient and sustainable extraction remains difficult. Therefore, simultaneous extraction of cyanidin-3-O-rutinoside and ellagic acid was performed using three-component natural deep eutectic solvents (NaDESs) based on betaine and proline. Eight NaDES formulations were evaluated, and the solvent composed of betaine, citric acid, and sorbitol (1:1:1 M ratio) showed the best performance. According to the results obtained by using central composite design and response surface methodology, the optimal conditions for the extraction were 65.3 °C, 125.6 min and 25.6 g water/100 g NaDES. The addition of hydroxypropyl-β-cyclodextrin (2%) enhanced extraction yields of cyanidin-3-O-rutinoside and ellagic acid at elevated extraction temperatures (80 °C) by 7.97% and 11.76%, respectively. Furthermore, optimized NaDES extracts demonstrated improved stability of cyanidin-3-O-rutinoside at 25 °C compared to conventional ethanol extracts.",
-   "url": "https://doi.org/10.1016/j.foodchem.2026.152232"
   }
  ]
 }
