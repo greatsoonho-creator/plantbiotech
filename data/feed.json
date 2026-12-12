@@ -1,15 +1,30 @@
 {
- "generated_at": "2026-12-11T20:33:08.938Z",
+ "generated_at": "2026-12-12T20:37:28.473Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 127,
- "errors": [
-  "semanticscholar:dus-pvp: HTTP 429"
- ],
+ "count": 129,
+ "errors": [],
  "items": [
+  {
+   "key": "t:genomic selection in conifers a critical review on progress and challenges",
+   "groups": [
+    "pine"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "PMC13856876",
+   "doi": "",
+   "pmid": "",
+   "title": "Genomic selection in conifers: a critical review on progress and challenges",
+   "journal": "",
+   "date": "2026-12-12",
+   "authors": "Chen Z, Hallingbäck H, Wu H.",
+   "abstract": "",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13856876/?tool=EBI"
+  },
   {
    "key": "doi:10.1007/s10592-026-01861-z",
    "groups": [
@@ -79,6 +94,40 @@
    "url": "https://doi.org/10.4274/bmj.galenos.2026.2025.8-5"
   },
   {
+   "key": "doi:10.67048/qxju2026ai130issmaxsusson3m1608",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "0a86f67d92fc37ffdced4eeb40b8f15d00085215",
+   "doi": "10.67048/qxju2026ai130issmaxsusson3m1608",
+   "pmid": "",
+   "title": "TURLI TUPROQ-IQLIM SHAROITLARIDA DORIVOR O'SIMLIK RASTOROPSHANING MORFO-ANATOMIK, FITOKIMYOVIY XUSUSIYATLARI",
+   "journal": "Agro ilm",
+   "date": "2026-12-09",
+   "authors": "Malika Rustamova, Shahzodabonu Qurasheva, Eldor Isomov",
+   "abstract": "The morpho-anatomical and phytochemical characteristics of milk thistle (Silybum marianum (L.) Gaertn.) grown under different soil-climatic conditions were analyzed. On sierozem, chestnut, and saline soils of lowland, foothill, and mountain zones, plant height, leaf structure, tissue thickness, and stomatal density were found to vary depending on ecological factors. The silymarin content in fruits was comparatively assessed. The findings help identify optimal agroecological zones for producing raw material with high phytochemical quality.",
+   "url": "https://doi.org/10.67048/qxju2026ai130issmaxsusson3m1608"
+  },
+  {
+   "key": "doi:10.1186/s40643-026-01173-7",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43158973",
+   "doi": "10.1186/s40643-026-01173-7",
+   "pmid": "43158973",
+   "title": "Disruption of oxaloacetate acetylhydrolase impairs lignocellulose utilization but enhances mycelial material properties in perenniporia fraxinea.",
+   "journal": "",
+   "date": "2026-12-09",
+   "authors": "Choi YJ, Eom H, Yang SH, Kim DH, Park B, Shin HJ, Ro HS.",
+   "abstract": "Oxalic acid (OA) plays important roles in fungal nutrient acquisition, environmental acidification, and lignocellulose degradation, but excessive OA accumulation can weaken fungal mycelial materials. In this study, we investigated the physiological and metabolic functions of oxaloacetate acetylhydrolase (OAH), a major OA-producing enzyme, in the white-rot fungus Perenniporia fraxinea by disrupting OAH using Cas9-sgRNA ribonucleoprotein complexes and donor DNA. OAH disruption reduced OA production from 10.5 to 5.1 mM and increased culture pH from 4.8 to 5.4. The OAH-disrupted mutant Tf2 showed impaired growth in the presence of insoluble calcium phosphate and markedly reduced growth on oak sawdust and lignin-containing minimal medium. Combined laccase and peroxidase activity decreased to 71% of the WT level but was restored to 93% after adjustment of the culture broth to pH 3.0, indicating that OA-mediated acidification contributes to extracellular oxidative enzyme activity. OAH disruption induced extensive transcriptional remodeling of central carbon metabolism, including marked upregulation of TCA- and glyoxylate-pathway genes. Notably, glyoxylate oxidase expression increased 16.7-fold, suggesting a compensatory pathway responsible for residual OA production. In contrast to the impaired substrate-utilization phenotypes, Δoah/Δoah mycelial mats exhibited substantially improved mechanical properties, including a 2.9-fold increase in maximum breaking force and increased tensile strength and Young's modulus. These findings demonstrate that OAH-mediated OA production facilitates mineral acquisition and lignocellulose utilization in P. fraxinea, while its reduction enhances the mechanical properties of mycelial mats, identifying OA metabolism as a potential target for engine…",
+   "url": "https://doi.org/10.1186/s40643-026-01173-7"
+  },
+  {
    "key": "doi:10.1371/journal.pone.0364368",
    "groups": [
     "dus-pvp"
@@ -89,7 +138,7 @@
    "doi": "10.1371/journal.pone.0364368",
    "pmid": "43159470",
    "title": "Characterization and phenotypic diversity assessment of Nepalese foxtail millet landraces in Chitwan, Nepal.",
-   "journal": "",
+   "journal": "PLoS ONE",
    "date": "2026-12-09",
    "authors": "Upadhayay A, Kandel BP, Bhusal B, Chapagain S.",
    "abstract": "Nepalese foxtail millet landraces represent an important reservoir of genetic variation, nutritional value, and climate resilience. However, their phenotypic diversity and agronomic potential remain insufficiently studied. The objective of this study was to characterize the phenotypic diversity and agronomic performance of Nepalese foxtail millet landraces. A total of twenty nine foxtail millet landraces were evaluated in an alpha lattice design with three replications. Based on UPOV and IBPGR descriptors, 24 qualitative and 11 quantitative traits were recorded. Grain colour, panicle altitude, and leaf blade altitude showed high diversity, while anther colour, leaf blade pubescence, and degree of lodging maturity showed the absence of diversity among the landraces. Chi-square test revealed that, except for the length of blister, flag leaf length and width, length of the peduncle, and stem length, all the traits showed significant variation (p < 0.05). Grain yield exhibited a significant positive association (p < 0.05) with hundred-seed weight, grain yield per plant, and sample seed weight. The first four principal components explained 89% of the total variation among the studied landraces. PC1 represents grain yield and ear head architecture, while PC2 represents yield-attributing traits and tillering capacity. Ward's hierarchical clustering based on Euclidean distance grouped landraces into three distinct clusters. Bariyo Kaguno and NGRC07424 (Cluster II) were identified as promising landraces with high observed performance for grain yield, panicle length, 100-seed weight, grain yield per plant, and plant height. Future research should integrate molecular characterization and nutritional profiling to validate and complement the observed phenotypic diversity in the land…",
@@ -157,7 +206,7 @@
    "doi": "10.1016/j.jare.2026.12.003",
    "pmid": "43154465",
    "title": "Biointerface mineralization generates ultraresistant plant-derived exosome-like nanovesicles as oral biotherapeutics for ulcerative colitis.",
-   "journal": "Journal of Advanced Research",
+   "journal": "",
    "date": "2026-12-08",
    "authors": "Shi R, Tan W, Jin H, Cui G, Song Y, Zhang K, Li N, Li P, Farag MA, Xie B, Zhong Z.",
    "abstract": "Introduction Despite the plant-derived exosome-like nanovesicles (PDELNs)' potential as oral drug carriers, they have several limitations, including degradation and instability from production to intestinal delivery. Objectives Inspired by the protective mechanism of natural biomineralization, this study aimed to develop a cytocompatible biointerface mineralization strategy that can yield an ultra resistant yet self-removable coating on nanovesicles' surface to address these challenges. Methods A dual-layered protective architecture, consisting of a polydopamine (PDA) inner coating and a calcium carbonate (CaCO 3 ) outer shell, endows PDELNs with enhanced resistance against the gastrointestinal environment and biological barriers. Results The PDA/CaCO 3 coating improved resistance to simulated gastric conditions, with acid-responsive Ca 2+ release and preservation of vesicle-associated proteins. In a colitis mouse model, the combined Euodia rutaecarpa (ER)- and Ziziphus jujuba (ZJ)-derived formulations improved colon length, inflammatory markers, histological appearance, and gut microbiota profiles. Mineralized formulations showed greater therapeutic benefit than the uncoated and PDA-coated formulations under the tested conditions. Conclusions Biointerface mineralization offers a biomimetic and naturally inspired strategy for oral delivery of PDELNs. The therapeutic effects and short-term tolerability observed in mice support further preclinical investigation for ulcerative colitis (UC) patients.",
@@ -196,6 +245,23 @@
    "authors": "Naga Spurthi Acharam, G. Arseniou, Hao Chen",
    "abstract": "Northern red oak (Quercus rubra L.) is a foundation hardwood of eastern North America, valued for timber production and ecosystem services, yet increasing temperatures, altered precipitation, and more frequent climatic extremes threaten regeneration and long-term productivity. This review synthesizes evidence from provenance and progeny trials, ecophysiology, population genetics, and emerging genomic resources to clarify how climate-related adaptive variation is structured across the species’ range and how it can inform management. Across decades of common-garden and field studies, populations show repeatable geographic differentiation in growth, phenology, survival, and stress tolerance, providing evidence of geographically structured adaptive variation and, in some cases, local adaptation. Phenology emerges as a key mediator of climate sensitivity, with growth advantages often involving trade-offs with drought, heat, or frost tolerance. Ecophysiological and genetic evidence indicate that adaptive trait expression reflects local climate, heritable population differences, and ongoing gene flow, including possible introgression. Recent genomic advances, including dense molecular markers and a chromosome-scale reference genome, support higher-resolution assessment of population structure, hybridization, and genotype-environment associations, creating opportunities for more climate-informed seed transfer, assisted migration, and breeding strategies. A key uncertainty remains in linking genomic signals to lifetime field performance. This review outlines a decision framework based on four evidence streams: provenance and progeny trials, genomic analyses, trait inference, and long-term monitoring. This framework identifies research priorities and provides a basis for climate-…",
    "url": "https://doi.org/10.1007/s11056-026-10247-5"
+  },
+  {
+   "key": "doi:10.55905/rdelosv19.n89-041",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "21b46efd56c7a1ebf122bd6e83759f439fe9099e",
+   "doi": "10.55905/rdelosv19.n89-041",
+   "pmid": "",
+   "title": "DIVERSIDAD DE FRUTO DE CHILE JALAPEÑO PROCEDENTE DE QUINTANA ROO, MÉXICO DIVERSIDADE DE FRUTOS DE PIMENTA JALAPEÑO PROVENIENTES DE QUINTANA ROO, MÉXICO",
+   "journal": "REVISTA DELOS",
+   "date": "2026-12-08",
+   "authors": "F. Basulto, Carolina Isabel Basto Pool, R. Hernández Pérez, J. García-Sandoval, M. Zavala-León, R. Díaz-Plaza",
+   "abstract": "El cultivar criollo de chile jalapeño que se ha utilizado en Quintana Roo, México, presenta una mezcla de subtipos con diversidad de hábitos de crecimiento, altura de planta, precocidad, tamaño, forma y color de frutos. En esta zona se han establecido variedades comerciales e híbridos de alto con diferente forma y mayor tamaño de fruto, lo cual posibilita en algún grado, la combinación de los caracteres de estos materiales con el genotipo criollo. El objetivo de este reporte es documentar la variabilidad de formas de fruto encontrados en una colecta realizada en 2023 y evaluar la homogeneidad de la descendencia de las accesiones de esta colecta. Se hicieron 3 ensayos de evaluación, en octubre de 2023, septiembre de 2024 y octubre de 2025. Se obtuvo semilla de los frutos de las plantas que presentaron las mismas características para establecer la siguiente evaluación. Los caracteres relativos al fruto se evaluaron de acuerdo con las directrices de la UPOV. En la primera descendencia se encontraron porcentajes muy bajos de plantas con frutos de forma similar a la forma de fruto de la colecta. En la segunda y tercera descendencia los porcentajes de plantas con frutos de forma similar a la forma de fruto de la colecta fueron mayores. Se confirma la gran diversidad de formas de fruto de chile jalapeño en la zona sur de Quintana Roo. Dentro de esta variabilidad hay caracteres que posibilitan la selección y diferenciación de los materiales para el desarrollo de variedades criollas. Las líneas RV0514v, RV01-40 y F22p2 presentaron un alto porcentaje de uniformidad, por lo que son candidatas a continuar su homogenización con fines de lograr el registro como variedad criolla.",
+   "url": "https://doi.org/10.55905/rdelosv19.n89-041"
   },
   {
    "key": "doi:10.1094/pdis-08-26-1516-pdn",
@@ -288,14 +354,14 @@
     "jujube"
    ],
    "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "a8bfdad39cad7a12fdef9fa10c1b5628848d5637",
+   "source": "europepmc",
+   "id": "43174193",
    "doi": "10.3390/plants15233863",
-   "pmid": "",
-   "title": "Deciphering the Potential Interactions Between Leaf Metabolism and Endosphere Microbiota in Drought Responses of Ziziphus jujuba var. spinosa",
+   "pmid": "43174193",
+   "title": "Deciphering the Potential Interactions Between Leaf Metabolism and Endosphere Microbiota in Drought Responses of Ziziphus jujuba var. spinosa .",
    "journal": "Plants",
    "date": "2026-12-07",
-   "authors": "Yao Zhao, Ming-Yu Jiang, Shu-Hui Zhou, Bei-Hang Lv, Meng Li",
+   "authors": "Zhao Y, Jiang M, Zhou S, Lv B, Li M.",
    "abstract": "Drought is a limiting factor for jujube fruit production. Due to its drought resistance, sour jujube is widely used as rootstock for jujube propagation; however, the mechanisms underlying its drought tolerance remain unclear. This study combined phenotypic, physiological and multi-omics analyses, revealing that sour jujube initiated osmoregulation and antioxidation at moderate stress. Differentially expressed genes (DEGs) in these pathways exhibited greater fold changes under severe stress compared to the control. Severe stress induced more DEGs, which were specifically involved in lysine degradation, autophagy, and anthocyanin biosynthesis pathways. Genes and metabolites enriched in glycine, serine, and threonine metabolism under severe stress showed accelerated metabolism and reduced synthesis. Stemphylium was identified as a potential indicator genus of the leaf endosphere microenvironment under severe drought stress. Ascorbic acid (AsA), nitrate reductase (NR), L-threonine, and scopolamine may influence the community structure of microbes. These findings provide theoretical guidance for drought-resistant breeding and cultivation of jujube rootstocks.",
    "url": "https://doi.org/10.3390/plants15233863"
   },
@@ -334,6 +400,40 @@
    "url": "https://doi.org/10.1007/s00217-026-05346-8"
   },
   {
+   "key": "doi:10.1163/22238980-bja10168",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "c49279958b116ee72aef14241c93a964e721ee58",
+   "doi": "10.1163/22238980-bja10168",
+   "pmid": "",
+   "title": "Integrative genomic (SSR marker) and morphological (DUS Descriptor) profiling of traditional rice (Oryza sativa L.) varieties",
+   "journal": "Israel journal of plant sciences",
+   "date": "2026-12-07",
+   "authors": "N. Kushwaha, Rajesh Kumar, Nilanjaya, Prem Chand Gyani, Digvijay Singh, Tushar Arun Mohanty",
+   "abstract": "Rice is a critical staple crop, providing food security for over one-third of the global population. The preservation and characterization of traditional landraces are essential for sustaining biodiversity and improving crop resilience. This study aimed to assess the genetic diversity of 23 rice landraces from Bihar using agro-morphological traits and molecular markers. A comprehensive Distinctiveness, Uniformity, and Stability (DUS) test was conducted, evaluating 31 phenotypic characteristics. The results revealed significant variability, with 6 traits exhibiting monomorphism, 1 partially monomorphic, 6 dimorphic, and 20 polymorphic, indicating high genetic diversity among genotypes. Notably, landraces such as Sathi-1 and Parwa Pankhi displayed rare traits, enhancing their potential for breeding programs. Molecular characterization, performed using 15 simple sequence repeat (SSR) markers, identified 81 alleles, including 7 unique alleles, reinforcing the genetic distinctiveness of the landraces. The Polymorphism Information Content (PIC) values ranged from 0.032 to 0.87, demonstrating high marker efficiency in genotype differentiation. The integration of morphological and molecular markers provided a robust framework for rice landrace conservation, aiding in the identification of valuable genetic resources for future breeding initiatives. These findings underscore the significance of conserving traditional landraces to enhance rice genetic improvement and sustainability.",
+   "url": "https://doi.org/10.1163/22238980-bja10168"
+  },
+  {
+   "key": "doi:10.3390/plants15233847",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43174177",
+   "doi": "10.3390/plants15233847",
+   "pmid": "43174177",
+   "title": "Genome-Wide Association and Functional Analyses Identify ZjRAV5 as a Candidate Gene Associated with Fruit Size and Plant Growth in Jujube.",
+   "journal": "Plants",
+   "date": "2026-12-05",
+   "authors": "Mao L, Chen Y, Li M, Zhu X, Long C, Xing C, Bo W, Zhang Q, Pang X.",
+   "abstract": "Fruit size is an important agronomic trait in jujube (Ziziphus jujuba Mill.); however, its genetic basis and underlying regulatory mechanisms remain poorly understood. In this study, genome-wide association studies (GWASs) were conducted using fruit weight, width, and length data collected from 83 jujube accessions in 2024. GWASs identified genetic loci associated with these correlated traits, and the integration of GWAS results with functional annotation prioritized ZjRAV5, which encodes a RAV transcription factor, as a candidate gene potentially involved in fruit-size regulation. Heterologous overexpression of ZjRAV5 in tomato significantly increased fruit weight, while progeny from certain transgenic lines exhibited severe growth retardation and developmental defects. Similarly, overexpression of ZjRAV5 in jujube significantly reduced plant height, suggesting that this gene may also influence vegetative growth. Transcriptomic analysis of ZjRAV5-overexpressing tomato lines revealed substantial changes in the expression of genes associated with cell-cycle regulation, cytokinin biosynthesis, phytohormone signaling, and carbohydrate metabolism. These transcriptomic changes suggest that cell-cycle regulation and hormone responses may be associated with the observed phenotypic alterations, although direct regulatory relationships remain to be established. Collectively, our findings highlight ZjRAV5 as a promising candidate gene associated with fruit size and plant growth and provide a foundation for further investigation of its underlying regulatory mechanisms in jujube.",
+   "url": "https://doi.org/10.3390/plants15233847"
+  },
+  {
    "key": "doi:10.1016/j.foodchem.2026.152400",
    "groups": [
     "jujube"
@@ -349,23 +449,6 @@
    "authors": "Zhai D, Dong L, Yuchi C, Qin Y, Liu W, Ablimit A, Zhai Y, Li Y, Huang A, Sun B, Liu Y, Zhang C.",
    "abstract": "Sour jujube seed congee is a traditional cereal-based food, but associations between matrix properties and flavor evolution during fermentation remain unclear. This study aimed to characterize quality changes during Monascus purpureus fermentation and examine links among matrix structure, rheological behavior, and flavor-related metabolites. Compositional, rheological, structural, GC-MS, and LC-MS analyses were performed. Results showed that fermentation reduced starch content from 21.94 to 8.29 mg/mL, while monacolin K reached 6.67 mg/kg and alcohols accounted for 66.87% of total volatile abundance. The consistency coefficient increased from 27.84 to 1907.78 Pa·sⁿ, accompanied by weakened thermal gelation and reduced particle size. Starch content, particle size, and flow behavior index were negatively associated with representative volatiles, including phenylethyl alcohol and ethyl palmitate, whereas the consistency coefficient correlated positively with most flavor-related metabolites. These findings highlight coordinated changes in matrix properties and flavor-related metabolites, informing quality evaluation of fermented cereal foods.",
    "url": "https://doi.org/10.1016/j.foodchem.2026.152400"
-  },
-  {
-   "key": "doi:10.3390/plants15233847",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "0b28641d5d816b4731e86fed2c23ea52844c7338",
-   "doi": "10.3390/plants15233847",
-   "pmid": "",
-   "title": "Genome-Wide Association and Functional Analyses Identify ZjRAV5 as a Candidate Gene Associated with Fruit Size and Plant Growth in Jujube",
-   "journal": "Plants",
-   "date": "2026-12-05",
-   "authors": "Li-Yun Mao, Yong-Sheng Chen, Mei-Yu Li, Xu-Li Zhu, Cui Long, C. Xing",
-   "abstract": "Fruit size is an important agronomic trait in jujube (Ziziphus jujuba Mill.); however, its genetic basis and underlying regulatory mechanisms remain poorly understood. In this study, genome-wide association studies (GWASs) were conducted using fruit weight, width, and length data collected from 83 jujube accessions in 2024. GWASs identified genetic loci associated with these correlated traits, and the integration of GWAS results with functional annotation prioritized ZjRAV5, which encodes a RAV transcription factor, as a candidate gene potentially involved in fruit-size regulation. Heterologous overexpression of ZjRAV5 in tomato significantly increased fruit weight, while progeny from certain transgenic lines exhibited severe growth retardation and developmental defects. Similarly, overexpression of ZjRAV5 in jujube significantly reduced plant height, suggesting that this gene may also influence vegetative growth. Transcriptomic analysis of ZjRAV5-overexpressing tomato lines revealed substantial changes in the expression of genes associated with cell-cycle regulation, cytokinin biosynthesis, phytohormone signaling, and carbohydrate metabolism. These transcriptomic changes suggest that cell-cycle regulation and hormone responses may be associated with the observed phenotypic alterations, although direct regulatory relationships remain to be established. Collectively, our findings highlight ZjRAV5 as a promising candidate gene associated with fruit size and plant growth and provide a foundation for further investigation of its underlying regulatory mechanisms in jujube.",
-   "url": "https://doi.org/10.3390/plants15233847"
   },
   {
    "key": "doi:10.20944/preprints202612.0561.v1",
@@ -419,6 +502,23 @@
    "url": "https://doi.org/10.3389/fbinf.2026.1993406"
   },
   {
+   "key": "doi:10.1080/23802359.2026.2772949",
+   "groups": [
+    "pear-wild"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43169997",
+   "doi": "10.1080/23802359.2026.2772949",
+   "pmid": "43169997",
+   "title": "Complete mitochondrial genome of cytoplasmic male sterile 'Whangkeumbae' pear (&lt;i&gt;Pyrus pyrifolia&lt;/i&gt;).",
+   "journal": "Mitochondrial DNA Part B: Resources",
+   "date": "2026-12-04",
+   "authors": "Han H, Oh Y, Kim D.",
+   "abstract": "Cytoplasmic male sterility (CMS) results from alterations in the mitochondrial genome (mitogenome). In pear, the CMS type found in descendants of 'Niitaka' ( Pyrus pyrifolia ) is designated as CMS-N. We assembled the complete mitogenome of 'Whangkeumbae' ( P . pyrifolia ), a male-sterile F 1 progeny of 'Niitaka', using Illumina paired-end reads. The 441,853-bp genome contained 34 protein-coding genes (PCGs), 22 tRNAs, and four rRNAs. Maximum likelihood phylogenetic analysis based on 28 PCGs placed 'Whangkeumbae' within the Pyrus clade, where it was most closely related to 'Hongxiangsu' ( P. bretschneideri ). This mitogenome may serve as a valuable resource for CMS research in pear.",
+   "url": "https://doi.org/10.1080/23802359.2026.2772949"
+  },
+  {
    "key": "doi:10.1079/ejhs.2026.0034",
    "groups": [
     "pear-wild"
@@ -434,23 +534,6 @@
    "authors": "S. Stanivuković, G. Đurić, R. Vidrih, B. Bosančić, Predrag Ilić, B. Pašalić",
    "abstract": "Fruit behaviour during the storage period is strongly influenced by pre-harvest production factors. The research was carried out on ‘Abate Fetel’ pear trees grafted onto two rootstocks (wild pear seedling and quince) across three slope positions (top, middle and base) during two consecutive seasons. The analyses included firmness, soluble solids content (SSC), individual sugar profiles (glucose, fructose, sucrose and sorbitol), total phenolic content (TPC) and antioxidant capacity (DPPH). Quality measurements were performed at harvest and two intervals (at 45th and 90th days) during storage in ULO conditions at −0.5 to 0.1°C, 93–95% relative humidity (RH), 1% CO 2 and 3% O 2 . The research indicates the influence of the examined parameters on pear fruit quality during the storage period. The results showed a significant effect of the rootstock on firmness, SSC and individual sugars whereas it had no effect on TPC or antioxidant capacity. Consequently, fruit harvested from the quince rootstock generally exhibited higher values for these parameters compared to those from the seedling rootstock, thereby demonstrating better storability and quality maintenance. Slope position affected the examined quality parameters, though without a consistent pattern. Although fruit behaviour varied among the rootstock-slope position combinations during storage, an enhanced nutritional status was generally observed during the first half of the storage period, which subsequently led to accelerated fruit ripening and reduced the potential for further storage without a decline in fruit quality. This research contributes to the improvement of selective orchard harvesting and storage regimes, aiming to determine optimal harvest timing and establish storage protocols by accounting for pre-harve…",
    "url": "https://doi.org/10.1079/ejhs.2026.0034"
-  },
-  {
-   "key": "doi:10.1080/23802359.2026.2772949",
-   "groups": [
-    "pear-wild"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "beafe61151e93254cef752101e9c1f668336a6bb",
-   "doi": "10.1080/23802359.2026.2772949",
-   "pmid": "",
-   "title": "Complete mitochondrial genome of cytoplasmic male sterile ‘Whangkeumbae’ pear ( Pyrus pyrifolia )",
-   "journal": "Mitochondrial DNA Part B: Resources",
-   "date": "2026-12-04",
-   "authors": "Hyeondae Han, Youngjae Oh, Dae-il Kim",
-   "abstract": "",
-   "url": "https://doi.org/10.1080/23802359.2026.2772949"
   },
   {
    "key": "doi:10.1007/s13355-026-01011-4",
@@ -2117,57 +2200,6 @@
    "authors": "Yeliz Ozudogru, Emre Arab",
    "abstract": "",
    "url": "https://doi.org/10.1007/s11270-026-10159-2"
-  },
-  {
-   "key": "doi:10.3390/beverages12110141",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "e4a3748fdab4c2c12753d78734480e3820b5f9eb",
-   "doi": "10.3390/beverages12110141",
-   "pmid": "",
-   "title": "Physicochemical Properties and Fermentation Kinetics of Mead Produced from Greek Honey, Fermented by Several Saccharomyces cerevisiae Yeast Strains",
-   "journal": "Beverages",
-   "date": "2026-11-20",
-   "authors": "Achilleas Atzemopoulos, Fotini-Paraskevi Vardaka, E. Kontaxakis, E. Alissandrakis",
-   "abstract": "Mead is an ancient alcoholic beverage whose composition and quality are strongly influenced by the botanical origin of honey and fermentation conditions. In this study, meads were produced from two Greek honey types, orange blossom and chestnut honey, using three different Saccharomyces cerevisiae yeast strains: Lalvin 71B, Mangrove Jack M29, and Lallemand VOSS. Honey worts were adjusted to an initial specific gravity (SG) of 1.110 and fermented at 20 °C for 28 days. The objective was to evaluate fermentation dynamics and to characterize the resulting meads in terms of physicochemical properties, total phenolic content, and antioxidant capacity. The results showed that honey type strongly influenced the phenolic and antioxidant composition of the meads, while yeast strain mainly affected fermentation-related physicochemical parameters, including alcohol content, volatile acidity, pH, and final specific gravity. Mead produced from chestnut honey showed higher total phenolic content than orange blossom honey mead, with representative values of 167.9 ± 9.8 and 84.1 ± 7.2 mg GAE/L, respectively. Antioxidant activity in the mead samples ranged from 6.20 ± 0.05 to 8.04 ± 0.62 mmol TE/L, with the highest values observed in chestnut honey meads. The fermentation process also resulted in distinct kinetic patterns in phenolic content and antioxidant activity, depending on both honey type and yeast strain. Overall, the findings highlight the potential of Greek honeys for producing compositionally diverse meads and indicate that targeted selection of both honey raw material and yeast strain can be used to modulate mead composition and fermentation performance.",
-   "url": "https://doi.org/10.3390/beverages12110141"
-  },
-  {
-   "key": "doi:10.1038/s41598-026-74253-5",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "c84f42f88212156ee200cdd6e439d5e8af46fe6d",
-   "doi": "10.1038/s41598-026-74253-5",
-   "pmid": "",
-   "title": "Optimization of water chestnut starch-based encapsulation systems for improved probiotic survival under simulated gastrointestinal stress",
-   "journal": "Scientific Reports",
-   "date": "2026-11-20",
-   "authors": "Farhan Saeed, Aftab Ahmed, Nameer Khairullah Mohammed, Nighat Raza, Laraib Shoukat, Huda Ateeq",
-   "abstract": "The present study aimed to improve the viability and stability of probiotic bacteria under adverse environmental and gastrointestinal conditions through encapsulation in water chestnut starch-based micro- and nanoparticles prepared by the gelation method. The resulting particles were characterized and evaluated for their ability to protect Bifidobacterium bifidum during storage, thermal exposure, and simulated gastrointestinal conditions. Both encapsulation systems demonstrated high encapsulation yields, with values of 95% and 97% for microcapsules and nanocapsules, respectively. During storage, encapsulated probiotics exhibited significantly greater viability than free cells. After 20 days, viable counts decreased from approximately 9.50 log CFU/g to 7.29 log CFU/g in microencapsulated cells, and 8.94 log CFU/g in nanoencapsulated cells. Encapsulation also enhanced thermal stability compared with free probiotic cells. Under simulated gastric conditions, free cells showed the greatest loss in viability, decreasing to 4.74 log CFU/g after 120 min, whereas microencapsulated and nanoencapsulated cells retained viable counts of approximately 7.62 and 8.55 log CFU/g, respectively. Similarly, under simulated intestinal conditions, free cells showed the lowest survival, 3.65 log CFU/g, while encapsulated cells maintained substantially higher viability. Nanoencapsulated cells exhibited the highest survival (8.13 log CFU/g), demonstrating the protective effect of starch-based encapsulation against gastrointestinal stress. In contrast, free probiotic cells showed substantially greater losses in viability under all tested conditions. Statistical analysis demonstrated significant differences among treatments where applicable (p < 0.05). In conclusion, water chestnut starch-based en…",
-   "url": "https://doi.org/10.1038/s41598-026-74253-5"
-  },
-  {
-   "key": "doi:10.3390/plants15223638",
-   "groups": [
-    "pine"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43092267",
-   "doi": "10.3390/plants15223638",
-   "pmid": "43092267",
-   "title": "Systematic Evaluation of Growth, Wood Properties, and Needle Traits Among Geographic Provenances of Siberian Pine at the Maoershan Experimental Forest-Geographic and Climatic Backgrounds of Seed Sources and Multi-Trait Integrated Selection.",
-   "journal": "",
-   "date": "2026-11-20",
-   "authors": "Ding Z, Li X, Qin R, Zhang Z, Tang Z, Wang Y, Wen H, Wang L, Liu G, Li H.",
-   "abstract": "Siberian pine ( Pinus sibirica Du Tour), a dominant conifer of Eurasian cold-temperate forests with ecological, timber, and nut-production values, was introduced into northeastern China in the late twentieth century. Previous provenance trials have focused primarily on survival and growth, whereas stand productivity, needle traits, and wood properties remain insufficiently evaluated. We assessed 15 growth, needle, and wood traits of seven Russian and Mongolian provenances in a 19-year-old trail at Maoershan, using native Pinus koraiensis as a descriptive benchmark. Linear mixed models, correlation analysis, redundancy analysis, hierarchical partitioning, and the multi-trait genotype-ideotype distance index (MGIDI) were used to evaluate trait integration, environmental associations, and multi-trait performance. Significant differences among provenances were detected for all 15 traits, indicating phenotypic differentiation within the evaluated material. Growth and needle traits were strongly correlated across provenances, whereas correlations with most wood traits were weak. Among the environmental variables examined, soil organic carbon density and vapor pressure deficit showed the strongest exploratory associations with provenance-level phenotypic variation. Candidate identification depended on trait composition and factor retention: Ulan-Ude and Irkutsk were identified under the default four-trait model, whereas Tomsk and Khilok were identified when the wood-stiffness factor was retained. Our findings identify priorities for further provenance testing, germplasm conservation, and breeding evaluation at Maoershan and environmentally comparable sites in northeastern China.",
-   "url": "https://doi.org/10.3390/plants15223638"
   }
  ]
 }
