@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T20:37:28.473Z",
+ "generated_at": "2026-12-13T20:36:05.017Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 129,
+ "count": 127,
  "errors": [],
  "items": [
   {
@@ -349,6 +349,23 @@
    "url": "https://doi.org/10.3389/fpls.2026.2028938"
   },
   {
+   "key": "doi:10.3390/foods15234413",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43177697",
+   "doi": "10.3390/foods15234413",
+   "pmid": "43177697",
+   "title": "Effects of Fermentation Temperature on Volatile Organic Compound Profiles in Jujube Wine Co-Fermented by Non-&lt;i&gt;Saccharomyces&lt;/i&gt; Yeasts and Lactic Acid Bacteria: A Combined HS-SPME-GC-MS and HS-GC-IMS Approach.",
+   "journal": "",
+   "date": "2026-12-07",
+   "authors": "Huang X, Wu Y, Fang Q, Deng W, Ma Y, Zhu M, Wang L, Wang Y, Hou Y, Li F, Liu Y, Yan X, Hong J.",
+   "abstract": "Jujube deteriorates rapidly after harvest, and wine fermentation offers a route for its high-value utilization. Although non- Saccharomyces yeasts and lactic acid bacteria (LAB) can improve fruit-wine flavor, how fermentation temperature modulates the flavor and volatile profiles of jujube wine co-fermented by both remains underexplored. Therefore, this study examined the effects of temperature on the flavor quality and volatile organic compounds (VOCs) of this wine using physicochemical analysis, electronic nose/tongue, headspace solid-phase microextraction coupled with gas chromatography-mass spectrometry (HS-SPME-GC-MS) and headspace gas chromatography-ion mobility spectrometry (HS-GC-IMS). The results indicated that temperature was associated with changes in color, acidity, antioxidant activity and volatile composition, with the 30 °C samples showing the highest 2,2-Diphenyl-1-picrylhydrazyl (DPPH) radical-scavenging activity. The 25 and 30 °C samples had similar flavor profiles, whereas 35-40 °C was associated with increased sourness and reduced saltiness responses. A total of 1360 VOCs were identified, and relative odor activity value (ROAV) screening revealed four key odorants, including 1-nonene-3-one and β-ionone. Fermentation at 25 and 30 °C was associated with floral and fruity aromas (green notes at 30 °C), 35 °C with earthy, fatty and roasted notes, and 40 °C with reduced floral, fruity and spicy aromas. This study provides a basis for targeted flavor regulation and differentiated development of non- Saccharomyces -LAB co-fermented jujube wine.",
+   "url": "https://doi.org/10.3390/foods15234413"
+  },
+  {
    "key": "doi:10.3390/plants15233863",
    "groups": [
     "jujube"
@@ -358,29 +375,12 @@
    "id": "43174193",
    "doi": "10.3390/plants15233863",
    "pmid": "43174193",
-   "title": "Deciphering the Potential Interactions Between Leaf Metabolism and Endosphere Microbiota in Drought Responses of Ziziphus jujuba var. spinosa .",
-   "journal": "Plants",
+   "title": "Deciphering the Potential Interactions Between Leaf Metabolism and Endosphere Microbiota in Drought Responses of &lt;i&gt;Ziziphus jujuba&lt;/i&gt; var. &lt;i&gt;spinosa&lt;/i&gt;.",
+   "journal": "",
    "date": "2026-12-07",
    "authors": "Zhao Y, Jiang M, Zhou S, Lv B, Li M.",
    "abstract": "Drought is a limiting factor for jujube fruit production. Due to its drought resistance, sour jujube is widely used as rootstock for jujube propagation; however, the mechanisms underlying its drought tolerance remain unclear. This study combined phenotypic, physiological and multi-omics analyses, revealing that sour jujube initiated osmoregulation and antioxidation at moderate stress. Differentially expressed genes (DEGs) in these pathways exhibited greater fold changes under severe stress compared to the control. Severe stress induced more DEGs, which were specifically involved in lysine degradation, autophagy, and anthocyanin biosynthesis pathways. Genes and metabolites enriched in glycine, serine, and threonine metabolism under severe stress showed accelerated metabolism and reduced synthesis. Stemphylium was identified as a potential indicator genus of the leaf endosphere microenvironment under severe drought stress. Ascorbic acid (AsA), nitrate reductase (NR), L-threonine, and scopolamine may influence the community structure of microbes. These findings provide theoretical guidance for drought-resistant breeding and cultivation of jujube rootstocks.",
    "url": "https://doi.org/10.3390/plants15233863"
-  },
-  {
-   "key": "doi:10.3390/foods15234413",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "9008da87d17d701fc99549bdc37af169c0420008",
-   "doi": "10.3390/foods15234413",
-   "pmid": "",
-   "title": "Effects of Fermentation Temperature on Volatile Organic Compound Profiles in Jujube Wine Co-Fermented by Non-Saccharomyces Yeasts and Lactic Acid Bacteria: A Combined HS-SPME-GC-MS and HS-GC-IMS Approach",
-   "journal": "Foods",
-   "date": "2026-12-07",
-   "authors": "Xiao-Xiao Huang, Yi-Fei Wu, Qiang Fang, Wen-Qi Deng, Yu-Lu Ma, Min Zhu",
-   "abstract": "Jujube deteriorates rapidly after harvest, and wine fermentation offers a route for its high-value utilization. Although non-Saccharomyces yeasts and lactic acid bacteria (LAB) can improve fruit-wine flavor, how fermentation temperature modulates the flavor and volatile profiles of jujube wine co-fermented by both remains underexplored. Therefore, this study examined the effects of temperature on the flavor quality and volatile organic compounds (VOCs) of this wine using physicochemical analysis, electronic nose/tongue, headspace solid-phase microextraction coupled with gas chromatography–mass spectrometry (HS-SPME-GC-MS) and headspace gas chromatography–ion mobility spectrometry (HS-GC-IMS). The results indicated that temperature was associated with changes in color, acidity, antioxidant activity and volatile composition, with the 30 °C samples showing the highest 2,2-Diphenyl-1-picrylhydrazyl (DPPH) radical-scavenging activity. The 25 and 30 °C samples had similar flavor profiles, whereas 35–40 °C was associated with increased sourness and reduced saltiness responses. A total of 1360 VOCs were identified, and relative odor activity value (ROAV) screening revealed four key odorants, including 1-nonene-3-one and β-ionone. Fermentation at 25 and 30 °C was associated with floral and fruity aromas (green notes at 30 °C), 35 °C with earthy, fatty and roasted notes, and 40 °C with reduced floral, fruity and spicy aromas. This study provides a basis for targeted flavor regulation and differentiated development of non-Saccharomyces–LAB co-fermented jujube wine.",
-   "url": "https://doi.org/10.3390/foods15234413"
   },
   {
    "key": "doi:10.1007/s00217-026-05346-8",
@@ -426,11 +426,11 @@
    "id": "43174177",
    "doi": "10.3390/plants15233847",
    "pmid": "43174177",
-   "title": "Genome-Wide Association and Functional Analyses Identify ZjRAV5 as a Candidate Gene Associated with Fruit Size and Plant Growth in Jujube.",
-   "journal": "Plants",
+   "title": "Genome-Wide Association and Functional Analyses Identify &lt;i&gt;ZjRAV5&lt;/i&gt; as a Candidate Gene Associated with Fruit Size and Plant Growth in Jujube.",
+   "journal": "",
    "date": "2026-12-05",
    "authors": "Mao L, Chen Y, Li M, Zhu X, Long C, Xing C, Bo W, Zhang Q, Pang X.",
-   "abstract": "Fruit size is an important agronomic trait in jujube (Ziziphus jujuba Mill.); however, its genetic basis and underlying regulatory mechanisms remain poorly understood. In this study, genome-wide association studies (GWASs) were conducted using fruit weight, width, and length data collected from 83 jujube accessions in 2024. GWASs identified genetic loci associated with these correlated traits, and the integration of GWAS results with functional annotation prioritized ZjRAV5, which encodes a RAV transcription factor, as a candidate gene potentially involved in fruit-size regulation. Heterologous overexpression of ZjRAV5 in tomato significantly increased fruit weight, while progeny from certain transgenic lines exhibited severe growth retardation and developmental defects. Similarly, overexpression of ZjRAV5 in jujube significantly reduced plant height, suggesting that this gene may also influence vegetative growth. Transcriptomic analysis of ZjRAV5-overexpressing tomato lines revealed substantial changes in the expression of genes associated with cell-cycle regulation, cytokinin biosynthesis, phytohormone signaling, and carbohydrate metabolism. These transcriptomic changes suggest that cell-cycle regulation and hormone responses may be associated with the observed phenotypic alterations, although direct regulatory relationships remain to be established. Collectively, our findings highlight ZjRAV5 as a promising candidate gene associated with fruit size and plant growth and provide a foundation for further investigation of its underlying regulatory mechanisms in jujube.",
+   "abstract": "Fruit size is an important agronomic trait in jujube ( Ziziphus jujuba Mill.); however, its genetic basis and underlying regulatory mechanisms remain poorly understood. In this study, genome-wide association studies (GWASs) were conducted using fruit weight, width, and length data collected from 83 jujube accessions in 2024. GWASs identified genetic loci associated with these correlated traits, and the integration of GWAS results with functional annotation prioritized ZjRAV5 , which encodes a RAV transcription factor, as a candidate gene potentially involved in fruit-size regulation. Heterologous overexpression of ZjRAV5 in tomato significantly increased fruit weight, while progeny from certain transgenic lines exhibited severe growth retardation and developmental defects. Similarly, overexpression of ZjRAV5 in jujube significantly reduced plant height, suggesting that this gene may also influence vegetative growth. Transcriptomic analysis of ZjRAV5 -overexpressing tomato lines revealed substantial changes in the expression of genes associated with cell-cycle regulation, cytokinin biosynthesis, phytohormone signaling, and carbohydrate metabolism. These transcriptomic changes suggest that cell-cycle regulation and hormone responses may be associated with the observed phenotypic alterations, although direct regulatory relationships remain to be established. Collectively, our findings highlight ZjRAV5 as a promising candidate gene associated with fruit size and plant growth and provide a foundation for further investigation of its underlying regulatory mechanisms in jujube.",
    "url": "https://doi.org/10.3390/plants15233847"
   },
   {
@@ -558,15 +558,15 @@
     "jujube"
    ],
    "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "aa37c93575457ea3f1222ceb6e8920663f2a80da",
+   "source": "europepmc",
+   "id": "43176419",
    "doi": "10.3390/ijms272310980",
-   "pmid": "",
-   "title": "The Colorectal Tumor-Associated Macrophage Polarization Modulatory Effect of Jujube Saccharide Fraction by Dectin-1/Syk Pathway",
-   "journal": "International Journal of Molecular Sciences",
+   "pmid": "43176419",
+   "title": "The Colorectal Tumor-Associated Macrophage Polarization Modulatory Effect of Jujube Saccharide Fraction by Dectin-1/Syk Pathway.",
+   "journal": "",
    "date": "2026-12-04",
-   "authors": "Ping Zhang, Jing-Ya Ruan, Kelibinuer Tulufu, Yi-Jin Wu, Le-Quan Yu, Yangfeimeng Song",
-   "abstract": "Tumor-associated macrophages (TAMs) are promising targets for colorectal cancer (CRC) immunotherapy. Jujubes (Ziziphus jujuba Mill.) are a widely consumed edible fruit with documented health benefits, yet the specific saccharide components responsible for its anti-CRC activity remain unclear. This study aimed to identify the main anti-CRC saccharide fraction from Jujubes and elucidate its mechanism. The major fraction, named ZJPr3-1-1, was isolated using aqueous alcohol precipitation through ultrafiltration, DEAE-52, and Sephadex G-75 chromatography. Structural analysis by UHPLC-ESI-Q-Orbitrap MS and NMR revealed that ZJPr3-1-1 is a saccharide fraction composed of glucose, fructose, and sucrose in a molar ratio of 1.42:1.30:1.00. In an AOM/DSS-induced CRC mouse model, ZJPr3-1-1 (50 mg/kg) significantly reduced tumor multiplicity, restored colon length, improved survival, and alleviated pathological damage to the colon, spleen, and thymus with no obvious histopathological abnormalities observed in the heart, liver, lung, or kidney of surviving animals. Mechanistically, ZJPr3-1-1 up-regulated M1-type markers (CD86, iNOS, TNF-α) and down-regulated the M2-type marker (CD206) both in vivo and in vitro using H&E, IF, Western blot, flow cytometry, and IHC technologies. ZJPr3-1-1 was associated with activation of the Dectin-1/Syk signaling pathway, as supported by molecular docking, CETSA, and Western blot assays. Comparative experiments showed that the individual sugars did not reproduce ZJPr3-1-1’s immunomodulatory activity, whereas the reconstituted sugar mixture (1.42:1.30:1.00) exhibited activity comparable to that of ZJPr3-1-1 (carbohydrates 80.6%), indicating that its constituent sugars constitute the main basis of the activity. Among isolated jujube fractions, ZJPr3-1-1…",
+   "authors": "Zhang P, Ruan J, Tulufu K, Wu Y, Yu L, Song Y, Yao Q, Zhang Y, Wang T.",
+   "abstract": "Tumor-associated macrophages (TAMs) are promising targets for colorectal cancer (CRC) immunotherapy. Jujubes ( Ziziphus jujuba Mill.) are a widely consumed edible fruit with documented health benefits, yet the specific saccharide components responsible for its anti-CRC activity remain unclear. This study aimed to identify the main anti-CRC saccharide fraction from Jujubes and elucidate its mechanism. The major fraction, named ZJPr3-1-1 , was isolated using aqueous alcohol precipitation through ultrafiltration, DEAE-52, and Sephadex G-75 chromatography. Structural analysis by UHPLC-ESI-Q-Orbitrap MS and NMR revealed that ZJPr3-1-1 is a saccharide fraction composed of glucose, fructose, and sucrose in a molar ratio of 1.42:1.30:1.00. In an AOM/DSS-induced CRC mouse model, ZJPr3-1-1 (50 mg/kg) significantly reduced tumor multiplicity, restored colon length, improved survival, and alleviated pathological damage to the colon, spleen, and thymus with no obvious histopathological abnormalities observed in the heart, liver, lung, or kidney of surviving animals. Mechanistically, ZJPr3-1-1 up-regulated M1-type markers (CD86, iNOS, TNF-α) and down-regulated the M2-type marker (CD206) both in vivo and in vitro using H&E, IF, Western blot, flow cytometry, and IHC technologies. ZJPr3-1-1 was associated with activation of the Dectin-1/Syk signaling pathway, as supported by molecular docking, CETSA, and Western blot assays. Comparative experiments showed that the individual sugars did not reproduce ZJPr3-1-1 's immunomodulatory activity, whereas the reconstituted sugar mixture (1.42:1.30:1.00) exhibited activity comparable to that of ZJPr3-1-1 (carbohydrates 80.6%), indicating that its constituent sugars constitute the main basis of the activity. Among isolated jujube fractions, ZJPr3-…",
    "url": "https://doi.org/10.3390/ijms272310980"
   },
   {
@@ -2166,40 +2166,6 @@
    "authors": "Xiao-Qiang Liu, Xiao-Dong Hao, Shuai He",
    "abstract": "Jujube, as a characteristic fruit, is widely planted in southern Xinjiang, China. However, excessive irrigation can result in the waste of water resources. This two-year field experiment (2023–2024) was conducted to quantify the actual evapotranspiration (ETa, determined using sap flow and micro-lysimeters) and determine suitable crop coefficients (Kc) of winter jujube under fertigation conditions in a plastic shed. The experiment applied an irrigation amount (120% of crop evapotranspiration) and fertilization rate (N-P-K, 256-128-200 kg ha−1) with three replications. Meteorological factors, soil evaporation, transpiration (Tr), water consumption (ET) and crop coefficients (Kc) were investigated and analyzed by multiple stepwise linear regression. The results showed that diurnal and seasonal Tr followed a single-peak curve. Sap flow on rainy days was lower than on sunny and cloudy days, and the highest sap flow was observed on sunny days. Moreover, radiation had a significant positive correlation with daily transpiration. The ET during the bud burst to the leafing stage was mainly caused by climatic factors and soil evaporation, while the ET during the fruit maturation stage was primarily caused by transpiration. The ETa was 378.6 mm and 382.6 mm in 2023 and 2024, respectively. The average Kc values in various growth periods were 0.72 (bud burst to the leafing), 1.24 (flowering to fruit set), 1.14 (fruit expansion), and 1.04 (fruit maturation). These findings provide precise Kc parameters and a theoretical basis for improving irrigation scheduling for jujube production in arid areas.",
    "url": "https://doi.org/10.3390/horticulturae12121457"
-  },
-  {
-   "key": "doi:10.21203/rs.3.rs-11231979/v1",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "preprint",
-   "id": "PPR1373804",
-   "doi": "10.21203/rs.3.rs-11231979/v1",
-   "pmid": "",
-   "title": "Raw jujube stone and raw hawthorn stone particles as green adsorbents for the adsorption of different organic dyes",
-   "journal": "Research Square",
-   "date": "2026-11-21",
-   "authors": "Mousavi SH, Jafari S, Hanifehpour S, Moafi HF.",
-   "abstract": "Abstract In this work, the raw jujube stone particles (RJSP) and the raw hawthorn stone particles (RHSP) as efficient natural and green adsorbents were used for the adsorption of methylene blue (MB), malachite green (MG), crystal violet (CV), and disperse red 1 (DR1) dyes. The functional groups, morphology, particle size, surface area, and pore size of RJSP and RHSP were determined using FT-IR, BET, FESEM, TEM, and EDX. The green adsorbents RJSP and RHSP showed high efficiency in the adsorption of MB, MG, CV, and DR1 dyes and showed comparable performance to other reported adsorbents. According to the results, the adsorption of MB, MG, CV, and DR1 dyes onto RJSP and RHSP follows the Freundlich isotherm, while the kinetics are well described by the pseudo-second-order model. Also, according to the Langmuir isotherm, RJSP exhibited maximum adsorption capacities (Q m ) of 145, 124, 114, and 98 mg/g for MB, MG, CV, and DR1, respectively, while RHSP showed adsorption capacities of 84, 111, 102, and 94 mg/g. In addition, thermodynamic parameters confirm that the adsorption of MB, MG, CV, and DR1 dyes is exothermic on RJSP and endothermic on RHSP. Finally, the RJSP and RHSP can be used as affordable, environmentally friendly, and effective natural adsorbents for the removal of various industrial dyes.",
-   "url": "https://doi.org/10.21203/rs.3.rs-11231979/v1"
-  },
-  {
-   "key": "doi:10.1007/s11270-026-10159-2",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "0544b9c2c42f0f15e0ad9d971c8c29e9215627b8",
-   "doi": "10.1007/s11270-026-10159-2",
-   "pmid": "",
-   "title": "Removal of Basic Blue 41 Dye onto with Melon Seeds and Chestnut Shells: Isotherm, Kinetics and Thermodynamic Studies",
-   "journal": "Water, Air and Soil Pollution",
-   "date": "2026-11-21",
-   "authors": "Yeliz Ozudogru, Emre Arab",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s11270-026-10159-2"
   }
  ]
 }
