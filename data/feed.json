@@ -1,13 +1,32 @@
 {
- "generated_at": "2026-12-13T20:36:05.017Z",
+ "generated_at": "2026-12-14T20:33:43.990Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 127,
- "errors": [],
+ "count": 126,
+ "errors": [
+  "semanticscholar:raspberry: HTTP 429"
+ ],
  "items": [
+  {
+   "key": "doi:10.1007/s12046-026-03506-w",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "c059e7e0299acacc53bd1c79471c9fd724eaced2",
+   "doi": "10.1007/s12046-026-03506-w",
+   "pmid": "",
+   "title": "ANFIS-based predictive modelling of microwave drying of persimmon slices",
+   "journal": "Sādhanā",
+   "date": "2026-12-14",
+   "authors": "Emel Çelik, M. Koç, N. Parlak",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s12046-026-03506-w"
+  },
   {
    "key": "t:genomic selection in conifers a critical review on progress and challenges",
    "groups": [
@@ -2132,40 +2151,6 @@
    "authors": "Orkun Deha Hancioğlu, Y. Polat, S. Comlekcioglu, Aydın Mızrak, B. İmrak, S. Kafkas",
    "abstract": "Bu çalışmada, kültür ve yabani hünnap (Ziziphus jujuba Mill.) formlarının pomolojik özellikleri ve uçucu aroma profilleri karşılaştırılarak Çukurova Bölgesi ekolojik koşullarındaki performansları değerlendirilmiştir. Araştırma, 2022–2023 yıllarında Çukurova Üniversitesi Ziraat Fakültesi Bahçe Bitkileri Bölümü deneme alanında yürütülmüştür. Bulgular, kültür formlarının meyve ağırlığı (31.58 g), boyutları ve et/çekirdek oranı bakımından yabani formlara kıyasla daha üstün özellikler gösterdiğini ortaya koymuştur. Ağaç başına verim 6.11–6.55 kg arasında değişmiş ve formlar arasında belirgin bir farklılık saptanmamıştır. İki farklı SPME uç kullanılarak gerçekleştirilen uçucu bileşik analizlerinde ise aldehit ve asit bileşiklerinin öne çıktığı; hexanal, hexanoic acid, acetic acid ve decanoic acid bileşiklerinin her iki SPME ucu ile yapılan analizlerde de belirgin olduğu belirlenmiştir. Sonuçlar, kültür ve yabani hünnap formlarının pomolojik ve aromatik özelliklerinin karşılaştırılmasına yönelik bilimsel veri sağlamakta ve Çukurova Bölgesi’nde hünnap yetiştiriciliğinin geliştirilmesi, uygun genotiplerin seçilmesi ve meyve kalite özelliklerinin değerlendirilmesi açısından önem taşımaktadır.",
    "url": "https://doi.org/10.7161/omuanajas.1971226"
-  },
-  {
-   "key": "doi:10.1016/j.plaphy.2026.111999",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43077878",
-   "doi": "10.1016/j.plaphy.2026.111999",
-   "pmid": "43077878",
-   "title": "Exploring the regulatory mechanism of pollination and fertilization in chestnut based on morphological, physiological and transcriptomic analyses.",
-   "journal": "",
-   "date": "2026-11-22",
-   "authors": "Liu N, Yang J, Liu C, Li Y, Yang X, Gong B, Jiang X.",
-   "abstract": "The regulatory mechanisms governing pollination and fertilization barriers largely limit distant hybridization breeding in Chinese chestnut. Here, we established intraspecific (ZN) and interspecific (ZJ) pollination combinations and systematically explored the regulatory mechanism of chestnut pollination and fertilization via integrated morphological, physiological, and transcriptomic analyses. Morphologically, ZN pollen tubes fully penetrated the style at 18 days after pollination (DAP), while ZJ pollen tube growth was significantly delayed, completing stylar penetration at 22 DAP. Physiologically, both combinations maintained high superoxide dismutase (SOD) activity to eliminate excess superoxide radicals (O 2 - ), whereas the ZJ combination exhibited continuously increased peroxidase (POD) activity and fluctuating catalase (CAT) activity, indicating stronger oxidative stress. The stabilization of hydrogen peroxide (H 2 O 2 ) and decreased malondialdehyde (MDA) content after 20 DAP reflected the recovery of oxidative damage during successful fertilization. Transcriptome profiling and weighted gene co-expression network analysis (WGCNA) identified core candidate genes potentially associated with oxidative stress (STZ, PRXR1), cell wall metabolism (CXE5, TPRP-F1), pollen guidance (GT5, LGT8), and fertilization regulation (AGL11). The contents of pistil IAA, GA, ZR, and ABA increased steadily after pollination, with key hormone differentially expressed genes (DEGs) exhibiting interspecific-specific expression patterns. Specifically, the ZJ combination uniquely upregulated IAA27 and repressed the GA receptor gene GID1 and ABA signaling gene ABF4. Constitutively activated genes including LAX1, DELLA, PYL2, and AHP4, as well as DEGs from ETH, BR, SA, and JA signaling pathwa…",
-   "url": "https://doi.org/10.1016/j.plaphy.2026.111999"
-  },
-  {
-   "key": "doi:10.3390/horticulturae12121457",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "6f1404c4490b86e90817db7f334e37e80f6023c8",
-   "doi": "10.3390/horticulturae12121457",
-   "pmid": "",
-   "title": "Evapotranspiration and Crop Coefficients of Drip-Fertigated Winter Jujube Under Plastic Shed in Southern Xinjiang, China",
-   "journal": "Horticulturae",
-   "date": "2026-11-22",
-   "authors": "Xiao-Qiang Liu, Xiao-Dong Hao, Shuai He",
-   "abstract": "Jujube, as a characteristic fruit, is widely planted in southern Xinjiang, China. However, excessive irrigation can result in the waste of water resources. This two-year field experiment (2023–2024) was conducted to quantify the actual evapotranspiration (ETa, determined using sap flow and micro-lysimeters) and determine suitable crop coefficients (Kc) of winter jujube under fertigation conditions in a plastic shed. The experiment applied an irrigation amount (120% of crop evapotranspiration) and fertilization rate (N-P-K, 256-128-200 kg ha−1) with three replications. Meteorological factors, soil evaporation, transpiration (Tr), water consumption (ET) and crop coefficients (Kc) were investigated and analyzed by multiple stepwise linear regression. The results showed that diurnal and seasonal Tr followed a single-peak curve. Sap flow on rainy days was lower than on sunny and cloudy days, and the highest sap flow was observed on sunny days. Moreover, radiation had a significant positive correlation with daily transpiration. The ET during the bud burst to the leafing stage was mainly caused by climatic factors and soil evaporation, while the ET during the fruit maturation stage was primarily caused by transpiration. The ETa was 378.6 mm and 382.6 mm in 2023 and 2024, respectively. The average Kc values in various growth periods were 0.72 (bud burst to the leafing), 1.24 (flowering to fruit set), 1.14 (fruit expansion), and 1.04 (fruit maturation). These findings provide precise Kc parameters and a theoretical basis for improving irrigation scheduling for jujube production in arid areas.",
-   "url": "https://doi.org/10.3390/horticulturae12121457"
   }
  ]
 }
