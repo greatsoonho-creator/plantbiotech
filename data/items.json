@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-15T06:52:42+09:00",
-  "latest_run": "2026-12-15",
+  "generated_at": "2026-12-16T06:54:20+09:00",
+  "latest_run": "2026-12-16",
   "runs": [
+    {
+      "run": "2026-12-16",
+      "at": "2026-12-16T06:54:20+09:00",
+      "count": 10,
+      "note": "논문 7(genome 3: 밤나무속 엽록체 유전체·CmNF-YB1 밤 전분·임목 G×E 프리프린트, fruit 3: 산조인 단백체·감 적외선 건조·단감 검출, pvp 1: 수세미 DUS·다지역검정), pvp 뉴스 2(브라질 품종보호기간 25년 연장 상원 통과, 캐나다 UPOV91 후 출원 35% 증가), policy 1(북부청 인제·양구 산림재난 현장점검); 피드 7일내 미수록 후보 16건 중 7건 채택(나머지는 기수록 2건 또는 마로니에·벌꿀·축산·요구르트 등 무관); 원문 미열람 3건(lexology·seedworld·megaccnews DNS 차단), CmNF-YB1 초록 없음(doi.org 차단); 12월 산림 법령 입법예고·국무회의 의결 신규 미확인"
+    },
     {
       "run": "2026-12-15",
       "at": "2026-12-15T06:52:42+09:00",
@@ -355,15 +361,30 @@
       "at": "2026-10-18T06:56:00+09:00",
       "count": 2,
       "note": "논문 2(밤나무1·대추1)+뉴스·정책 0. 피드 후보 10건 중 관련 3건 선별(옥수수 DUS는 DOI 없어 제외), 초록 없음·원문 미열람 2건(doi.org·NCBI DNS 차단). 7일 내 신규 법령·품종보호 뉴스 확인 안 됨(검색 결과가 10월 초순분 위주), 피드 semanticscholar:raspberry HTTP 429"
-    },
-    {
-      "run": "2026-10-17",
-      "at": "2026-10-17T06:53:27+09:00",
-      "count": 4,
-      "note": "논문 3(밤나무1·대추2)+뉴스 1(대추 이달의 임산물). 피드 후보 약 13건 중 관련성 선별, 원문 미열람 1건. 신규 법령·품종보호 뉴스는 7일 내 확인 안 됨, 피드 semanticscholar:pine HTTP 429"
     }
   ],
   "items": [
+    {
+      "id": "20261215-2f87fd80",
+      "cat": "policy",
+      "title": "북부지방산림청, 국민생활안전 확보를 위한 산림재난 대응 현장 총력 점검",
+      "title_ko": "북부지방산림청, 인제·양구 산림재난 대응 현장 점검…겨울철 산불·재선충병·산사태 2차 피해 대비",
+      "source": "메가충청뉴스",
+      "url": "https://megaccnews.com/news/articleView.html?idxno=24598",
+      "date": "2026-12-15",
+      "date_key": "2026-12-15",
+      "type": "news",
+      "summary_ko": "겨울철 산불 위험기와 재선충병 방제 시기를 맞아 지방산림청의 현장 대응 점검이 이어지고 있다. 북부지방산림청장은 12월 15일 강원 인제와 양구의 산림재난 대응 현장을 찾아 점검했다. 인제에서는 겨울철 산불 대비 태세와 소나무재선충병 방제사업장을 확인했고, 양구에서는 산사태 등 2차 피해를 막기 위해 운재로 관리 실태를 점검했다. 이는 산림청이 12월 2일 발표한 중요 소나무림 '이중 안전망'과 12월 14일 국가방제벨트 공간정보 최종보고회 등 재선충병·산림재난 특별대응 기조의 연장선이다. 민방위·산사태 대응 계획 담당자에게는 벌채·방제 작업로(운재로)의 산사태 2차 피해 관리가 겨울철 점검 항목에 포함된다는 점이 참고가 된다. (원문 미열람)",
+      "tags": [
+        "산불",
+        "소나무재선충병",
+        "산사태",
+        "북부지방산림청",
+        "현장점검"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
     {
       "cat": "fruit",
       "title": "ANFIS-based predictive modelling of microwave drying of persimmon slices",
@@ -405,6 +426,27 @@
       "date_key": "2026-12-14",
       "collected_at": "2026-12-15",
       "run": "2026-12-15"
+    },
+    {
+      "id": "20261214-dd635cfb",
+      "cat": "genome",
+      "title": "Overcoming the bottleneck in G×E interactions: A new paradigm for precision breeding in forest trees based on configurational fingerprints",
+      "title_ko": "G×E 상호작용 병목 극복: 형상 지문(configurational fingerprint) 기반 임목 정밀육종 새 패러다임",
+      "source": "Research Square (프리프린트)",
+      "url": "https://doi.org/10.21203/rs.3.rs-12067139/v1",
+      "date": "2026-12-14",
+      "date_key": "2026-12-14",
+      "type": "paper",
+      "summary_ko": "임목 육종은 세대가 길고 목표 형질이 복합적이며 유전형×환경(G×E) 상호작용이 강해, 육종가만 순위화하는 유전체 선발(GS)로는 어떤 형질을 어느 방향으로 바꿀지 알기 어렵다. 이 프리프린트는 분자마커와 현장 표현형을 하나의 유전적 형상의 이중 관측으로 보고 곡면 발달 다양체에 임베딩해 재현 가능한 '형상 지문'을 만들고, 서식환경을 독립 질서변수로 넣어 자유에너지 지형과 Hessian(강성) 행렬의 소프트 모드로 최소 비용 개입 방향을 찾는 3단계 체계를 제안한다. 시연 사례에서 가뭄 질서변수를 0에서 1.0으로 높이면 속성장 분지가 -7.812에서 -2.260으로 올라가고 스트레스 내성 분지는 -13.674로 깊어지며, 탈출 장벽은 12.96에서 7.04로 낮아졌다. 소프트 모드를 따르는 최소에너지 경로는 직선 경로보다 장벽 비용이 22.5% 적었다. 포플러·유칼립투스 시연 집단, 세 가지 개입 유형의 현장 프로토콜과 반증 가능한 기준 4개가 제시되며 GS를 대체하지 않고 보완한다고 밝힌다. 동료심사 전 이론 제안이므로, 밤나무 다지역 검정 자료의 G×E 해석 아이디어 수준으로 참고하는 것이 적절하다.",
+      "tags": [
+        "임목육종",
+        "유전형×환경",
+        "유전체 선발",
+        "포플러",
+        "유칼립투스"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
     },
     {
       "id": "20261212-6de645cc",
@@ -531,6 +573,90 @@
       "run": "2026-12-13"
     },
     {
+      "id": "20261211-6e342565",
+      "cat": "genome",
+      "title": "Comparative chloroplast genomics of the genus Castanea (Fagaceae): genome structure and phylogeny",
+      "title_ko": "밤나무속(Castanea) 엽록체 유전체 비교 분석: 유전체 구조와 계통",
+      "source": "BMC Plant Biology",
+      "url": "https://doi.org/10.1186/s12870-026-10580-z",
+      "date": "2026-12-11",
+      "date_key": "2026-12-11",
+      "type": "paper",
+      "summary_ko": "밤나무속은 종간 교잡이 잦고 형태가 비슷해 종 계통 관계를 밝히기 어렵다. 연구진은 밤나무속 5종의 엽록체 유전체를 새로 조립하고 NCBI에 공개된 2종을 더해 총 7종의 엽록체 유전체를 비교했다. 유전체 크기는 160,419 bp(C. seguinii)~160,938 bp(C. sativa)로 전형적인 4분 구조였고, 단백질 암호화 유전자 87개·tRNA 37개·rRNA 8개가 주석되었으며 GC 함량은 모두 36.7%였다. 고변이 암호화 영역 4곳(accD, infA, rpl22, ycf1)과 비암호화 변이 영역 14곳을 종 식별용 DNA 바코드 후보로 제시했다. 계통 분석에서 일본밤(C. crenata)이 기부에 위치하고 아시아 계통과 유럽·미국 계통이 자매군으로 나뉘었으며, 기존 핵 유전체 계통수와 위상이 달라 세포질-핵 불일치 가능성이 제기됐다. 밤나무 리시퀀싱 자원의 모계(엽록체) 기원 판별과 한국 재래밤·일본밤 계통 구분 마커 설계에 바로 참고할 수 있다.",
+      "tags": [
+        "밤나무",
+        "엽록체 유전체",
+        "DNA 바코드",
+        "계통",
+        "Castanea crenata"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
+    {
+      "id": "20261211-fbe2ddf3",
+      "cat": "genome",
+      "title": "Identification of the NF-Y gene family and characterization of CmNF-YB1 as a candidate associated with starch accumulation in Chinese chestnut",
+      "title_ko": "중국밤 NF-Y 유전자군 동정 및 전분 축적 관련 후보 유전자 CmNF-YB1 특성 분석",
+      "source": "BMC Plant Biology",
+      "url": "https://doi.org/10.1186/s12870-026-10600-y",
+      "date": "2026-12-11",
+      "date_key": "2026-12-11",
+      "type": "paper",
+      "summary_ko": "밤 종실의 전분 축적은 식미와 가공 적성을 좌우하는 핵심 형질이다. 이 연구는 중국밤(Castanea mollissima) 유전체에서 NF-Y 전사인자 유전자군을 전장 동정하고, 그중 CmNF-YB1을 전분 축적과 연관된 후보 유전자로 특성 분석한 BMC Plant Biology 논문이다. 피드에 초록이 없고 원문(doi.org)도 열리지 않아 구체적 유전자 수·발현 수치는 확인하지 못했다. 밤나무 리시퀀싱 데이터에서 전분·식미 관련 후보 유전자 변이를 탐색할 때 CmNF-YB1 상동 유전자를 우선 점검 대상으로 삼을 수 있다. (초록 없음)",
+      "tags": [
+        "밤나무",
+        "Castanea mollissima",
+        "NF-Y",
+        "전분",
+        "전사인자"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
+    {
+      "id": "20261211-a7caa379",
+      "cat": "fruit",
+      "title": "DIA-Based Quantitative Proteomics Reveals Geographical Variation and Dongying-Associated Protein Co-Expression Networks in Sour Jujube Seed Kernels",
+      "title_ko": "DIA 정량 단백체 분석으로 본 산조인(멧대추 종인)의 산지별 변이와 둥잉 산지 연관 단백질 공발현 네트워크",
+      "source": "Foods",
+      "url": "https://doi.org/10.3390/foods15244484",
+      "date": "2026-12-11",
+      "date_key": "2026-12-11",
+      "type": "paper",
+      "summary_ko": "한약재 산조인으로 쓰이는 멧대추(Ziziphus jujuba var. spinosa) 종인은 산지에 따라 품질 차이가 있으나 분자 수준 근거가 부족했다. 연구진은 8개 산지 24개 시료에 DIA(data-independent acquisition) 정량 단백체 분석을 적용하고 차등단백질·기능 농축·WGCNA 분석을 수행했다. 총 5,426개 단백질이 동정되고 5,033개가 정량되었으며, 산둥성 둥잉 시료와의 7개 비교에서 각각 1,130~1,740개의 차등 단백질이 검출됐다. 7개 비교 모두에서 공통인 단백질은 320개(308개는 방향 일치)였고, 프로테아좀·TCA 회로·탄소대사·아스코르브산 대사 경로가 유의하게 농축됐다. WGCNA의 blue 모듈(767개 단백질)이 둥잉 시료와 양의 상관(r=0.52~0.56)을 보였고 HSP70·GST 등이 허브 단백질로 나타났다. 대추·멧대추 자원의 산지 판별과 기능성 원료 품질 표준화 연구에 단백체 마커 후보를 제공한다.",
+      "tags": [
+        "대추",
+        "멧대추",
+        "산조인",
+        "단백체",
+        "산지판별"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
+    {
+      "id": "20261211-caf860b5",
+      "cat": "pvp",
+      "title": "Multi-location evaluation for yield and quality traits to develop variety in sponge gourd Luffa cylindrica (L.) M. Roem",
+      "title_ko": "수세미외 신품종 개발을 위한 수량·품질 형질 다지역 평가와 DUS·ISSR 특성화",
+      "source": "Plant Science Today",
+      "url": "https://doi.org/10.14719/pst.17489",
+      "date": "2026-12-11",
+      "date_key": "2026-12-11",
+      "type": "paper",
+      "summary_ko": "신품종 보급에는 다지역 성능 검정과 DUS 특성화, 분자 판별 근거가 함께 요구된다. 인도 Anand 농업대학은 계통육종(GP 16 × GP 12, F1~F7 후 F8 집단)으로 개발한 수세미외 ASGS 19-11(GSG 3, 'Anand Mrudula')을 2019~2023년 3개 농업기후대 9개 환경에서 평가했다. 평균 수량은 126.72 q/ha(12.67 t/ha)로 대비품종 GJSG 2보다 19.53%, Pusa Chikni보다 13.69% 높았다. 30개 형질 DUS 조사에서 11개 깊은 결각의 난형 잎, 진녹색 과피, 흰 과육이 구별 형질로 제시됐고, ISSR 프라이머 UBC-807 하나로 118개 밴드 중 101개(85.59%)가 다형성을 보였으며 품종 특이 밴드 26개를 확보했다. 산딸기 등 산림 신품종 출원 시 다지역 성능자료·DUS 구별형질·분자 판별자료를 한 묶음으로 제시하는 구성 사례로 참고할 만하다.",
+      "tags": [
+        "DUS",
+        "품종 등록",
+        "다지역 검정",
+        "ISSR",
+        "분자 판별"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
+    {
       "id": "20261210-144c5d17",
       "cat": "policy",
       "title": "산림청, 불교계와 손잡고 천년 사찰림 보전·관리 강화",
@@ -612,6 +738,27 @@
       "date_key": "2026-12-10",
       "collected_at": "2026-12-14",
       "run": "2026-12-14"
+    },
+    {
+      "id": "20261210-b8fd4522",
+      "cat": "fruit",
+      "title": "Coupled Feature Recovery and Color Discrimination: A Lightweight Dual-Pathway Detector for Occluded Crisp Persimmon Detection",
+      "title_ko": "가림이 있는 단감 과실 검출을 위한 경량 이중경로 딥러닝 검출기(CrispDet)",
+      "source": "Plants",
+      "url": "https://doi.org/10.3390/plants15243904",
+      "date": "2026-12-10",
+      "date_key": "2026-12-10",
+      "type": "paper",
+      "summary_ko": "단감 과원에서는 익은 과실과 덜 익은 과실의 색이 비슷하고 잎·가지에 가려져 영상 기반 자동 검출이 어렵다. 연구진은 업샘플링 시 윤곽을 복원하는 SGLU 블록과 성숙·미숙 과실의 미세한 색 차이를 증폭하는 Color-Aware Adapter(CAA)를 순차 결합한 경량 검출기 CrispDet을 제안하고, 겹친 과실의 박스 회귀를 위해 Normalized Wasserstein Distance 보조 손실을 적용했다. 자체 구축한 단감 데이터셋에서 mAP@0.5 97.5%로 최고 경량 기준모델보다 2.8%p 높았고, 파라미터는 260만 개에 불과했다. 유사색 및 가림 하위셋에서는 각각 3.1%p, 4.6%p 향상됐고 독립 과원 데이터셋에서도 일반화 성능을 보였다. 감·대추·돌배 등 과실 수량 조사와 착과 모니터링을 영상으로 자동화하는 재배 연구에 참고할 수 있다.",
+      "tags": [
+        "감",
+        "단감",
+        "과실 검출",
+        "딥러닝",
+        "스마트 과수원"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
     },
     {
       "id": "20261209-604add7b",
@@ -717,6 +864,68 @@
       "date_key": "2026-12-09",
       "collected_at": "2026-12-14",
       "run": "2026-12-14"
+    },
+    {
+      "id": "20261209-b8d57dfd",
+      "cat": "fruit",
+      "title": "Effect of Short- and Medium-Wave Infrared Drying on Persimmon Color Characteristics and Non-Destructive Prediction Using FT-NIR Spectroscopy",
+      "title_ko": "단파·중파 적외선 건조가 감 절편 색택에 미치는 영향과 FT-NIR 분광 비파괴 예측",
+      "source": "Molecules",
+      "url": "https://doi.org/10.3390/molecules31244541",
+      "date": "2026-12-09",
+      "date_key": "2026-12-09",
+      "type": "paper",
+      "summary_ko": "감 건조 가공에서 색택 유지는 상품성의 핵심이지만 적외선 건조 조건의 영향은 잘 알려지지 않았다. 연구진은 'Hachiya' 감(Diospyros kaki) 10 mm 절편을 자연대류 조건에서 중파(MWI)·단파(SWI) 적외선 300~500 W, 15~45분으로 18회 단일 배치 건조하고 CIE L*a*b* 색도와 FT-NIR(780~2500 nm) 스펙트럼을 PCA·PLS로 분석했다. 수분은 80%(w.b.)에서 MWI 65.7~78.7%, SWI 58.7~77.9%로 감소했고, 같은 출력에서 MWI의 조사강도(1037~1407 W/m²)는 SWI(3331~3931 W/m²)의 약 1/3이었다. 총 색차는 MWI ΔE* 6.43~10.50으로 SWI(7.81~16.69)보다 작았고, 500 W 15분 처리는 채도 손실과 갈변을 크게 일으켰다. FT-NIR PLS 모델의 검증 R²는 55.25% 이하로 고수분 절편의 실용적 색 제어에는 부적합했다. 곶감·감말랭이 가공 지침에서 중파 300~400 W, 30~45분 예비건조가 색 보존에 유리하다는 참고 자료로 쓸 수 있다.",
+      "tags": [
+        "감",
+        "건조",
+        "적외선",
+        "FT-NIR",
+        "가공"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
+    {
+      "id": "20261209-f4b4a26f",
+      "cat": "pvp",
+      "title": "Senate approves amendments to the Plant Variety Protection Law, extending the protection term to up to 25 years",
+      "title_ko": "브라질 상원, 식물품종보호법 개정안 통과…과수·임목 등 보호기간 최대 25년으로 연장",
+      "source": "Lexology",
+      "url": "https://lexology.com/library/detail.aspx?g=c170a546-b65d-4e03-8dfc-d463ca27c65c",
+      "date": "2026-12-09",
+      "date_key": "2026-12-09",
+      "type": "law",
+      "summary_ko": "목본 작물은 육성과 시장 정착에 오랜 시간이 걸려 품종보호기간 연장 요구가 이어져 왔다. 브라질 연방상원은 2026년 12월 9일 식물품종보호법을 개정하는 법안(Bill No. 2,143/2025)을 통과시켰다. 개정안은 포도, 과수와 임목, 사탕수수, 관상수·관상식물과 해당 대목의 보호기간을 최대 25년으로 연장하는 내용을 담고 있다. 시행을 위해서는 대통령 재가가 남아 있다. 과수·임목의 장기 보호 추세를 보여주는 해외 입법 사례로, 산딸기 등 산림 신품종 보호기간 논의의 참고 자료가 된다. (원문 미열람)",
+      "tags": [
+        "UPOV",
+        "품종보호기간",
+        "브라질",
+        "과수",
+        "임목"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
+    },
+    {
+      "id": "20261209-f19f352c",
+      "cat": "pvp",
+      "title": "Could Blocking Plant Variety Protection Harm Farmers?",
+      "title_ko": "품종보호 제도를 막으면 농민에게 손해일까?…캐나다 UPOV 1991 가입 후 출원 35% 증가",
+      "source": "Seed World Europe",
+      "url": "https://www.seedworld.com/europe/2026/12/09/blocking-plant-variety-protection-farmers/",
+      "date": "2026-12-09",
+      "date_key": "2026-12-09",
+      "type": "news",
+      "summary_ko": "아프리카 등지에서 UPOV 가입 반대 운동이 확산되는 가운데 품종보호 제도가 농민에게 미치는 영향을 다룬 기사이다. 기사는 캐나다 식물육성자권리(PBR) 담당관 Anthony Parker의 발언을 인용해, 캐나다가 2015년 UPOV 1991 협약을 채택한 이후 품종보호 출원이 35% 증가했다고 전했다. 같은 시기 비아 캄페시나 등 농민·시민단체는 동아프리카공동체(EAC)의 UPOV형 종자법에 반대하는 'Stop UPOV' 국제 공동성명을 냈다. 품종보호 강화가 신품종 출원·도입을 늘린다는 근거와 농민 자가채종 권리 논쟁을 함께 볼 수 있어, 산림 신품종 보호 제도 설명 자료에 활용할 수 있다. (원문 미열람)",
+      "tags": [
+        "UPOV 1991",
+        "품종보호",
+        "캐나다",
+        "육성자권리"
+      ],
+      "collected_at": "2026-12-16",
+      "run": "2026-12-16"
     },
     {
       "cat": "genome",
