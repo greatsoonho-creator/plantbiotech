@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-14T20:33:43.990Z",
+ "generated_at": "2026-12-15T20:36:56.231Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 126,
- "errors": [
-  "semanticscholar:raspberry: HTTP 429"
- ],
+ "count": 129,
+ "errors": [],
  "items": [
   {
    "key": "doi:10.1007/s12046-026-03506-w",
@@ -28,6 +26,40 @@
    "url": "https://doi.org/10.1007/s12046-026-03506-w"
   },
   {
+   "key": "doi:10.21203/rs.3.rs-12067139/v1",
+   "groups": [
+    "forest-genomics"
+   ],
+   "cat": "genome",
+   "source": "preprint",
+   "id": "PPR1391964",
+   "doi": "10.21203/rs.3.rs-12067139/v1",
+   "pmid": "",
+   "title": "Overcoming the bottleneck in G×E interactions: A new paradigm for precision breeding in forest trees based on configurational fingerprints",
+   "journal": "Research Square",
+   "date": "2026-12-14",
+   "authors": "Wang M.",
+   "abstract": "Abstract Forest tree breeding is constrained by long generation intervals, composite target traits and strong genotype-by-environment (GxE) interaction. Genomic selection (GS) ranks individuals by breeding value but cannot tell which traits can be moved, what the environment actually changes, or where to push. This paper proposes a three-stage system of configuration fingerprint, free-energy landscape and operator intervention. Molecular markers and field phenotypes are treated as two classes of dual observational evidence of one hereditary configuration: after standardization and order-preserving encoding they are embedded in a curved developmental manifold, weighted mutually by geodesic distance and jointly inverted into a reproducible configuration fingerprint. Habitat enters as an independent order parameter; a local quadratic approximation turns the fingerprints into a fitness landscape whose Hessian (stiffness) matrix gives the soft mode, the cheapest direction of intervention. In the demonstration case, raising the drought order parameter from 0 to 1.0 lifts the fast-growth basin from -7.812 to -2.260 and deepens the stress-tolerant basin to -13.674, while the escape barrier falls from 12.96 to 7.04; the minimum-energy path along the soft mode costs 22.5% less barrier than a straight climb, and its initial tangent deviates from the soft mode by only 10.6 degrees. Walk-throughs for two Populus and Eucalyptus demonstration populations, field protocols for three operator classes and four falsifiable criteria are provided. The system complements rather than replaces GS. Key words forest tree breeding; configuration fingerprint; free-energy landscape; soft mode; Hessian stiffness; GxE interaction; operator intervention",
+   "url": "https://doi.org/10.21203/rs.3.rs-12067139/v1"
+  },
+  {
+   "key": "doi:10.18016/ksutarimdoga.vi.1857336",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "275c33be6aceb4c00bc9eaa39a3eb6f59b28ee60",
+   "doi": "10.18016/ksutarimdoga.vi.1857336",
+   "pmid": "",
+   "title": "Physicochemical Properties and Floristic Associations of Highland Honeys in the Eastern Black Sea Ecosystem: The case study of Çahçor-Eğnaçor Plateau in Rize Doğu Karadeniz",
+   "journal": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2026-12-12",
+   "authors": "Esra Demir, Abdülkadir Süzen",
+   "abstract": "This study aims to determine the physico-chemical properties and botanical origins of honeys produced in the Çahçor-Eğnaçor Plateaus within the Eastern Black Sea Ecosystem, and to correlate these properties with the floristic structure of the region. Within the scope of the study, melissopalynological and physico-chemical analyses were performed on 10 honey samples collected from different apiaries during July-August. The melissopalynological analyses revealed that all honeys were multifloral in character; Campanula sp. and Castanea sativa were identified as secondary pollen groups, while numerous taxa were recorded in minor and rare pollen categories. The pollen spectrum clearly demonstrated the contribution of the region's meadow, undergrowth, and high plateau vegetation to honey formation. In physico-chemical analyses, proline (691.89-1228.11 mg/kg), moisture (18-21%), pH (3.82-4.99), fructose + glucose (50.92-85.79%), electrical conductivity (321-860 µS/cm), and color parameters were determined to be in compliance with national and international honey quality criteria. High proline values and balanced sugar composition indicate that the honeys are natural, well-ripened, and of high quality. Floristic evaluations revealed that the Çahçor-Eğnaçor region has a rich and diverse bee pasture potential and harbors species endemic to Turkey such as Primula longipes, Ranunculus constantinopolitanus, Onobrychis lasistanica, Centaurea armena, and Psephellus appendicigerus. In conclusion, honey from the Çahçor-Eğnaçor Plateaus stands out as a multifloral honey with high biological and chemical quality, and also offers significant potential for sustainable beekeeping and the conservation of biodiversity.",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.1857336"
+  },
+  {
    "key": "t:genomic selection in conifers a critical review on progress and challenges",
    "groups": [
     "pine"
@@ -43,6 +75,74 @@
    "authors": "Chen Z, Hallingbäck H, Wu H.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13856876/?tool=EBI"
+  },
+  {
+   "key": "doi:10.1186/s12870-026-10580-z",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "3a42f17929b9121a8dd1e043b62de824eeb8b32e",
+   "doi": "10.1186/s12870-026-10580-z",
+   "pmid": "",
+   "title": "Comparative chloroplast genomics of the genus Castanea (Fagaceae): genome structure and phylogeny",
+   "journal": "BMC Plant Biology",
+   "date": "2026-12-11",
+   "authors": "Bo-Qian Yan, Chao-Xin Li, Yu-Qi Wang, Wen-Jie Yu, Mu Su, Yang Liu",
+   "abstract": "Castanea is an economically important nut forest genus in the Fagaceae family, with high ecological and breeding value. Frequent interspecific hybridization and high morphological similarity among species complicate the reconstruction of their evolutionary history and phylogenetic relationships. Here, we performed comparative chloroplast genomic analysis to characterize the genomic features, genetic variation and phylogeny of Castanea species. We generated de novo chloroplast genome sequences for five Castanea species and integrated two previously published plastid genomes downloaded from NCBI. The seven assembled Castanea chloroplast genomes exhibited a typical quadripartite structure, with genome sizes ranging from 160,419 bp ( C. seguinii ) to 160,938 bp ( C. sativa ). In total, 87 protein-coding genes, 37 tRNA genes and 8 rRNA genes were annotated, and the overall GC content was consistently 36.7%. Codon usage analysis showed that Castanea species tend to use A/U-ending codons, and ACA (encoding threonine) represents the most conserved optimal codon within the genus. We identified four highly polymorphic coding regions ( accD , infA , rpl22 , ycf1 ) and 14 variable non-coding regions as candidate DNA barcoding loci for Castanea species identification. Phylogenetic analyses based on whole chloroplast genomes and CDS sequences strongly supported the monophyly of Castanea . C. crenata occupied the basal position in the phylogenetic tree, and the sampled Castanea species formed two distinct sister clades corresponding to Asian and Euro-American lineages. Notably, topological incongruence was observed between our chloroplast phylogeny and previously published nuclear trees, hinting at potential cytonuclear discordance in Castanea . This study characterizes the structural…",
+   "url": "https://doi.org/10.1186/s12870-026-10580-z"
+  },
+  {
+   "key": "doi:10.3389/fanim.2026.2020177",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "302544540afeba86ba8291963edc7ae23be32ec9",
+   "doi": "10.3389/fanim.2026.2020177",
+   "pmid": "",
+   "title": "Plant-derived feed additives in finishing beef cattle: effects on digestibility, methane concentration, blood biochemistry, and animal performance",
+   "journal": "Frontiers in Animal Science",
+   "date": "2026-12-11",
+   "authors": "S. Sechi, M. Lunesu, F. Correddu, S. Grossi, D. Cavallini, G. Buonaiuto",
+   "abstract": "Plant-derived feed additives represent promising dietary strategies for mitigating enteric methane CH 4 emissions in beef cattle, although their effects may vary depending on their composition. This study aimed to compare the effect of two commercial plant-derived feed additives, Anavrin and Silvafeed, on nutrient digestibility, enteric methane concentration, blood biochemical parameters, growth performance, and carcass traits in finishing beef cattle raised under commercial farming conditions. Thirty-six male Limousine cattle (408 ± 10.5 kg body weight (BW); 11.5 ± 0.06 months of age; mean ± SEM) were randomly allocated to three dietary treatments (n = 12 per treatment) over a 4-month finishing period: a control diet without additives (CON), Anavrin ® (ANAV), a commercial blend of essential oils, condensed tannins, and bioflavonoids, and Silvafeed ® (SILV), a commercial blend of quebracho and chestnut tannins and saponins. Feed intake and BW were monitored throughout the trial, apparent total tract digestibility was evaluated weekly, and enteric methane concentrations were repeatedly measured using a portable Laser Methane Detector (LMD). Blood biochemical parameters and post-mortem carcass traits were also assessed. Mean log-transformed methane concentration was not affected by dietary treatment (P>0.05), whereas a significant treatment x sampling day interaction (P<0.001) was observed, reflecting lower concentrations in SILV than in CON only on two sampling dates (and higher on the final sampling), with no consistent overall reduction across the trial; ANAV showed intermediate values and did not differ from either treatment. Lower values (P<0.05) were observed for SILV compared with CON when mean methane concentration (all data and respiration peaks) was expressed pe…",
+   "url": "https://doi.org/10.3389/fanim.2026.2020177"
+  },
+  {
+   "key": "doi:10.1186/s12870-026-10600-y",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "0bcda57651fe65dd15303b476c1e39637a7fae25",
+   "doi": "10.1186/s12870-026-10600-y",
+   "pmid": "",
+   "title": "Identification of the NF-Y gene family and characterization of CmNF-YB1 as a candidate associated with starch accumulation in Chinese chestnut",
+   "journal": "BMC Plant Biology",
+   "date": "2026-12-11",
+   "authors": "Xin Feng, Ya-Qi Fan, Yong-Jie He, Xin Lu, Jia-Xin Wang, Yao Peng",
+   "abstract": "",
+   "url": "https://doi.org/10.1186/s12870-026-10600-y"
+  },
+  {
+   "key": "doi:10.3390/foods15244484",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "506a2e68d8a944c05ed2f41f2e9a1f257305c689",
+   "doi": "10.3390/foods15244484",
+   "pmid": "",
+   "title": "DIA-Based Quantitative Proteomics Reveals Geographical Variation and Dongying-Associated Protein Co-Expression Networks in Sour Jujube Seed Kernels",
+   "journal": "Foods",
+   "date": "2026-12-11",
+   "authors": "Yu Chen, Ze-Hua Cheng, Bei-Zhi Zhang, Fu-Zhi Xie, Qing Zhang, Shu-Jing Xuan",
+   "abstract": "To investigate proteomic differences among Ziziphus jujuba var. spinosa seeds from different geographical origins and identify candidate proteins associated with samples from Dongying, Shandong Province, data-independent acquisition (DIA) quantitative proteomics was performed on 24 samples from eight geographical origins. Differential protein analysis, functional enrichment analysis, and weighted gene co-expression network analysis (WGCNA) were conducted. A total of 5426 proteins were identified, of which 5033 were quantified. Across the seven pairwise comparisons with Dongying, 1130–1740 differentially abundant proteins were identified using an FDR threshold of ≤0.05 together with FC ≥ 1.5 or FC ≤ 0.6667. A total of 320 proteins were shared across all seven comparisons, including 308 showing consistent directions of abundance change. Functional enrichment analysis revealed significant associations with the proteasome, tricarboxylic acid cycle, carbon metabolism, and ascorbate and aldarate metabolism pathways. WGCNA identified seven modules, among which the blue module contained 767 proteins and was positively correlated with Dongying samples (r = 0.52–0.56). HSP70, 11β-hydroxysteroid dehydrogenase B, and glutathione S-transferase exhibited high intramodular connectivity. These findings suggest that geographical variation in seed proteomes primarily involves basic metabolism and protein homeostasis. The blue module provides candidate proteins for further validation.",
+   "url": "https://doi.org/10.3390/foods15244484"
   },
   {
    "key": "doi:10.1007/s10592-026-01861-z",
@@ -62,6 +162,40 @@
    "url": "https://doi.org/10.1007/s10592-026-01861-z"
   },
   {
+   "key": "doi:10.14719/pst.17489",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "aed83d20ba4969707d067a110a57ba3a2dc108da",
+   "doi": "10.14719/pst.17489",
+   "pmid": "",
+   "title": "Multi-location evaluation for yield and quality traits to develop variety in sponge gourd Luffa cylindrica (L.) M. Roem",
+   "journal": "Plant Science Today",
+   "date": "2026-12-11",
+   "authors": "R. R. Acharya, K. J. Vekariya, H. Vadodariya, N. Patel, M. Pandya, C. K. Borad",
+   "abstract": "Sponge gourd [Luffa cylindrica (L.) M.Roem.] is an important cucurbitaceous vegetable of tropical and subtropical Asia. This study reports the development, multi-location evaluation, morphological and biochemical characterisation and molecular profiling of genotype ASGS 19-11. This variety was developed by the pedigree method (GP 16 × GP 12; F1–F7 followed by F8 bulk) at Anand Agricultural University, Gujarat, India and released as Gujarat Sponge Gourd 3 (GSG 3: Anand Mrudula). Field evaluation was carried out in 9 environments across 3 agro-climatic zones of Gujarat (Middle Gujarat, Saurashtra and North Gujarat) during kharif 2019–23. Across the 9 environments, new variety (ASGS 19-11/GSG 3) averaged 126.72 quintals per hectare (q/ha) (12.67 tonnes per hectare (t/ha)) overall and 151.74 q/ha in middle Gujarat. In the 8 trials that included GJSG 2, it averaged 125.52 against 105.01 q/ha (19.53 % superior) and across all 9 trials it exceeded Pusa Chikni (111.46 q/ha) by 13.69 %. Distinctness, uniformity and stability (DUS) characterisation (30 characters) revealed ovate leaf shape with 11 deep lobes, dark green fruit skin and white flesh as distinguishing features. Biochemical profiling recorded 2.18 % total soluble sugars, 0.97 % crude protein and 0.033 % phenol, significantly lower than in both checks. Inter-simple sequence repeat (ISSR) profiling with a single primer, UBC-807, resolved 118 fragment positions, 101 of them polymorphic (85.59 %; mean polymorphic information content (PIC) = 0.380) and identified 26 fragments amplified in ASGS 19-11 alone as genotype-specific markers. Jaccard dissimilarity of ASGS 19-11 from GJSG 2 (0.740) and Pusa Chikni (0.692) exceeded that between the two checks (0.674). This variety was recommended by the State Seed Sub-Committee, Guj…",
+   "url": "https://doi.org/10.14719/pst.17489"
+  },
+  {
+   "key": "doi:10.61308/rszv6458",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "7e32264cc3ca6a574f23ec0b7b24c4e90e8f85c6",
+   "doi": "10.61308/rszv6458",
+   "pmid": "",
+   "title": "Phenetic classification of four rabbit breeds using preweaning growth data",
+   "journal": "Bulgarian Journal of Animal Husbandry",
+   "date": "2026-12-10",
+   "authors": "O. Abanikannda, K. Kareem-Ibrahim, F. Olukoya, R. Akinbo, Tolulope Ajose",
+   "abstract": "Rabbit meat is recently gaining popularity due to increased demand by consumers. However, there are many breeds of rabbit that have evolved over the years. The intent of this study was to assess the preweaning growth performance of rabbits and use the data to construct a phenetic classification of the breeds. A total of 10 nulliparous does from four breeds of rabbit (Hyla [2], Dutch [3], Checkered [3] and Chestnut [2]) were mated to six bucks to produce 63 kits reared to weaning at five weeks. The breed of kits was the only source of variation considered, while other factors were held constant throughout the study. Preweaning weight data were recorded for the kits and monitored over five weeks. Breed effect was evaluated for birth, weekly weights, average daily, weekly and total weight gain. Further statistical analyses included descriptive statistics, one-way analysis of variance, linear discriminant and cluster analyses. Breed was a highly significant (P < 0.01) source of variation on all measured variables, with the Chestnut breed recording the least values in almost all variables investigated. In the entire study, overall mean birth weight was 51.60 ± 1.50 g, with the overall mean weekly weights being 120.32 ± 4.32, 184.89 ± 7.54, 247.00 ± 10.5, 384.30 ± 14.9, and 544.20 ± 16.8, respectively, for the five weeks. Similarly, weight gain across the five weeks averaged 68.71 ± 3.42, 64.57 ± 4.14, 62.16 ± 4.13, 137.25 ± 6.46, and 159.87 ± 5.92. Average daily gain was 14.07 ± 0.46, while total preweaning gain was 492.60 ± 16.3. The overall average misclassification rate obtained in the linear discriminant analysis was 11.1%, with the Chestnut breed perfectly classified and the Hyla breed having the highest misclassification rate of 22.2%. The centroid linkage Euclidean di…",
+   "url": "https://doi.org/10.61308/rszv6458"
+  },
+  {
    "key": "doi:10.21203/rs.3.rs-11739204/v1",
    "groups": [
     "jujube"
@@ -77,6 +211,40 @@
    "authors": "Zhang Y, Zhou J, Zhao W, Meng X, Zhao J.",
    "abstract": "Abstract The shikimate pathway is indispensable for the biosynthesis of aromatic amino acids and a wide array of secondary metabolites in plants; however, its regulatory role in developmental phase transitions remains largely unexplored. Here, we investigated the interplay between shikimic acid (ShA) metabolism, vegetative growth, and flowering in Chinese jujube ( Ziziphus jujuba Mill.). Exogenous application of ShA promoted seedling growth and accelerated flowering, whereas phenylalanine treatment elicited opposite phenotypic responses, suggesting that metabolic flux through the shikimate pathway is functionally coupled to jujube development. Integrated transcriptomic and expression analyses identified ZjDAHPS1 , which encodes the entry enzyme of the shikimate pathway, as a positive regulator of ShA accumulation. Overexpression of ZjDAHPS1 increased ShA content in jujube calli, whereas its silencing reduced ShA accumulation and inhibited seedling growth and flowering. Heterologous expression of ZjDAHPS1 in Arabidopsis likewise enhanced ShA accumulation and promoted flowering, while disruption of the endogenous AtDAHPS1 resulted in reduced ShA content and delayed flowering. Furthermore, yeast one-hybrid, electrophoretic mobility shift, and dual-luciferase assays demonstrated that ZjMYB308 directly binds to the ZjDAHPS1 promoter and activates its transcription. Consistent with this, overexpression and silencing of ZjMYB308 altered ShA accumulation and plant growth phenotypes. Collectively, these findings uncover a ZjMYB308- ZjDAHPS1 regulatory module that coordinates shikimate metabolism with vegetative growth and flowering in jujube, providing new insights into the developmental roles of the shikimate pathway in perennial fruit trees.",
    "url": "https://doi.org/10.21203/rs.3.rs-11739204/v1"
+  },
+  {
+   "key": "doi:10.21603/1019-8946-2026-6-115",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "f7301f88d73976e81d95c4e2bde6e1f98e26dd1a",
+   "doi": "10.21603/1019-8946-2026-6-115",
+   "pmid": "",
+   "title": "Functional Yogurt Based on Goat and Cow Milk with Encapsulated Ziziphus jujuba Extract",
+   "journal": "Dairy Industry",
+   "date": "2026-12-10",
+   "authors": "Yulia Shmidt, A. Lodygin, Sofya Kislova",
+   "abstract": "Encapsulated extract of jujube fruit (Ziziphus jujuba Mill.) can be used in functional yogurts based on goat and cow milk. This article describes the effect of different doses on the antiradical activity, acid formation, and microbiological properties of experimental functional yogurt. Alginate matrix encapsulation prolonged the release of bioactive compounds without inhibiting the development of the starter culture microflora. The optimal amount of encapsulated extract was 7% of the standardized mix mass. At this concentration, the product exhibited stable viscosity, pleasant sensory properties, and high antioxidant activity in a bioavailable form. The production process was summarized as a technological flow diagram for functional goat-milk yogurts with a plant-derived additive.",
+   "url": "https://doi.org/10.21603/1019-8946-2026-6-115"
+  },
+  {
+   "key": "doi:10.3390/plants15243904",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "338a74a40e467b103ea589b7d88a57c2063d50e5",
+   "doi": "10.3390/plants15243904",
+   "pmid": "",
+   "title": "Coupled Feature Recovery and Color Discrimination: A Lightweight Dual-Pathway Detector for Occluded Crisp Persimmon Detection",
+   "journal": "Plants",
+   "date": "2026-12-10",
+   "authors": "Li-Li Sun, Bin-Bin Zhao, Lei Zhang, Xiao-Yu Hu, Fu-Zhong Li, Shi-Lin Li",
+   "abstract": "Accurate in-field detection of crisp persimmons is challenging due to the high color similarity between ripe and unripe fruit and frequent occlusion by leaves and branches. This paper presents CrispDet, a lightweight dual-pathway network whose neck employs a sequential recover-then-discriminate mechanism. A Semantic-Guided Learnable Upsampling (SGLU) block first restores spatial details during upsampling via lightweight depthwise convolutions, preserving the contours of partially occluded fruit. The recovered features are then refined by a Color-Aware Adapter (CAA), a multi-receptive channel recalibration module that amplifies subtle chromatic differences between mature and immature fruit. Since CAA operates on features whose structure has been recovered by SGLU, the two form coupled stages rather than isolated add-ons. A Normalized Wasserstein Distance auxiliary loss stabilizes box regression for heavily overlapped clusters. On the self-built crisp persimmon dataset, CrispDet achieves an mAP@0.5 of 97.5%, surpassing the best lightweight baseline by 2.8 percentage points, while maintaining a highly compact model size of only 2.6 million parameters. Among lightweight detectors of comparable scale, CrispDet achieves the highest mAP@0.5 and offers a highly competitive mAP@0.5:0.95, demonstrating its potential as a lightweight solution for future edge-device deployment. The results indicate that CrispDet maintains a lightweight architecture while achieving mAP@0.5 improvements of 3.1 and 4.6 percentage points on the near-color and occlusion subsets, respectively. Ablation and heatmap analyses confirm the coupled contribution of SGLU and CAA, and the network generalizes well to an independent orchard dataset.",
+   "url": "https://doi.org/10.3390/plants15243904"
   },
   {
    "key": "t:morphological diversity dynamics and potential breeding selection signals in chrysanthemum varieties assessed by dus tes",
@@ -128,6 +296,23 @@
    "authors": "Malika Rustamova, Shahzodabonu Qurasheva, Eldor Isomov",
    "abstract": "The morpho-anatomical and phytochemical characteristics of milk thistle (Silybum marianum (L.) Gaertn.) grown under different soil-climatic conditions were analyzed. On sierozem, chestnut, and saline soils of lowland, foothill, and mountain zones, plant height, leaf structure, tissue thickness, and stomatal density were found to vary depending on ecological factors. The silymarin content in fruits was comparatively assessed. The findings help identify optimal agroecological zones for producing raw material with high phytochemical quality.",
    "url": "https://doi.org/10.67048/qxju2026ai130issmaxsusson3m1608"
+  },
+  {
+   "key": "doi:10.3390/molecules31244541",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "1b83e6855b80f4da6cfb609803aeb2bef218409d",
+   "doi": "10.3390/molecules31244541",
+   "pmid": "",
+   "title": "Effect of Short- and Medium-Wave Infrared Drying on Persimmon Color Characteristics and Non-Destructive Prediction Using FT-NIR Spectroscopy",
+   "journal": "Molecules",
+   "date": "2026-12-09",
+   "authors": "M. Buyukcan, İlknur Yılmaz Hamrakulyyev",
+   "abstract": "This study investigated the effects of medium-wave (MWI) and short-wave (SWI) infrared radiation on early-stage drying and color stability of 10 mm ‘Hachiya’ persimmon (Diospyros kaki L.) slices under natural convection (open air vents, inactive auxiliary heater and circulation fan, without active temperature control). Slices were dried in 18 single-batch runs at 300–500 W for 15–45 min, and color changes were evaluated via CIE L* a* b* colorimetry and FT-NIR reflectance spectroscopy (780–2500 nm), using within-batch descriptive statistics, correlation, Principal Component Analysis (PCA), and Partial Least Squares (PLS) regression. Increasing power and duration progressively reduced moisture content from 80% (w.b.) to 65.7–78.7% (MWI) and 58.7–77.9% (SWI), representing early-stage partial dehydration rather than commercially dried fruit. At equal nominal powers, MWI delivered ~3-fold lower incident irradiance (1037–1407 W/m2) than SWI (3331–3931 W/m2) and produced narrower total color shifts (ΔE* = 6.43–10.50 vs. 7.81–16.69), whereas 500 W for 15 min induced pronounced chroma loss and browning. PCA captured 89.76% (MWI) and 92.19% (SWI) of total variance, summarizing multivariate covariance among color metrics. Standalone FT-NIR PLS models yielded poor cross-validation accuracy (validation R2 ≤ 55.25%; 0.09% and −1.87% for Δh°), demonstrating unsuitability for practical color control in high-moisture slices. Overall, moderate MWI regimes (300–400 W, 30–45 min) better preserved color under natural convection, requiring further validation under controlled temperature, humidity, and forced airflow across complete drying.",
+   "url": "https://doi.org/10.3390/molecules31244541"
   },
   {
    "key": "doi:10.1186/s40643-026-01173-7",
@@ -2015,142 +2200,6 @@
    "authors": "S. Okajima, M. Masumoto",
    "abstract": "Two new species of the genus Ponticulothrips from Japan are described, in addition to the previously known species, P. diospyrosi Haga & Okajima. All are associated with deciduous broad-leaved persimmon trees in the genus Diospyros [Ebenaceae]. P. yamatoae sp. nov. induces margin-roll galls on the young leaves of Diospyros japonica, whereas P. diospyrosi induces similar galls on Diospyros kaki (=commonly cultivated persimmon). The remaining species, P. nakaoi sp. nov., invades galls induced by both P. diospyrosi and P. yamatoae and preys on the immature stages of these gall-inducing thrips. An illustrated key is provided for the four congeners.",
    "url": "https://doi.org/10.11646/zootaxa.5909.5.4"
-  },
-  {
-   "key": "doi:10.1016/j.plaphy.2026.112006",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43084882",
-   "doi": "10.1016/j.plaphy.2026.112006",
-   "pmid": "43084882",
-   "title": "Physiological and transcriptomic profiling identifies CmbZIP53 as a candidate regulator of desiccation sensitivity in recalcitrant Castanea mollissima seeds.",
-   "journal": "",
-   "date": "2026-11-23",
-   "authors": "Cheng Y, Wang D, Jiang Y, Guan Y, Li L, Xian Y, Quan M, Han B.",
-   "abstract": "Recalcitrant seeds are highly sensitive to desiccation, which limits long-term germplasm conservation, yet the underlying molecular mechanisms remain poorly understood. In this study, we combined physiological profiling with transcriptomic analysis across a desiccation gradient to identify potential regulatory determinants in recalcitrant Castanea mollissima Blume (Chinese chestnut) seeds. Progressive dehydration induced volume contraction and a sharp 68.29% reduction in seed germination at the 10% moisture content (MC) stage. Mild dehydration (30% MC) elevated abscisic acid (ABA) and proline (Pro) contents by 39.4% and 91.9%, respectively, initiating defense responses. Severe dehydration (10% MC) further increased ABA and Pro to 184.4% and 133.4%, accompanied by a 133.5% rise in malondialdehyde, indicating extensive oxidative damage and collapse of cellular integrity. K-means clustering partitioned the transcriptome into four clusters, among which Cluster 4 was most significantly associated with physiological traits. Integrated weighted gene co-expression network analysis and Pearson correlation analyses identified CmbZIP53 as a candidate regulator whose expression mirrored proline levels and whose promoter featured several ABA-responsive elements. Functional assays using Arabidopsis thaliana AtbZIP53 T-DNA mutants, a homolog of chestnut CmbZIP53, showed impaired seed germination under dehydration stress, while heterologous expression of CmbZIP53 partially rescued the germination phenotype of the atbzip53-1 mutant. Overall, this study provides functional evidence for the involvement of CmbZIP53 in desiccation responses and offers new insights into the molecular regulation of desiccation sensitivity in recalcitrant seeds, with potential implications for germplasm conser…",
-   "url": "https://doi.org/10.1016/j.plaphy.2026.112006"
-  },
-  {
-   "key": "doi:10.3390/molecules31234259",
-   "groups": [
-    "pear-wild"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "11f098da85758abe384bdcfddfa28a3ebb22ecd0",
-   "doi": "10.3390/molecules31234259",
-   "pmid": "",
-   "title": "Pear (Pyrus pyrifolia) By-Product Extract Attenuates Ethanol-Induced Liver Injury by Modulating Ethanol-Metabolizing Enzymes and Antioxidant Responses",
-   "journal": "Molecules",
-   "date": "2026-11-23",
-   "authors": "Yejin Seo, Van-Long Truong, Hye-Jeong Jeong, J. Lee, Youjin Park, Da-Sol Jeong",
-   "abstract": "Chronic alcohol consumption disrupts ethanol metabolism and promotes oxidative stress and hepatocyte apoptosis, contributing to alcohol-related liver injury. Pear (Pyrus pyrifolia) by-products contain various bioactive compounds, but their protective effects against ethanol-induced liver injury remain unclear. In this study, we investigated the hepatoprotective effects of pear by-product extract using ethanol-treated HepG2 cells and mice subjected to repeated ethanol exposure. In HepG2 cells, pear by-product extract increased the expression of alcohol dehydrogenase 1 (ADH1) and aldehyde dehydrogenase 2 (ALDH2). Pear by-product extract also increased the expression of Nrf2, HO-1, and CAT and decreased Keap1 expression. In addition, the cleaved caspase-3/pro-caspase-3 and Bax/Bcl-2 ratios were reduced following treatment with pear by-product extract. In mice subjected to repeated ethanol exposure, pear by-product extract reduced serum ALT and AST activities. Hepatic ADH and ALDH activities, as well as ADH1 and ALDH2 expression, were increased, whereas cytochrome P450 2E1 (CYP2E1) expression was decreased. Pear by-product extract also increased hepatic CAT activity and altered the expression of Nrf2, Keap1, HO-1, CAT, and GPx4, together with a reduction in the Bax/Bcl-2 ratio. Collectively, these findings suggest that pear by-product extract attenuates ethanol-induced liver injury in association with changes in ethanol metabolism, antioxidant defense, and apoptosis. These results provide a basis for further investigation of pear by-product extract as a potential food-derived material for protecting against ethanol-associated liver injury.",
-   "url": "https://doi.org/10.3390/molecules31234259"
-  },
-  {
-   "key": "doi:10.3390/agronomy16232367",
-   "groups": [
-    "hardy-kiwi"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "feac0405e94a10d47a570a76a616f3f16cadd7b0",
-   "doi": "10.3390/agronomy16232367",
-   "pmid": "",
-   "title": "Development and Evaluation of Growth-Stage-Specific Leaf Nutrient Norms for Hardy Kiwifruit (Actinidia arguta) Using DRIS and CND",
-   "journal": "Agronomy",
-   "date": "2026-11-23",
-   "authors": "Hui-Won Yoo, Soon-Ho Kwon, Hye-Soo Jung, Chul-Woo Kim, Soo Jae Kim, E. Cheong",
-   "abstract": "Leaf analysis is widely used to guide fertilization in fruit crops, but balance-based diagnostic norms for interpreting leaf nutrient concentrations have not been established for hardy kiwifruit (Actinidia arguta). This study tested whether optimal leaf nutrient concentrations differ between flowering and fruit enlargement, whether the Diagnosis and Recommendation Integrated System (DRIS) and Compositional Nutrient Diagnosis (CND) yield consistent diagnoses, and whether interannual variation affects diagnostic performance. Leaf nutrient and yield data were collected at flowering and fruit enlargement over three years from four cultivars in commercial orchards in Wonju, Korea, and norms, optimal concentrations, and sufficiency ranges were derived from high-yielding observations within each cultivar. Optimal concentrations differed between growth stages, particularly for Ca and Mg, and K optima were lower than previously reported for Actinidia. DRIS and CND showed similar apparent discrimination between high- and lower-yield observations (AUC, 0.68–0.81), which decreased to 0.64–0.77 in leave-one-orchard-out cross-validation. Beyond orchard differences, year explained 24% and 10% of the variation in leaf composition at flowering and fruit enlargement, respectively, with larger year effects for several micronutrients at flowering. These provisional norms provide a stage-specific basis for leaf nutrient diagnosis in hardy kiwifruit, pending independent validation in additional orchards and seasons.",
-   "url": "https://doi.org/10.3390/agronomy16232367"
-  },
-  {
-   "key": "doi:10.3389/fpls.2026.1991246",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "ac31e1dda367f1785ce7baa442fde1fa7bc1a2f3",
-   "doi": "10.3389/fpls.2026.1991246",
-   "pmid": "",
-   "title": "Anatomical, physiological, and metabolic trait adjustments in tea leaves under different intercropping systems: implications for ecological tea garden management",
-   "journal": "Frontiers in Plant Science",
-   "date": "2026-11-23",
-   "authors": "Zhao-Cheng Wang, Zhi-Peng Li, Ai-Min Wu, F. U. Haider, Hui-Hao Jin, Ye Qian",
-   "abstract": "Intercropping is widely used to promote sustainable tea cultivation, but how different companion-tree configurations are associated with tea leaf functional traits remains insufficiently understood. This study compared leaf trait responses across four tea-based intercropping systems. A replicated field experiment was conducted in a tea plantation in Zhejiang, China, comparing tea monoculture (CK), tea–persimmon (T+P), tea–pecan (T+H), and tea–persimmon–pecan (T+P+H), with three replicate plots per treatment. Leaf anatomical traits, stomatal density and dimensions, soluble protein, soluble sugars, starch, antioxidant-related indicators, and photosynthetic pigments were measured. Principal component analysis (PCA) was used to summarize multivariate trait variation. Intercropping generally reduced epidermal and mesophyll thickness. Relative to CK, T+P had 50.2% lower stomatal density but 32.8% longer and 35.7% wider stomata. It was also associated with 15.1%, 30.1%, and 17.4% higher soluble protein, soluble sugar, and starch concentrations, respectively, 79.6% higher total chlorophyll, and 12.1% lower malondialdehyde (MDA). In contrast, T+P+H showed the greatest mesophyll thinning and the highest MDA concentration. The first two PCA axes explained 55.77% of total trait variation and indicated clear multivariate differentiation between T+P and CK. These findings indicate that tea-based intercropping configurations are associated with coordinated changes in leaf anatomy, stomatal morphology, metabolism, oxidative status, and pigment profiles. Under the conditions examined, T+P showed the most balanced integrated leaf-trait profile, suggesting its potential for ecological tea-garden management. However, light environment, gas exchange, resource competition, yield, and process…",
-   "url": "https://doi.org/10.3389/fpls.2026.1991246"
-  },
-  {
-   "key": "doi:10.3390/cosmetics13060331",
-   "groups": [
-    "pine"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "c7b80bcd7d13680a0436515c868ba355c0f6a471",
-   "doi": "10.3390/cosmetics13060331",
-   "pmid": "",
-   "title": "Transcriptomic Effects of Pinus densiflora Needle Extract on Human Hair Follicle Dermal Papilla Cells: Estrogen- and Sterol-Related Signaling",
-   "journal": "Cosmetics",
-   "date": "2026-11-23",
-   "authors": "Hisako Iwahashi Ogawa, Aprill Kee Oliva Mizushima, F. Ferdousi, M. Nakajima, H. Isoda",
-   "abstract": "Pinus densiflora needle extract (PN) contains multiple constituents and has previously shown biological activities relevant to stress- and hormone-associated signaling; however, its molecular effects in human hair follicle dermal papilla cells (HFDPCs) remain incompletely understood. This study investigated PN-induced transcriptional responses in HFDPCs, with particular focus on follicle-related, estrogen-related, and sterol biosynthesis-associated pathways. Cell viability and the expression of ALPL, CTNNB1, and FGF1 were evaluated following treatment with PN and selected PN-derived components, while ESR1 expression was examined separately following PN treatment. Whole-genome microarray analysis was combined with pathway, protein–protein interaction, and gene set enrichment analyses, together with molecular docking targeting estrogen receptor alpha (ERα). PN did not markedly reduce HFDPC viability and significantly increased ALPL, CTNNB1, and FGF1 expression. Several PN-derived components partially reproduced these responses, whereas a five-compound mixture reproduced a broader range of the extract-associated gene expression changes. Transcriptomic analyses identified pathways related to growth regulation, Wnt, estrogen signaling, and steroid biosynthesis. Gene set enrichment analysis further identified significant enrichment of steroid biosynthesis accompanied by coordinated changes in sterol biosynthesis-related genes. PN treatment also significantly increased ESR1 expression as determined by RT-qPCR. PN-derived compounds showed weaker predicted ERα binding than 17β-estradiol, providing no evidence for strong direct interaction with ERα. Overall, PN induced coordinated transcriptional changes involving follicle-relevant, estrogen-related, and sterol biosynthesis-relat…",
-   "url": "https://doi.org/10.3390/cosmetics13060331"
-  },
-  {
-   "key": "doi:10.3390/foods15234199",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "e13ab53a4caf95809a906d6b59b3db8319f86c12",
-   "doi": "10.3390/foods15234199",
-   "pmid": "",
-   "title": "Volatile Organic Compounds from Trichoderma erinaceum J1-2 Suppress Alternaria alternata and Reduce Black Spot Rot and Quality Loss in Fresh Jujube During Storage",
-   "journal": "Foods",
-   "date": "2026-11-23",
-   "authors": "Qing-Yu Qi, Wen-Ying Hou, Shu-Rui Zhang, Hao-Ke Zhang, Hao-Chen Wang, Yu Li",
-   "abstract": "Black spot rot caused by Alternaria alternata is a major postharvest disease of fresh jujube, causing substantial economic losses, while chemical fungicide-based management faces increasing scrutiny. Here, strain J1-2 exhibited the strongest antifungal activity against A. alternata and was identified as Trichoderma erinaceum. Its volatile organic compounds (VOCs) were the major contributors to antifungal activity against A. alternata. This study evaluated the biocontrol potential of these VOCs against postharvest black spot rot in fresh jujube. VOC treatment disrupted hyphal and conidial structures of A. alternata in vitro and reduced lesion diameter by 38.27% in inoculated jujube fruits after 12 days of storage. VOC-treated fruits also showed higher levels of TSS, TA, and Vc than the control. Widely targeted metabolomics further profiled the metabolic responses of jujube fruits to VOC treatment, suggesting a redirection of phenylpropanoid carbon flux toward hydroxycinnamic acids and coumarins, a more than 3000-fold accumulation of the monoterpenoid (6E)-8-oxogeranial, and a reduction in membrane lipid peroxidation products. These findings indicate that T. erinaceum J1-2 VOCs are a promising biocontrol resource for suppressing postharvest black spot rot and reducing quality loss in fresh jujube.",
-   "url": "https://doi.org/10.3390/foods15234199"
-  },
-  {
-   "key": "doi:10.1186/s12870-026-10412-0",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "dd92e09c4ca7cb52b57522f9abe5ba8a930d9727",
-   "doi": "10.1186/s12870-026-10412-0",
-   "pmid": "",
-   "title": "Identification of white-mature to early-red transition during Ziziphus jujuba ‘Dongzao’ fruit ripening using integrated metabolomic and transcriptomic profiling",
-   "journal": "BMC Plant Biology",
-   "date": "2026-11-23",
-   "authors": "Ya-Lan Li, Yan Huang, Jia-Rui Li, Alimire Alimu, Juan Jin, Qing Hao",
-   "abstract": "Chinese jujube ( Ziziphus jujuba Mill.) is an economically important fruit-tree species, and Z. jujuba ‘Dongzao’ is a major fresh-market cultivar. This study aimed to characterize developmental changes associated with ripening of jujube fruit across the fruit-expansion (FE), white-mature (WM), early-red (ER), and full-red (FR) stages using untargeted liquid chromatography-high-resolution mass spectrometry (LC-HRMS) metabolite profiling, RNA sequencing, and physicochemical measurements. A total of 757 metabolite annotations and 7116 nonredundant differentially expressed genes were detected. The white-mature-to-early-red (WM-to-ER) transition yielded the largest number of differentially accumulated metabolites (323) and coincided with pronounced transcriptional changes. Therefore, this transition was regarded as the major molecular transition during ripening. Phenylpropanoid-flavonoid metabolism displayed branch-specific redistribution: The levels of several upstream phenolic and flavan-3-ol compounds peaked in the WM stage and declined thereafter, whereas the ZjANS1 expression increased from the WM stage to the ER stage. The levels of several lysophospholipids increased, whereas the levels of putatively annotated α-linolenic acid and jasmonic acid, together with representative jasmonate-biosynthetic transcripts, declined, indicating lipid remodeling rather than activation of jasmonate production. Across all 757 annotated metabolites, 83.1% of WM-to-ER changes were directionally concordant between the discovery and validation cohorts, representing the highest concordance among the three adjacent developmental transitions. Expression of selected MYB and bHLH transcription factor genes, WD40-encoding genes, and a WRI1-like AP2/ERF gene correlated with phenylpropanoid-flavon…",
-   "url": "https://doi.org/10.1186/s12870-026-10412-0"
-  },
-  {
-   "key": "doi:10.7161/omuanajas.1971226",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "a2caabb5e670964321399b5b8346270c4f988157",
-   "doi": "10.7161/omuanajas.1971226",
-   "pmid": "",
-   "title": "Subtropik Koşullarda Yabani ve Kültür Hünnaplarının (Ziziphus jujuba Mill.) Agromorfolojik Karakterizasyonu ve Aroma Profillerinin Belirlenmesi",
-   "journal": "anadolu journal of agricultural sciences",
-   "date": "2026-11-23",
-   "authors": "Orkun Deha Hancioğlu, Y. Polat, S. Comlekcioglu, Aydın Mızrak, B. İmrak, S. Kafkas",
-   "abstract": "Bu çalışmada, kültür ve yabani hünnap (Ziziphus jujuba Mill.) formlarının pomolojik özellikleri ve uçucu aroma profilleri karşılaştırılarak Çukurova Bölgesi ekolojik koşullarındaki performansları değerlendirilmiştir. Araştırma, 2022–2023 yıllarında Çukurova Üniversitesi Ziraat Fakültesi Bahçe Bitkileri Bölümü deneme alanında yürütülmüştür. Bulgular, kültür formlarının meyve ağırlığı (31.58 g), boyutları ve et/çekirdek oranı bakımından yabani formlara kıyasla daha üstün özellikler gösterdiğini ortaya koymuştur. Ağaç başına verim 6.11–6.55 kg arasında değişmiş ve formlar arasında belirgin bir farklılık saptanmamıştır. İki farklı SPME uç kullanılarak gerçekleştirilen uçucu bileşik analizlerinde ise aldehit ve asit bileşiklerinin öne çıktığı; hexanal, hexanoic acid, acetic acid ve decanoic acid bileşiklerinin her iki SPME ucu ile yapılan analizlerde de belirgin olduğu belirlenmiştir. Sonuçlar, kültür ve yabani hünnap formlarının pomolojik ve aromatik özelliklerinin karşılaştırılmasına yönelik bilimsel veri sağlamakta ve Çukurova Bölgesi’nde hünnap yetiştiriciliğinin geliştirilmesi, uygun genotiplerin seçilmesi ve meyve kalite özelliklerinin değerlendirilmesi açısından önem taşımaktadır.",
-   "url": "https://doi.org/10.7161/omuanajas.1971226"
   }
  ]
 }
