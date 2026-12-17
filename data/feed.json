@@ -1,15 +1,64 @@
 {
- "generated_at": "2026-12-16T20:37:25.316Z",
+ "generated_at": "2026-12-17T20:31:28.772Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 132,
- "errors": [
-  "europepmc:hardy-kiwi: HTTP 503"
- ],
+ "count": 133,
+ "errors": [],
  "items": [
+  {
+   "key": "doi:10.1007/s10499-026-02776-9",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "a643f67e552d34aa59576fd8cf637fd2a0c45414",
+   "doi": "10.1007/s10499-026-02776-9",
+   "pmid": "",
+   "title": "Effects of dietary bee-collected chestnut pollen on growth performance, ınnate ımmune responses, and antioxidant defense in european catfish (Silurus glanis) reared at different stocking densities",
+   "journal": "Aquaculture International",
+   "date": "2026-12-17",
+   "authors": "K. Köprücü, S. Köprücü, M. Yonar, S. M. Yonar, Ü. Ispir, S. Sılıcı",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s10499-026-02776-9"
+  },
+  {
+   "key": "doi:10.1093/jee/toag358",
+   "groups": [
+    "raspberry"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43198601",
+   "doi": "10.1093/jee/toag358",
+   "pmid": "43198601",
+   "title": "Comparison of the pest potential of 2 invasive fruit pests, Drosophila suzukii (Diptera: Drosophilidae) and Zaprionus indianus (Diptera: Drosophilidae).",
+   "journal": "",
+   "date": "2026-12-17",
+   "authors": "McCabe EA, Teets N.",
+   "abstract": "Invasive species are often noteworthy for the economic damage they cause, but secondary invaders that invade after a previous invasion are often overlooked and assumed to have less of an economic impact. Interactions between primary and secondary invaders can influence the extent of economic damage, and management considerations for 2 species may differ from those needed for a single species. Here, we assess crop injury caused by 2 invasive drosophilid flies, the major pest Drosophila suzukii (Matsumura, 1931) (Diptera: Drosophilidae; common name: spotted-wing drosophila), and the secondary invader Zaprionus indianus (Gupta, 1970) (common name: African fig fly), to determine how the presence of both species affects damage levels in raspberries (Rubus idaeus L.; Rosales: Rosacea) and blackberries (Rubus sp.). Specifically, while previous work demonstrates the ability of Z. indianus to colonize fruit in a laboratory, the extent to which it can colonize ripe, undamaged fruit in field settings is unclear. Using mesocosms in a greenhouse, we found that Z. indianus could infest fruit on its own, which led to increased damage. However, cages with D. suzukii had higher rates of infestation and damage levels. Field sampling and trapping revealed that D. suzukii is present earlier in the year and at higher infestation rates, but Z. indianus was occasionally caught in higher numbers in the fall and emerged out of undamaged fruit. Our results show that Z. indianus has the potential to be an economic pest in raspberry crops and should be considered when developing pest management plans.",
+   "url": "https://doi.org/10.1093/jee/toag358"
+  },
+  {
+   "key": "doi:10.20944/preprints202612.1593.v1",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "preprint",
+   "id": "PPR1394992",
+   "doi": "10.20944/preprints202612.1593.v1",
+   "pmid": "",
+   "title": "Valorization of Chestnut Shell and Pomegranate Peel into Footwear Biomaterials: Processing Routes, Material Performance and Validation Needs",
+   "journal": "Preprints.org",
+   "date": "2026-12-15",
+   "authors": "Zakynthinos G, Kiskira K, Gerolimos N, Azariadis P, Priniotakis G.",
+   "abstract": "Sweet chestnut shell and pomegranate peel are Mediterranean processing residues with potential uses in footwear, but their suitability depends on the fraction collected and the demands of the intended component. This structured narrative review grades published studies along two axes: feedstock identity and relevance to footwear. Evidence specific to sweet chestnut (Castanea sativa Mill.) pericarp is limited. Several studies used other species, spiny burrs or whole fruit, while others reported chestnut shell without identifying the species. Pomegranate peel (Punica granatum L.) has been incorporated into polymer composites, films and coated textiles. Coated and dyed fabrics offer plausible starting points for uppers and linings, although durability under flexing, abrasion and moisture exposure requires further testing. Across formulations, filler loading, dispersion, interfacial adhesion and moisture influence the balance between stiffness, strength and flexibility. None of the studies identified validated a footwear component made from either target residue. The review proposes a staged development programme linking feedstock specification and formulation screening to component and whole-shoe testing. Decisions on industrial adoption should account for processing yield and service life, with separate evidence supporting claims about vegan status, bio-based content, biodegradation and life-cycle impacts.",
+   "url": "https://doi.org/10.20944/preprints202612.1593.v1"
+  },
   {
    "key": "doi:10.59893/abud.26(1).003",
    "groups": [
@@ -145,6 +194,23 @@
    "authors": "Guang-Jun Gu, Ying-Hui Hu, Yue Yang, Hai-Dong Bu, Xing-Guo Li, Wen-Quan Yu",
    "abstract": "The AaMYB16 gene was isolated from Actinidia. arguta ‘Dahongpao’ for bioinformatics analysis, subcellular localization, heterologous transformation, transient overexpression, virus-induced gene silencing (VIGS), dual-luciferase reporter assay and GUS staining to explore its function. AaMYB16, an R2R3-MYB transcription factor, was found to negatively regulate anthocyanin biosynthesis. Overexpression (OE) of AaMYB16 reduced anthocyanin accumulation and suppressed the expression of AaF3GT, while silencing AaMYB16 had the opposite effect. The final results indicate that AaMYB16 represses the transcriptional activity of the AaF3GT promoter and downregulates its expression indirectly. This study clarifies the repressive role of AaMYB16 in fruit coloration and provides a theoretical basis for breeding red-fleshed A. arguta cultivars with stable color.",
    "url": "https://doi.org/10.3390/ijms272411313"
+  },
+  {
+   "key": "doi:10.1016/j.foodchem.2026.152692",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43192463",
+   "doi": "10.1016/j.foodchem.2026.152692",
+   "pmid": "43192463",
+   "title": "Rapid selection of Metschnikowia pulcherrima strains with distinct aroma profiles for persimmon wine via 46-isolate sensory-multicriterion ranking and volatile verification.",
+   "journal": "Food Chemistry",
+   "date": "2026-12-12",
+   "authors": "Sun Z, Li S, An P, Yang Y, Rao C, Zang X, Lv T, Liu Y, Sheng J, Li J, Wang S, Li L, Qin Y, Ye D.",
+   "abstract": "Aroma variation among non-Saccharomyces yeast strains can guide flavor modulation in fermentation. This study integrated Napping-based sensory clustering and the Analytic Hierarchy Process (AHP) to evaluate 46 Metschnikowia pulcherrima isolates in persimmon wine. Ranking within sensory groups by colony aroma and fermentation kinetics identified six candidates with diverse aroma profiles. In the independent batch, five of six candidates retained their initial Napping-derived aroma classes. GC-MS revealed significant strain-specific differences in volatile production. WM3 produced 61.82 mg/L of 2-phenylethanol, nearly 40 times the concentration in the XX11 control (1.58 mg/L). A Random Forest model classified Napping-derived aroma classes from e-nose responses in the independent batch, achieving a macro-F1 of 0.758 ± 0.034 across five random splits. SHAP analysis showed consistent sensor-importance rankings between training and external datasets. This workflow enables efficient selection of M. pulcherrima strains with distinct aroma profiles, supporting instrumental-sensory mapping for objective, aroma-oriented strain screening.",
+   "url": "https://doi.org/10.1016/j.foodchem.2026.152692"
   },
   {
    "key": "t:genomic selection in conifers a critical review on progress and challenges",
@@ -2202,57 +2268,6 @@
    "authors": "Wright J, Tonra C, Wilson C, Matthews S.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811752/?tool=EBI"
-  },
-  {
-   "key": "doi:10.3390/methane5040041",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "2a6de4907fad001bcb75033530e8df852bc80ff6",
-   "doi": "10.3390/methane5040041",
-   "pmid": "",
-   "title": "Low-Dose Tannin Supplementation in Grazing Cow–Calf Pairs: Methane Emissions, Nitrogen Status, and Performance",
-   "journal": "Methane",
-   "date": "2026-11-25",
-   "authors": "Horacio P. Blanchard, B. I. Muzzo, N. Dilorenzo, S. Lagrange, Xin Dai, C. Cabral",
-   "abstract": "Declining forage quality may constrain nutrient supply and increase enteric methane (CH4) emissions in grazing cow–calf systems. Over 2 yr, 24 Angus cow–calf pairs/yr grazed smooth bromegrass and received 1 kg/cow/day dried distiller’s grains with solubles (Control) or the same supplement plus 65 g/cow/d of a quebracho–chestnut tannin extract blend (TT; 3 paddocks/treatment). Following baseline, cattle grazed three 14 d periods as forage quality declined. Treatment did not affect standing herbage biomass, urinary or fecal N responses, or cow–calf performance (p > 0.05). Blood urea nitrogen and fecal ADF showed treatment × period interactions (p 0.05), although both declined across periods (p 0.05). These differences warrant further evaluation across broader inclusion rates and greater paddock replication to assess potential gains in nutrient use and environmental efficiency in cow–calf systems grazing progressively nutrient-limited grass monocultures.",
-   "url": "https://doi.org/10.3390/methane5040041"
-  },
-  {
-   "key": "doi:10.3390/foods15234236",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "d187b2e71a2d7be7bd7be1970c4199acde317c09",
-   "doi": "10.3390/foods15234236",
-   "pmid": "",
-   "title": "Moisture Migration Kinetics and Texture Evolution Mechanism of Persimmon Slices Dried by Heat Pump",
-   "journal": "Foods",
-   "date": "2026-11-25",
-   "authors": "Yu-Feng Huang, Xiao-Xian Tang, Zhaokun Xian, A. Ren, Zhen-Hua Duan, Qiao Zhang",
-   "abstract": "Persimmon slices were used to elucidate the coupling mechanism among process parameters, moisture migration, microstructure, and macroscopic quality during heat pump drying and to determine suitable parameters. LF-NMR and MRI non-destructively characterized moisture state, distribution, and migration kinetics at 50, 60, and 70 °C and thicknesses of 2, 3, and 4 mm. LF-NMR distinguished free, immobilized, and bound water; dry-basis moisture content correlated linearly with total peak area (R2 > 0.96, p < 0.01). MRI revealed non-uniform dehydration from exterior to interior. Higher temperature and thinner slices enhanced mass transfer and shortened drying. Color showed a significant temperature–thickness interaction (p < 0.05), with weaker temperature-induced deterioration in thin slices; hardness and adhesiveness depended mainly on thickness (p < 0.05). At 60 °C and 2 mm, ∆E was lowest (19.41), with drying time 37.5% shorter than at 50 °C. High drying parameters may disrupt cellular structure, damage tannin cells, and cause pore expansion and shell formation, exacerbating quality deterioration. The shift from rapid free-water evaporation to slow bound-water diffusion explains the later decline in drying rate and microstructure densification. This study provides a basis for precise optimization of heat pump drying of persimmon slices and for moisture regulation and quality control in similar fruits and vegetables.",
-   "url": "https://doi.org/10.3390/foods15234236"
-  },
-  {
-   "key": "doi:10.3389/fpls.2026.1984287",
-   "groups": [
-    "dus-pvp"
-   ],
-   "cat": "pvp",
-   "source": "semanticscholar",
-   "id": "d7b363d49eebd7e7bb972228d200c5dcdc8d49c5",
-   "doi": "10.3389/fpls.2026.1984287",
-   "pmid": "",
-   "title": "Morphological diversity dynamics and potential breeding selection signals in chrysanthemum varieties assessed by DUS testing characteristics",
-   "journal": "Frontiers in Plant Science",
-   "date": "2026-11-25",
-   "authors": "La-Mei Zhang, Qin-Zheng Zhao, Cai-Ling Teng, Zong-Ze Yao, Ju-Xiang Qiao, Jia-Ying Li",
-   "abstract": "Chrysanthemum has a long cultivation history in China, with rich phenotypic diversity and considerable ornamental and economic value. In this study, we observed and statistically analyzed 608 morphologically diverse chrysanthemum varieties tested in Yunnan over the past decade based on 31 characteristics (including multiple expression states) specified in GB/T 19557.19-2018, Guidelines for the conduct of tests for distinctness, uniformity and stability—Chrysanthemum. This study aimed to reveal the dynamics of morphological diversity, shifts in breeding-selection directions, trait stability, and varietal-succession patterns in chrysanthemum breeding over the past decade. Frequency distribution analysis showed that most qualitative traits remained stable across four time periods without strong directional selection, retaining abundant phenotypic variation among varieties. Quantitative-trait analysis indicated that leaf length and leaf width showed minimal inter-annual variation, making them the most reliable indicators for DUS testing; plant height fluctuated substantially, whereas ray-floret length and width declined continuously, suggesting a potential breeding selection signal toward compact plant architecture and smaller flower structures. Cluster analysis identified four successive temporal groups of chrysanthemum varieties reflecting breeding succession. Correlation and principal-component analyses demonstrated that leaf length and leaf width were highly positively correlated, plant height was negatively correlated with the bushy plant-type trait, and flower-color-related traits were relatively independent. These findings indicate that chrysanthemum varieties harbor high morphological diversity and can be effectively discriminated using DUS testing traits. This stud…",
-   "url": "https://doi.org/10.3389/fpls.2026.1984287"
   }
  ]
 }
