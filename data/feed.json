@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T20:31:28.772Z",
+ "generated_at": "2026-12-18T20:31:34.062Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 133,
+ "count": 121,
  "errors": [],
  "items": [
   {
@@ -22,7 +22,7 @@
    "journal": "Aquaculture International",
    "date": "2026-12-17",
    "authors": "K. Köprücü, S. Köprücü, M. Yonar, S. M. Yonar, Ü. Ispir, S. Sılıcı",
-   "abstract": "",
+   "abstract": "This study evaluated the effects of dietary bee-collected chestnut pollen (Castanea sativa) on growth performance, feed utilization, hematological characteristics, innate immune responses, and antioxidant defense in European catfish (Silurus glanis) reared under different stocking densities. A total of 600 fish (initial body weight: 99.0 ± 1.0 g) were randomly assigned to a 2 × 4 factorial design with two initial stocking densities (6.6 and 9.9 kg m⁻3, corresponding to 20 and 30 fish per tank, respectively) and four dietary treatments: a control diet and diets (D1, D2, and D3) supplemented with 1%, 2%, or 4% chestnut pollen. Each treatment combination had three replicate tanks, and the feeding trial lasted 60 days. Bee-collected chestnut pollen contained 21.30 ± 0.03% crude protein and 1.74 ± 0.64% crude lipid. The major unsaturated fatty acids were oleic acid (32.88%), margaroleic acid (15.49%), linoleic acid (11.91%), arachidonic acid (6.07%), and α-linolenic acid (5.80%), expressed as percentages of total fatty acids. The pollen also exhibited substantial phenolic content (462.2 ± 39.14 mg gallic acid equivalents 100 g⁻1) and antioxidant capacity. Dietary supplementation significantly improved growth performance and feed utilization, as reflected by lower feed conversion ratios and higher protein efficiency ratios under both stocking-density conditions (P < 0.05). Dietary supplementation also enhanced innate immune responses, as evidenced by increased leukocyte count, nitroblue tetrazolium reduction activity, total protein, immunoglobulin M, myeloperoxidase activity, lysozyme activity, and bactericidal activity (P < 0.05). Furthermore, supplementation reduced malondialdehyde concentrations and increased superoxide dismutase, catalase, glutathione peroxidase, and redu…",
    "url": "https://doi.org/10.1007/s10499-026-02776-9"
   },
   {
@@ -123,7 +123,7 @@
    "title": "Electrochemical analysis of albumin using green-synthesized silver nanoparticles and their biological potential",
    "journal": "Journal of Electrochemical Science and Engineering",
    "date": "2026-12-14",
-   "authors": "J. Werle, B. Hosnedlová, A. Pholosi, K. Kotaška, Carlos Fernandez, E. Klapková",
+   "authors": "J. Werle, B. Hosnedlova, A. Pholosi, K. Kotaška, Carlos Fernandez, E. Klapková",
    "abstract": "Electrochemical methods are sensitive tools for the characterization of biomolecules and are especially well suited to proteins bearing thiol and disulfide groups. Silver nanoparticles (AgNPs) have gained significant interest because of their combined antibacterial and antitumour activity, and their biological behaviour depends strongly on the protein corona that forms on their surface. In this work, the Brdička reaction is used to verify and quantify the albumin corona formed on green-synthesized AgNPs and to relate that surface functiona­lization to their biological activity. The aim of this study was to prepare AgNPs by green synthesis with aqueous extracts of wormwood (Artemisia absinthium; AgNPs/A) and rasp­berry (Rubus idaeus; AgNPs/R), coat them with bovine serum albumin (BSA), and evaluate their antibacterial and antitumour effects. Surface modification with albumin was studied using the Brdička reaction, which detected albumin with a limit of detection of 10 ng mL-1, a limit of quantification of 33 ng mL-1 and good linearity (r = 0.9955). The bound albumin corres­ponded to 0.2-0.3 wt.% of the AgNP mass. The minimum inhibitory concentrations (MICs) of AgNPs/A were 10 and 50 µg mL-1 against Staphylococcus aureus and Escherichia coli, respec­tively and BSA coating lowered this antibacterial activity. The antitumour effect, evaluated on the MCF7 breast-cancer cell line by MTT assay, was most pronounced for AgNPs/A (IC₅₀ = 2.5±0.2 µg mL-1), followed by AgNPs/A/BSA/24 h/25 °C (IC₅₀ = 8.7 ± 1.4 µg mL-1), whereas AgNPs/R and its BSA modifications showed little to no cytotoxicity. BSA coating modulated these effects and lowered the haemolytic activity of AgNPs/A to below 5 %.",
    "url": "https://doi.org/10.5599/jese.3580"
   },
@@ -519,6 +519,23 @@
    "url": "https://doi.org/10.1371/journal.pone.0364368"
   },
   {
+   "key": "doi:10.3390/insects17121284",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43202429",
+   "doi": "10.3390/insects17121284",
+   "pmid": "43202429",
+   "title": "Correction: Ren et al. Repeat-Rich Architecture and Gene Duplication Characterize the Expanded Genome of the Chestnut Gall Wasp. &lt;i&gt;Insects&lt;/i&gt; 2026, &lt;i&gt;17&lt;/i&gt;, 1047.",
+   "journal": "Insects",
+   "date": "2026-12-08",
+   "authors": "Ren YS, Lv AK, Zeng Y, Zhu DH.",
+   "abstract": "The authors wish to make the following correction to this paper: [...].",
+   "url": "https://doi.org/10.3390/insects17121284"
+  },
+  {
    "key": "doi:10.18690/agricsci23.2.2",
    "groups": [
     "chestnut"
@@ -534,23 +551,6 @@
    "authors": "T. Unuk, Karin Glazer, A. Vogrin, Nina Tojnko",
    "abstract": "The study focuses on the identification of different types of honey (linden, floral, chestnut, and fir) and the evaluation of their sensory attributes, including consistency, colour, clarity, odour, taste, aftertaste, and overall impression. Sixty-five panellists were divided into four age groups ( 61 years). The highest accuracy in honey type identification was observed among panellists aged 21–40 years, followed by those aged >61 years. Age had a statistically significant influence on the evaluation of clarity, consistency, and aftertaste. Panellists aged >61 years most frequently selected chestnut honey, characterized by astringency, spiciness, and a long, slightly bitter aftertaste, as their first choice, while showing lower preference for the more delicate floral and linden honeys. In contrast, younger panellists (<20 and 21–40 years) more often selected floral, linden, and chestnut honey and were generally less critical in their evaluations. Gender did not significantly influence the assessment of the selected sensory attributes or the accuracy of honey type identification.",
    "url": "https://doi.org/10.18690/agricsci23.2.2"
-  },
-  {
-   "key": "doi:10.3390/insects17121284",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "64ff4ab6c172ec068f5e7be02f8608b8a70bc136",
-   "doi": "10.3390/insects17121284",
-   "pmid": "",
-   "title": "Correction: Ren et al. Repeat-Rich Architecture and Gene Duplication Characterize the Expanded Genome of the Chestnut Gall Wasp. Insects 2026, 17, 1047",
-   "journal": "Insects",
-   "date": "2026-12-08",
-   "authors": "Ye-Song Ren, An-Kang Lv, Yang Zeng, Dao-Hong Zhu",
-   "abstract": "The authors wish to make the following correction to this paper: [...]",
-   "url": "https://doi.org/10.3390/insects17121284"
   },
   {
    "key": "doi:10.3390/foods15244431",
@@ -2064,210 +2064,6 @@
    "authors": "Shah Z, Hafsa H, Khan M, Shah L, Ali W, Ali B, Matinise N, Shaheen K.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13810522/?tool=EBI"
-  },
-  {
-   "key": "doi:10.1002/ece3.74769",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43101864",
-   "doi": "10.1002/ece3.74769",
-   "pmid": "43101864",
-   "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays (&lt;i&gt;Cyanocitta cristata&lt;/i&gt;).",
-   "journal": "Ecology and Evolution",
-   "date": "2026-11-26",
-   "authors": "Wright JR, Tonra CM, Wilson CC, Matthews SN.",
-   "abstract": "Scatter-hoarding by rodents and birds is a key seed dispersal mutualism shaping forest ecosystems dominated by oaks (genus Quercus ) in eastern North America. Two processes of forest change, the ongoing decline of oak and the anticipated reintroduction of American chestnut ( Castanea dentata ; hereafter chestnut), are likely to be strongly influenced by the caching behavior of scatter-hoarding species. One of the most important long-distance dispersers of acorns and chestnuts in eastern North America is the Blue Jay ( Cyanocitta cristata ; hereafter jays). In this study, we assess the seed dispersal effectiveness of jays for chestnut and two species of oak common to the central Appalachians, white oak ( Quercus alba ) and black oak ( Quercus velutina ). We use radio telemetry of tagged seeds to track the initial fate of seeds taken by jays, and to locate cache sites. By planting seeds at cache sites and paired random locations we determine cache site habitat preferences of jays, and track the pilferage rates, germination, stem emergence, and seedling growth of planted seeds. Jays preferred to cache in shrubby early-successional habitat, and cached the three seed species at similar rates (~35%). Dispersal effectiveness was strongly limited by pilferage rates (> 80%), and first-year seedling survival of cached seeds was 2.6% for white oaks, 3.8% for black oaks, and 6.2% for chestnuts. Seed shadows of jay-dispersed seeds did not differ between the tree species, and most cache sites were located within 150 m of the origin sites (max dispersal distance = 460 m). We found some marginal support for the directed dispersal hypothesis, as stem emergence for both oak species was greater at cache sites than random sites. Overall, our results support the idea that jay scatter-hoardi…",
-   "url": "https://doi.org/10.1002/ece3.74769"
-  },
-  {
-   "key": "doi:10.3389/fvets.2026.1986041",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "edeba625c3bdf4d4dea7632a2576534f75694c88",
-   "doi": "10.3389/fvets.2026.1986041",
-   "pmid": "",
-   "title": "The preparation of tannin extracts from different sources and their effects on the growth performance, serum biochemistry, intestinal morphology, and cecal microbial diversity of weaned piglets",
-   "journal": "Frontiers in Veterinary Science",
-   "date": "2026-11-26",
-   "authors": "Jun Xu, Cheng-Zhen Hu, Liang-Liang Zhang, Li-Ming Lu, Li-Ping Deng, Cong Hu",
-   "abstract": "This study prepared tannin extracts from chestnut burr, gallnut, and chestnut wood via aqueous extraction and characterized their components using HPLC. Gallnut extract had the highest tannin (89.13%) and total polyphenol (92.68%) contents, followed by chestnut-wood extract (79.92% and 79.94%), while chestnut-burr extract exhibited the lowest contents (43.13% tannin and 52.46% total polyphenol). A total of 120 weaned piglets were assigned to five treatments: basal diet (CON), basal diet supplemented with zinc oxide (ZnO), chestnut-burr tannin (CBT), gallnut tannin (GNT), and chestnut-wood tannin (WBT). All three tannin extracts significantly increased final body weight and average daily gain, while reducing feed conversion ratio and diarrhea rate ( p < 0.05), with WBT further improving average daily feed intake ( p < 0.05). For serum biochemistry, GNT reduced ALT, TC, LDL-C and TG, whereas CBT and WBT decreased serum TG ( p < 0.05). All tannin treatments enhanced antioxidant capacity and immune function, and inhibited pro-inflammatory cytokines (TNF-α, IL-1β). Specifically, CBT and WBT reduced IL-6, while WBT elevated anti-inflammatory IL-4 and IL-10 ( p < 0.05). Morphologically, the three tannin extracts improved duodenal villus height and villus-crypt ratio, and CBT optimized jejunal intestinal morphology ( p < 0.05). At the molecular level, CBT inhibited jejunal Keap1 , TNF-α and IL-1β expression and activated Nrf2/HO-1 pathway and tight junction genes ( p < 0.05). Additionally, dietary tannins did not alter cecal microbial alpha-diversity but reshaped microbial β-diversity and key bacterial taxa. In conclusion, chestnut-derived tannins, especially WBT, effectively improved growth performance, relieved weaning-induced oxidative stress and inflammation, protected inte…",
-   "url": "https://doi.org/10.3389/fvets.2026.1986041"
-  },
-  {
-   "key": "doi:10.3390/ani16233772",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "6a3565c43335017445bf64fd97532a8f45d781bf",
-   "doi": "10.3390/ani16233772",
-   "pmid": "",
-   "title": "Plant Extracts and Gut Health in Weaned Piglets: Linking Exposure, Host Responses, and Microbial Function",
-   "journal": "Animals",
-   "date": "2026-11-26",
-   "authors": "Lin-Feng Zhou, Hong-Zhi Wu, Jian Fu, Kai Wang, Cheng-Jun Hu, Ren-Long Lv",
-   "abstract": "Plant extracts can improve selected intestinal outcomes in weaned piglets, but similar host responses are frequently interpreted as evidence of a shared mechanism despite differences in preparation and exposure. This narrative review evaluates feeding studies through the relationships among extract identity, intestinal exposure, host responses, microbial function, and clinical outcomes. It distinguishes three potentially overlapping explanations: direct host effects, microbial functional contributions, and responses associated with altered intake or nutrient utilization. Essential oils, crude herbal extracts, and enriched multicomponent fractions are included; whole biomass, fungal extracts, and purified single compounds are excluded from extract-efficacy evidence. Comparative examples reveal that reduced diarrhea need not coincide with greater gain, and greater gain need not establish improved digestive efficiency. Changes in NF-κB- or Nrf2-related measurements identify responding host processes but do not distinguish upstream causes. Joint microbial and metabolite measurements narrow candidate mechanisms, whereas auxiliary transfer and cell experiments support specific links within their tested models. The synthesis identifies unresolved attribution in combination products and separates missing measurements from unchanged outcomes. Licorice flavonoids reduced diarrhea scores without a significant gain response. Rosemary extract at 200 mg/kg increased daily gain and feed intake without significantly changing the feed-to-gain ratio (F/G). High chestnut-tannin inclusion reduced diarrhea at the expense of gain. These findings support product selection against a specified clinical or production endpoint.",
-   "url": "https://doi.org/10.3390/ani16233772"
-  },
-  {
-   "key": "doi:10.1186/s42483-026-00476-z",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "6004a92e3c25638b1789e476ae3af0108f63df8d",
-   "doi": "10.1186/s42483-026-00476-z",
-   "pmid": "",
-   "title": "A BrlA-independent regulatory axis mediated by CpflbC coordinates growth, sporulation, and pathogenicity in Cryphonectria parasitica",
-   "journal": "Phytopathology Research",
-   "date": "2026-11-26",
-   "authors": "Wei-Ye Qin, Xiao-Ling Ma, Zi-Qi Zhao, Jin-Zi Wang, Tao Huang, Feng-Hao Xu",
-   "abstract": "Asexual reproduction is a vital survival strategy for pathogenic fungi, enabling rapid dissemination, and host colonization. Among the regulatory elements governing these processes, C2H2 zinc finger proteins have emerged as key transcriptional modulators coordinating fungal development and stress adaptation. In this study, we demonstrate that the C2H2 zinc finger transcription factor CpflbC serves as a master regulator of both asexual differentiation and pathogenicity in the chestnut blight fungus Cryphonectria parasitica through integrated genetic methods and transcriptomic analysis. Specifically, targeted deletion of CpflbC caused marked phenotypic defects: a 53% reduction in conidial yield, delayed spore germination (46% longer median germination time), and impaired pathogenicity (53% smaller cankers than wild-type). Moreover, the ΔCpflbC mutant exhibited altered colonial morphology, reduced growth rate, and increased sensitivity to oxidative and cell wall stresses. The transcriptomic profiling of the ΔCpflbC mutant obtained 3794 differentially expressed genes compared with EP155, with enrichment in oxidoreductase activity, membrane transport, and DNA replication pathways. Importantly, our results proved that CpflbC can regulate the expression of key developmental regulators CpabaA directly, thereby establishing a BrlA-independent regulatory hub. Further gene function studies showed that the expression level change of either CpabaA or CpwetA recapitulated the sporulation defects and pathogenicity attenuation observed in CpflbC deletion strains, confirming their position as the downstream effectors of CpflbC. In brief, these collective findings suggest that CpflbC is an integrative hub that synchronizes developmental programs with environmental stress responses in C. …",
-   "url": "https://doi.org/10.1186/s42483-026-00476-z"
-  },
-  {
-   "key": "doi:10.3389/fpls.2026.1904846",
-   "groups": [
-    "pear-wild"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "018de5cb10b0e9de643f5f2b2a7af47e74fec1b2",
-   "doi": "10.3389/fpls.2026.1904846",
-   "pmid": "",
-   "title": "Complete chloroplast genome of Pyrus pyrifolia ‘Jindingxiehuasu’ (Rosaceae): insights into its genetic features and phylogenetic relationships",
-   "journal": "Frontiers in Plant Science",
-   "date": "2026-11-26",
-   "authors": "Jie Yang, Xiao-Lin Song, Zi-Ruo Huang, Ning Ren, Shuang Han, Yan-Lei Liu",
-   "abstract": "Pyrus pyrifolia ‘Jindingxiehuasu’ is an economically important Asian pear cultivar widely grown in Ningling County, China. We assembled and characterized its complete chloroplast genome and compared it with other pears and Rosaceae plastomes. The 159,885-bp genome has a typical quadripartite structure and contains 127 annotated genes: 83 protein-coding genes, 36 tRNA genes, and 8 rRNA genes. In an initial chloroplast phylogeny, ‘Jindingxiehuasu’ occurred near several P. pyrifolia and P. bretschneideri cultivars. Expanded Rosaceae and Pyrus - Malus phylogenies provided a broader context for this plastid lineage. Plastome structure and gene order were largely conserved across the compared pears, although small differences occurred at single-copy/inverted-repeat boundaries. The 72 simple sequence repeats were predominantly A/T-rich and concentrated in the large single-copy region. Codon use favored A- or U-ending codons, and nucleotide diversity highlighted the ndhC - trnM - atpE and trnR - atpA intervals as candidate variable regions. An annotation comparison of 63 pear and apple accessions found 73 gene labels recorded in every sample and 46 labels with incomplete sample coverage; apparent missing records require sequence-level validation. Together, these analyses place ‘Jindingxiehuasu’ within a broader Pyrus chloroplast lineage, reveal substantial conservation of plastome structure and gene content among pears, and identify variable regions and gene annotations for further investigation. The new plastome and expanded comparisons provide a foundation for pear germplasm characterization, marker development, and studies of chloroplast genome evolution.",
-   "url": "https://doi.org/10.3389/fpls.2026.1904846"
-  },
-  {
-   "key": "doi:10.1016/j.jpba.2026.117815",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43126044",
-   "doi": "10.1016/j.jpba.2026.117815",
-   "pmid": "43126044",
-   "title": "Integrated characterization, single-marker-normalized profiling, and preliminary bioactivity evaluation of oligosaccharides from Ziziphi Spinosae Semen.",
-   "journal": "",
-   "date": "2026-11-26",
-   "authors": "Zhang X, Liu X, Cao J, Zhang M, Tian M, Liu Y, Liang C, Yao J, Liu R, He B.",
-   "abstract": "Ziziphi Spinosae Semen (ZSS), the dried mature seeds of Ziziphus jujuba Mill. var. spinosa (Bunge) Hu ex H.F. Chou (Rhamnaceae), is consumed as both a food and medicinal material. However, systematic characterization of its low-molecular-weight oligosaccharides remains limited. In this study, a ZSS oligosaccharide fraction was obtained by ethanol precipitation and ultrafiltration, and characterized using high-performance anion-exchange chromatography with pulsed amperometric detection (HPAEC-PAD), gel permeation chromatography, and ultra-high-performance liquid chromatography coupled with quadrupole time-of-flight mass spectrometry (UHPLC-Q-TOF-MS). HPAEC-PAD analysis described the overall monosaccharide composition of the hydrolysed bulk fraction, whereas accurate-mass and MS/MS evidence supported the tentative assignment of 33 oligosaccharide components. Component 19 (m/z 341.1089) was confirmed as maltose using an authentic standard and quantified using an authentic-standard external calibration curve. Five additional concentration-dependent signals were evaluated using maltose-normalized relative responses rather than analyte-specific absolute concentrations. Six independent preparations from the same raw-material batch were used to assess preliminary preparation-process consistency. Multicolored assessment of the analytical procedure yielded an AGREE score of 0.42, an Analytical Eco-Scale score of 86, a BAGI score of 75.0, and an RGB12 overall white score of 64.2. In an acute E. coli challenge model, pretreatment was associated with a lower 72-h mortality proportion and altered host-response endpoints. Pooled plasma from treated rats produced cell-type-dependent viability effects. These findings provide a bounded analytical framework and preliminary biological obse…",
-   "url": "https://doi.org/10.1016/j.jpba.2026.117815"
-  },
-  {
-   "key": "doi:10.1039/d6ra07330a",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43101629",
-   "doi": "10.1039/d6ra07330a",
-   "pmid": "43101629",
-   "title": "Biosynthesized jujube mediated trimetallic (Ag-Zn-Mn) nanoparticles supported on graphene oxide: new tyrosinase inhibitors with environmental remediation applications.",
-   "journal": "RSC Advances",
-   "date": "2026-11-26",
-   "authors": "Shah Z, Hafsa H, Khan M, Shah L, Ali W, Ali B, Matinise N, Shaheen K.",
-   "abstract": "A novel green and eco-friendly procedure for the synthesis of Ziziphus mauritiana Lam. based trimetallic silver-zinc-manganese supported on graphene oxide (ZML-AZM@GO) nanoparticles (NPs) has been developed. The study focuses on the successful use of the stem extract of ZML as a natural reducing and stabilizing agent. The synthesis of the NPs has been confirmed with the help of various analytical techniques like UV-vis spectroscopy, FTIR, XRD, EDX, TGA, and SEM analysis. These techniques successfully revealed that a homogeneous combination of crystallite Ag, ZnO, and MnO, NPs has been produced over the partly exfoliated structure of GO. TGA illustrated improved thermal stability whereas SEM images showed that the amount of GO makes the nano-sheets uniform porous structures with less aggregation. The ZML-AZM@GO, NPs illustrated satisfactory catalytic activity in the reduction of risky nitro-aromatic pollutants like 2-nitrophenol, 4-nitrophenol, 4-nitroaniline, picric acid, and 2,4-dinitrophenyhydrazone, showing reduction effectiveness of around 99 percent within just a few minutes after the addition of NaBH 4 . Also, the NPs exhibited excellent catalytic action during the breakdown of many organic dyes like methylene blue, methyl orange, rhodamine B, crystal violet, brilliant green, eosin Y, and indigo carmine, showing degradation efficiency ranged from (97-98) percent. The NPs were shown to work efficiently against a mixture of organic pollutants. Also, besides its catalytic property, the biosynthesized NPs have shown a remarkable in vitro inhibitory effect against both human and fungal tyrosinase with no toxicity, confirming its applicable biopharmaceutical properties. High multifunctional activity is displayed with the contribution of effective linking of Ag-Zn-Mn-NPs…",
-   "url": "https://doi.org/10.1039/d6ra07330a"
-  },
-  {
-   "key": "doi:10.70114/acmsr.2026.9.1.p178",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "837564c6d18c2910db8c76c8c7dd254e3d45b1f8",
-   "doi": "10.70114/acmsr.2026.9.1.p178",
-   "pmid": "",
-   "title": "Determination of Allantoin Content in Children's Wheat Jujube Chewing Tablets by Capillary Electrophoresis",
-   "journal": "Advances in Computer and Materials Scienc Research",
-   "date": "2026-11-26",
-   "authors": "Li-Kun Han, Hai-Xing Liu, Wen-Jing Xu, Yan-Fang Huo",
-   "abstract": "The paper investigated the determination of allantoin content in Children's wheat jujube chewing tablets using capillary electrophoresis. The buffer was 30 mmol/L borax solution. The voltage was 16 kV and UV detection wavelength was 224 nm. The allantoin content in Children's wheat jujube chewing tablets was 0.0324 mg/g(RSD=8.56%)(n=6). The recovery of allantoin in Children's wheat jujube chewing tablets sample was in the range of 82.9%-115.1% (n=7). The average recovery was 101.5%(n=7). The new method is fit for the determination of allantoin content in Children's wheat jujube chewing tablets.",
-   "url": "https://doi.org/10.70114/acmsr.2026.9.1.p178"
-  },
-  {
-   "key": "doi:10.56093/ijas.v79i12.2562",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "2b6487dc8750f8929dba700cc3f896e2562f5860",
-   "doi": "10.56093/ijas.v79i12.2562",
-   "pmid": "",
-   "title": "Genetic parameters, character association and path analysis for fruit yield and itscomponents in ber (Ziziphus mauritiana)",
-   "journal": "Indian Journal of Agricultural Sciences",
-   "date": "2026-11-26",
-   "authors": "Navjot Navjot, K. Brar, V. Mittal, A. Thakur, R. Dalal",
-   "abstract": "An experiment was carried out during 2002–07 to assess the nature and genetic parameters and their utilization to develop superior genotypes of Indian jujube (Ziziphus mauritiana Lamk.) for Punjab region. The high estimates (>15%) of genotypic co-efficient of variation (GCV) recorded for stone weight, fruit weight, pulp stone ratio, fruits yield/plant, total soluble salts and fruit length, indicated the presence of adequate genetic variation among the genotypes and suitability of these attributes for further improvement by selection. The characters, like stone weight, fruit weight, pulp stone ratio, fruit yield/plant and total soluble salts showed high heritability estimates coupled with high genetic advances. It can therefore be inferred that these traits are under the control of additive gene action and phenotypic selection for their improvement may be effective. The estimates of correlation co-efficients showed positive significant association of fruits yield/plant with pulp percentage (0.5476) and pulp:stone ratio (0.5329), while it was negatively associated with stone weight (–0.5166) and total soluble salts (–0.3567). Path analysis revealed that fruit weight (0.6381), followed by pulp percentage (0.5050) and total soluble salts (0.4997) had quite high direct effects on fruit yield. Fruit weight showed indirect contribution via fruit length (0.3378), fruit breadth (0.4463), pulp percentage (0.4284) and pulp stone ratio (0.4115), indicating that fruit weight is the major contributor towards fruit yield/plant.",
-   "url": "https://doi.org/10.56093/ijas.v79i12.2562"
-  },
-  {
-   "key": "doi:10.1016/j.molp.2026.11.011",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43099931",
-   "doi": "10.1016/j.molp.2026.11.011",
-   "pmid": "43099931",
-   "title": "Development of Rubus hirsutus as a woody-plant model system.",
-   "journal": "",
-   "date": "2026-11-26",
-   "authors": "Liu H, Chen R, Zeng Z, Xu D, Wang L, Liu J, Zhang Y, Chen H, Liu Z, He Y, Liang M, Zhang T, Shang J, Zhao Q, Yuan YW, Ning G.",
-   "abstract": "Model systems for long-lived woody plants are urgently needed to accelerate research in plant, evolutionary, and synthetic biology. Ideal model systems should combine well-annotated genomes with robust, user-friendly transformation and genome-editing platforms, as well as efficient strategies for multigene pyramiding. Here, we established a model system based on the woody shrub hirsute raspberry (Rubus hirsutus). First, we de novo assembled two telomere-to-telomere (T2T) Rosoideae genomes. Transcriptomic and pan-genomic analyses revealed extensive gene-level and genome-level diversification within these Rosoideae genomes, underpinning remarkable phenotypic variation across hundreds of wild species and thousands of cultivars. We then developed a leaf-based, tissue-culture-free, antibiotic-free transformation method and an Agrobacterium rhizogenes-mediated gene editing approach for R. hirsutus. We used these methods to establish an efficient sequential transformation strategy for multigene pyramiding and also generated early-flowering transgenic lines of R. hirsutus. Using our newly designed system, we rapidly and stably transformed R. hirsutus with approximately 500 genes and functionally characterized a series of genes and regulatory networks. This de novo-designed, long-lived woody-plant model system, which was derived from phylogenetically close but taxonomically diverse lineages, should greatly accelerate the advancement of our fundamental knowledge and advance translational research in plants.",
-   "url": "https://doi.org/10.1016/j.molp.2026.11.011"
-  },
-  {
-   "key": "doi:10.3390/f17121431",
-   "groups": [
-    "oak"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "e22de81da8528b89cce1b0893ca151d1d9992989",
-   "doi": "10.3390/f17121431",
-   "pmid": "",
-   "title": "Pan-Genomics of Forest Trees and Woody Perennial Crops: Current Advances, Challenges, and Future Perspectives",
-   "journal": "Forests",
-   "date": "2026-11-26",
-   "authors": "Ming-Cheng Wang, Li-Yang Xi",
-   "abstract": "Forest trees and woody perennial crops are key terrestrial and agroforestry resources, but their genomic study has long been constrained by large, repetitive, and highly heterozygous genomes, long generation cycles, and limited sampling. A single genome captures only a fraction of intraspecific and interspecific diversity, leaving structural variants (SVs), increasingly associated with adaptation and phenotypic divergence, largely undetected. Pan-genomics integrates multiple genomes to define core, dispensable, and private sequences and resolve SVs. Yet most forest tree pan-genomes remain taxonomically narrow, based on limited accessions and heterogeneous pipelines. Many adaptive associations remain correlative, and causal validation is rare. This narrative review summarizes advances across Populus, Quercus, Eucalyptus, Fraxinus, Hevea, and selected woody perennial crops as comparative examples, and highlights gaps in conifers such as Pinus and Picea. We review insights into SV-mediated regulation, gene presence/absence variation, private genes, and adaptive introgression. We discuss challenges in genome complexity, resource imbalance, SV detection, causal validation, and mechanistic interpretation. Finally, we outline future directions integrating pan-genome graphs, artificial intelligence, and multi-omics for climate-resilient breeding and conservation. We stress that pan-genomes are infrastructure, not explanation, and that catalogued diversity must be distinguished from validated adaptation.",
-   "url": "https://doi.org/10.3390/f17121431"
-  },
-  {
-   "key": "t:from selection to seedlings tracking the fate of chestnuts and acorns cached by blue jays cyanocitta cristata",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "PMC13811752",
-   "doi": "",
-   "pmid": "",
-   "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays (Cyanocitta cristata)",
-   "journal": "",
-   "date": "2026-11-26",
-   "authors": "Wright J, Tonra C, Wilson C, Matthews S.",
-   "abstract": "",
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811752/?tool=EBI"
   }
  ]
 }
