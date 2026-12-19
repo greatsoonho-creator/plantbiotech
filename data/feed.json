@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:31:34.062Z",
+ "generated_at": "2026-12-19T20:31:49.296Z",
  "window_days": 10,
  "sources": [
   "europepmc",
@@ -26,6 +26,23 @@
    "url": "https://doi.org/10.1007/s10499-026-02776-9"
   },
   {
+   "key": "doi:10.1093/hr/uhag539",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "85935f013dd7fa7e5cfd1f76bfc62b1b3f310f66",
+   "doi": "10.1093/hr/uhag539",
+   "pmid": "",
+   "title": "Autotetraploidization accelerates jujube fruit ripening by activating a DNA methylation-sensitive ZjNAC29/56-ZjSPS1 module for sucrose accumulation",
+   "journal": "Horticulture Research",
+   "date": "2026-12-17",
+   "authors": "Ting-Ting Ye, Xiao-Xue Guo, Jing Sui, Yao Zhang, Chang-Feng Ai, Asia Maqbool",
+   "abstract": "Fruit ripening is a highly coordinated developmental process, during which sugar accumulation represents a major determinant of fruit quality. Although polyploidization has been widely associated with enhanced fruit traits and accelerated ripening, the molecular mechanisms underlying sugar accumulation following genome duplication remain largely unexplored. Here, we compared diploid jujube ‘Dongzao’ and its autotetraploid ‘Riguang’ across seven fruit developmental stages to investigate the molecular and epigenetic mechanisms underlying precocious ripening. Autopolyploidization markedly shortened the developmental trajectory of ‘Riguang’ fruits, with accelerated sucrose accumulation emerging as a major contributor to the advanced ripening phenotype. Integrative analysis of phenotypic profiling, transcriptome dynamics, and weighted gene co-expression network analysis (WGCNA) identified ZjNAC29 as a key regulatory factor associated with sucrose accumulation, exhibiting a stronger developmental association with sugar metabolism than its homologous counterpart ZjNAC56. Further molecular analyses demonstrated that ZjNAC29 and ZjNAC56 physically interact and form a transcriptional regulatory complex that synergistically activates ZjSPS1, thereby promoting sucrose biosynthesis during fruit ripening. Whole-genome bisulfite sequencing revealed locus-specific DNA methylation changes rather than uniform methylome remodeling, including CHH-type hypomethylation in the ZjNAC29 promoter, which was associated with increased expressing level of ZjNAC29 in autotetraploid fruits. These findings identify a DNA methylation-associated ZjNAC29/ZjNAC56-ZjSPS1 regulatory module linking genome duplication to enhanced sucrose accumulation and precocious fruit ripening in autotetraploid jujube.",
+   "url": "https://doi.org/10.1093/hr/uhag539"
+  },
+  {
    "key": "doi:10.1093/jee/toag358",
    "groups": [
     "raspberry"
@@ -41,6 +58,23 @@
    "authors": "McCabe EA, Teets N.",
    "abstract": "Invasive species are often noteworthy for the economic damage they cause, but secondary invaders that invade after a previous invasion are often overlooked and assumed to have less of an economic impact. Interactions between primary and secondary invaders can influence the extent of economic damage, and management considerations for 2 species may differ from those needed for a single species. Here, we assess crop injury caused by 2 invasive drosophilid flies, the major pest Drosophila suzukii (Matsumura, 1931) (Diptera: Drosophilidae; common name: spotted-wing drosophila), and the secondary invader Zaprionus indianus (Gupta, 1970) (common name: African fig fly), to determine how the presence of both species affects damage levels in raspberries (Rubus idaeus L.; Rosales: Rosacea) and blackberries (Rubus sp.). Specifically, while previous work demonstrates the ability of Z. indianus to colonize fruit in a laboratory, the extent to which it can colonize ripe, undamaged fruit in field settings is unclear. Using mesocosms in a greenhouse, we found that Z. indianus could infest fruit on its own, which led to increased damage. However, cages with D. suzukii had higher rates of infestation and damage levels. Field sampling and trapping revealed that D. suzukii is present earlier in the year and at higher infestation rates, but Z. indianus was occasionally caught in higher numbers in the fall and emerged out of undamaged fruit. Our results show that Z. indianus has the potential to be an economic pest in raspberry crops and should be considered when developing pest management plans.",
    "url": "https://doi.org/10.1093/jee/toag358"
+  },
+  {
+   "key": "doi:10.3389/fnut.2026.2041139",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "4769988ae9c606528d1b1b22371da632ec53a3ea",
+   "doi": "10.3389/fnut.2026.2041139",
+   "pmid": "",
+   "title": "Structural characterization and the inference of precursor substances of blackened jujube peel melanoidins with different molecular weights",
+   "journal": "Frontiers in Nutrition",
+   "date": "2026-12-16",
+   "authors": "Lei Deng, Xin Sun, Yu-Xiao Wang, Ren-Tang Zhang",
+   "abstract": "This study investigated the molecular structures, properties (thermal properties and wetting properties), and potential reaction precursors of melanoidins. Melanoidins were extracted and purified from black jujube peel, a food-processing by-product, and separated by dialysis into three different molecular-weight fractions. The results showed that the melanoidins with different molecular weights had similar functional group structures. The properties (thermal properties and wetting properties) and inferred precursor substances of the three types of melanoidins were different. X-ray diffraction (XRD) analysis revealed their predominantly amorphous nature. However, MW-H exhibited a larger particle size of 1015.7 ± 26.8006 nm and a more complex structure, and the formation of high-molecular-weight melanoidins (MW-H) might be attributed to extensive Maillard reactions occurring between glucose and a complex mixture of amino acids derived from proteins, resulting in highly condensed and heterogeneous macromolecular structures. However, these precursor-related assignments were indirect inferences based on pyrolysis–gas chromatography–mass spectrometry (Py-GC-MS) pyrolysis-derived fragments. It should also be noted that dialysis provides nominal molecular-weight fractions rather than strict absolute molecular-weight fractionation. Overall, this study described methods for the extraction, separation, purification, and fractionation of melanoidins, revealed the chemical composition, structural characteristics and properties (thermal properties and wetting properties) of melanoidins with different molecular weights, and inferred the precursor substances for different molecular weight melanoidins, as well as for the value-added utilization of blackened jujube peel, a byproduct of f…",
+   "url": "https://doi.org/10.3389/fnut.2026.2041139"
   },
   {
    "key": "doi:10.20944/preprints202612.1593.v1",
@@ -60,6 +94,23 @@
    "url": "https://doi.org/10.20944/preprints202612.1593.v1"
   },
   {
+   "key": "doi:10.22270/jddt.v16i12.8119",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "bce69d7bfadddc68be35fa5bd421a0b994a3dcdb",
+   "doi": "10.22270/jddt.v16i12.8119",
+   "pmid": "",
+   "title": "Jujube Fruit as Natural Source of Antioxidant: Advances in Phytochemical Characterizations and Functional Application",
+   "journal": "Journal of Drug Delivery and Therapeutics",
+   "date": "2026-12-15",
+   "authors": "Priya Babasaheb Handal, A. B. Panchal, S. Navale",
+   "abstract": "Jujube (Ziziphus jujube Mill.), part of the Rhamnaceae family, is an important edible fruit cultivated in many areas, especially in Asia. It is referred to as “Ber” in India and Iran, “Chinese date” in China, and “Sedra” in Arab countries. This fruit is prized for its delightful flavor, nutritional value, and traditional roles as both food and medicine. The jujube tree is a resilient, broad-leafed plant capable of withstanding environmental stresses such as drought, salinity, and high temperatures. The fruit itself is a drupe, typically spherical to ovoid, with skin that varies from green to white, yellow, and eventually reddish-brown as it ripens. Jujube fruits are rich in essential nutrients, including carbohydrates, proteins, dietary fiber, vitamins, and minerals. Carbohydrates are the predominant nutritional element, while the fruit also provides both soluble and insoluble dietary fibers. It serves as a good source of vitamin C, along with vitamin A, B-complex vitamins, and minerals like potassium, calcium, magnesium, phosphorus, and iron, enhancing its nutritional profile. The phytochemical composition of jujube features alkaloids, polysaccharides, flavonoids, carotenoids, phenolic compounds, organic acids, triterpenes, and terpenoids. Identified compounds include rutin, quercetin derivatives, beta-carotene, lutein, and a variety of phenolic acids. These bioactive substances are linked to various physiological benefits. Research has indicated that jujube may have antioxidant, anti-inflammatory, anticancer, antihyperlipidemic, antihyperglycemic, neuroprotective, sedative, and antiviral properties. Notably, phenolic compounds and flavonoids are significant for their antioxidant effects, which may help mitigate oxidative stress. In summary, the nutritional and phytoch…",
+   "url": "https://doi.org/10.22270/jddt.v16i12.8119"
+  },
+  {
    "key": "doi:10.59893/abud.26(1).003",
    "groups": [
     "jujube"
@@ -75,6 +126,91 @@
    "authors": "Houaria Belkebir, N. Bouzidi, Sara Masraf, I. Merbah",
    "abstract": "",
    "url": "https://doi.org/10.59893/abud.26(1).003"
+  },
+  {
+   "key": "doi:10.3390/horticulturae12121570",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "3ab0aed70d5442e1d79ae92a010d5483e060f358",
+   "doi": "10.3390/horticulturae12121570",
+   "pmid": "",
+   "title": "Dual-Camera Fusion and Region-Constrained Sequencing for Continuous Robotic Jujube Harvesting",
+   "journal": "Horticulturae",
+   "date": "2026-12-15",
+   "authors": "Yong-Zhuo Zhang, Lin-Jun Jiang, Hai-Qiang An, Er-Kang Zeng, De-Fang Xu, Hua-Min Zhao",
+   "abstract": "Robotic jujube harvesting in natural orchards requires reliable target correspondences within fruit clusters and efficient motion between successive picks. This study develops a time-efficient, ROS-based continuous harvesting framework that couples occlusion-aware dual-camera localization with region-constrained motion planning. YOLO-AED supplies fruit detections for depth-based localization. Eye-in-hand and eye-to-hand observations are matched one-to-one in the robot base frame. Unmatched detections are permitted, reducing forced pairings when one view misses a fruit. Matched coordinates are fused, while valid eye-in-hand observations are retained when the second view provides no suitable match. Region-constrained ant colony optimization searches for shorter visitation sequences within each region. Initial poses are selected by minimizing the mean ideal joint-space reaching time. Bounding-box overlap determines whether the robot performs single-target harvesting with re-detection or continuous harvesting without intermediate returns to the initial pose. YOLO-AED achieves 90.9% mAP with 8.5 million parameters. In a controlled indoor comparison involving five targets, three in the left region and two in the right, continuous multi-target harvesting outperforms single-target harvesting in both time and travel. Execution time decreases by 28.0%, and tool center point travel decreases by 45.8%. A separate indoor validation achieves an 87.0% harvesting success rate. In natural-orchard multi-target trials, 70 of 76 targets are successfully grasped, yielding an overall success rate of 92.11%. The success rate across 75 executed grasp attempts is 93.33%, with a mean recorded time of 7.01 s per attempt. Localization accuracy, dual-camera matching, and harvesting-strategy ablatio…",
+   "url": "https://doi.org/10.3390/horticulturae12121570"
+  },
+  {
+   "key": "doi:10.1186/s12870-026-10599-2",
+   "groups": [
+    "raspberry"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "ba8c251d73c3a40049931d6955724b657755b532",
+   "doi": "10.1186/s12870-026-10599-2",
+   "pmid": "",
+   "title": "Comparative mitogenomics reveals recombination-driven structural evolution and lineage-specific markers in Rubus",
+   "journal": "BMC Plant Biology",
+   "date": "2026-12-15",
+   "authors": "Deng Luo, Qin Qiao, Qiang Cao, Bo Yuan, M. Crabbe, Yu-Peng Geng",
+   "abstract": "The mitochondrial genome plays a key role in plant cellular energy metabolism, and comparative analyses of mitochondrial genomes provide valuable resources for understanding genome evolution across plant genera. Rubus is one of the most species-rich and economically important groups in Rosaceae, but its mitochondrial genome diversity remains poorly studied. In this study, we constructed a mitochondrial genome dataset for the genus Rubus (raspberries and blackberries), comprising 17 mitochondrial genomes representing four sections. This dataset integrates nine newly assembled mitogenomes with eight published sequences. Short repeat accumulation was identified as an important contributor to mitogenome size variation. Phylogenetic discordance in R. alceifolius also supported a complex reticulate evolutionary history. Most notably, we identified a large-scale structural variation specific to Sect. Rubus within a structurally dynamic region showing recurrent variation across multiple lineages. Although Sect. Rubus contains fewer predicted RNA editing sites, its N/S ratios remain comparable to those of other sections. Purifying selection predominates in mitochondrial gene evolution, with sdh4 and ccmFN showing elevated Ka/Ks ratios. Finally, an experimentally validated intron marker (Runad2i2) was developed for distinguishing Sect. Rubus from the other sections represented in the accessions examined. Collectively, these findings provide new genomic resources and practical molecular tools with potential applications in Rubus germplasm identification, taxonomic classification, and future breeding programs for berry fruit improvement. Not applicable .",
+   "url": "https://doi.org/10.1186/s12870-026-10599-2"
+  },
+  {
+   "key": "doi:10.14719/pst.18597",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "d04ddb4372ceee2208b579009a884f291b904a1b",
+   "doi": "10.14719/pst.18597",
+   "pmid": "",
+   "title": "Phenotypic diversity and an expanded distinctness, uniformity and stability-oriented descriptor framework for jamun (Syzygium cumini (L.) Skeels) germplasm",
+   "journal": "Plant Science Today",
+   "date": "2026-12-15",
+   "authors": "A. S. R. Jervin, B. Umesh, K. I. Petchiammal, V. Suresh, P. Ramesh Kumar, M. Lokeshwari",
+   "abstract": "Jamun [Syzygium cumini (L.) Skeels] is an underutilised fruit crop that is still characterised using the distinctness, uniformity and stability (DUS) descriptor guidelines. These guidelines, released in 2015, have not been revised since then and may lack several informative traits. This study presents an expanded DUS-oriented descriptor list for Jamun based on the morphological characterisation of 61 accessions (each represented by a single seed-derived mother tree) across two distinct agro-climatic zones, namely the Kanyakumari and Coimbatore districts of Tamil Nadu, India, between 2024 and 2026. A total of 19 categorical morphological descriptors were evaluated across tree, leaf, floral and fruit characteristics and scored using standardised state notes, stage codes and Royal Horticultural Society (RHS) colour codes. Six descriptors were newly added, six existing descriptors were modified by extending their expression states and seven were retained unchanged from the official guidelines. Frequency distribution analysis showed variability in trunk colour, branching pattern and fruit shape, whereas leaf base shape and seed presence were nearly fixed. Among the 19 descriptors, normalised Shannon–Weaver (H′) values ranged from 0.12 (seed) to 1.00 (mature fruit pulp colour) and 14 of the 19 descriptors recorded H′ ≥ 0.70. Notably, five of the six new descriptors were highly diverse (H′ ≥ 0.70), indicating an even spread of accessions across states (phenotypic diversity); discriminatory power was not tested. Accessions from the two zones were pooled for descriptor development and compared only descriptively: mean H′ was 0.73 in Kanyakumari and 0.79 in Coimbatore and no differences in state frequencies remained significant after Holm adjustment. Representative voucher access…",
+   "url": "https://doi.org/10.14719/pst.18597"
+  },
+  {
+   "key": "doi:10.15586/qas.v18i4.1670",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "5153a2a3dc7828ac99a96ee1bfcc01b2d0c538a0",
+   "doi": "10.15586/qas.v18i4.1670",
+   "pmid": "",
+   "title": "Characterization and antioxidative effects of different molecular weight polysaccharides collected from Salvia species",
+   "journal": "Quality Assurance and Safety of Crops &amp; Foods",
+   "date": "2026-12-14",
+   "authors": "Zhi-Rong Zhou, Peng Lei, Jian-Bing Dong, Qi-Bao Jiang, Miao-Miao Jiang",
+   "abstract": "Salvia species are the most extensive genus of the Lamiaceae family and their chemical substances and pharmacological effects have similarities. Previous studies have focused on small-molecule chemicals in the Salvia genus. This study attempts to explore differences in polysaccharide content and bioactivity among these species. ethanol precipitation and ultrafiltration membrane separation methods were used, and three polysaccharides, namely SPS-I, SPS-II, and SPS-III, were obtained from eight species of Salvia (Salvia apiana Jeps, Salvia plectranthoides Griff, Salvia sinica Migo, Salvia flava Forrest ex Diels, Salvia cyclostegia E. Peter, Salvia castanea Diels, Salvia bowleyana Dunn, and Salvia roborowskii Maxim). The proton nuclear magnetic resonance and monosaccharide composition indicated that SPS-I fraction was composed of mainly galactose and glucose, SPS-II fraction consisted of mainly glucose, galactose, galacturonic acid, and mannose, while SPS-III was composed of mainly galacturonic acid. Analysis of chemical patterns revealed that SPS-I and SPS-II cluster similarly. Salvia apiana showed better scavenging activity against 2,2′-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid and 2,2-diphenyl-1-picrylhydrazyl, while Salvia roborowskii Maxim showed weaker scavenging activity in contrast to other Salvia species, according to antioxidant effects on SPS-I and SPS-II. The objective of this study is to identify Salvia species with high medicinal potential and provide candidate resources for the development of biomedical applications based on Salvia polysaccharides.",
+   "url": "https://doi.org/10.15586/qas.v18i4.1670"
+  },
+  {
+   "key": "doi:10.1101/2025.11.19.689290",
+   "groups": [
+    "hardy-kiwi"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "1175c2718fe64addf6fabeeff3c4eda1cc7cc88b",
+   "doi": "10.1101/2025.11.19.689290",
+   "pmid": "",
+   "title": "Hidden in plain sight: How Ks histogram dynamics can reveal and obscure ancient whole genome duplications",
+   "journal": "bioRxiv",
+   "date": "2026-12-14",
+   "authors": "T. Dunn, Arun Sethuraman",
+   "abstract": "We present DemographiKS, a command-line tool which simulates polyploid genome evolution along a multidimensional continuum of configurable evolutionary parameters. We demonstrate that the Ks histogram is highly sensitive to evolutionary parameters relating to the mode of origin. Using DemographiKS, we isolate and describe the effects of recombination, migration, inheritance patterns, and population bottlenecks and expansions on the Ks histogram, comparing theoretical expectations with simulated results. We also fit simulated Ks histograms to four tetraploid-derived plant lineages (Coffea arabica, Zea mays, Populus trichocarpa, and Actinidia arguta) that are neither wholly auto– or allopolyploid, but exist as points on a multidimensional polyploid continuum, demonstrating that simulations of polyploid evolution may be used to corroborate inferred demographies. In summary, we demonstrate that Ks histograms are information-rich, computationally tractable, and can be used to support complex evolutionary histories.",
+   "url": "https://doi.org/10.1101/2025.11.19.689290"
   },
   {
    "key": "doi:10.1186/s12870-026-10589-4",
@@ -468,6 +604,23 @@
    "url": "https://doi.org/10.67048/qxju2026ai130issmaxsusson3m1608"
   },
   {
+   "key": "doi:10.1016/j.jare.2026.12.003",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43154465",
+   "doi": "10.1016/j.jare.2026.12.003",
+   "pmid": "43154465",
+   "title": "Biointerface mineralization generates ultraresistant plant-derived exosome-like nanovesicles as oral biotherapeutics for ulcerative colitis.",
+   "journal": "",
+   "date": "2026-12-09",
+   "authors": "Shi R, Tan W, Jin H, Cui G, Song Y, Zhang K, Li N, Li P, Farag MA, Xie B, Zhong Z.",
+   "abstract": "Introduction Despite the plant-derived exosome-like nanovesicles (PDELNs)' potential as oral drug carriers, they have several limitations, including degradation and instability from production to intestinal delivery. Objectives Inspired by the protective mechanism of natural biomineralization, this study aimed to develop a cytocompatible biointerface mineralization strategy that can yield an ultra resistant yet self-removable coating on nanovesicles' surface to address these challenges. Methods A dual-layered protective architecture, consisting of a polydopamine (PDA) inner coating and a calcium carbonate (CaCO 3 ) outer shell, endows PDELNs with enhanced resistance against the gastrointestinal environment and biological barriers. Results The PDA/CaCO 3 coating improved resistance to simulated gastric conditions, with acid-responsive Ca 2+ release and preservation of vesicle-associated proteins. In a colitis mouse model, the combined Euodia rutaecarpa (ER)- and Ziziphus jujuba (ZJ)-derived formulations improved colon length, inflammatory markers, histological appearance, and gut microbiota profiles. Mineralized formulations showed greater therapeutic benefit than the uncoated and PDA-coated formulations under the tested conditions. Conclusions Biointerface mineralization offers a biomimetic and naturally inspired strategy for oral delivery of PDELNs. The therapeutic effects and short-term tolerability observed in mice support further preclinical investigation for ulcerative colitis (UC) patients.",
+   "url": "https://doi.org/10.1016/j.jare.2026.12.003"
+  },
+  {
    "key": "doi:10.3390/molecules31244541",
    "groups": [
     "persimmon"
@@ -568,23 +721,6 @@
    "authors": "Rong-Bin Zhong, Wei-Ling Guo, Peng Liang, Fei-Fei Shi",
    "abstract": "Jiande Bao tea is a green tea made from Camellia sinensis (L.) in China. This study aimed to comprehensively elucidate how different roasting temperatures (100, 120, and 140 °C) modulate the physicochemical attributes, flavor profiles, and bioactivities of Jiande Bao tea. The results indicated that increasing roasting temperature reduced the L* value and increased the a* and b* values of Bao tea. Sensory evaluation found that roasting temperature gradually increased the chestnut, sweet, and aroma intensity and fired beans of tea infusion. Roasting increased the relative concentration of linalool, 1-hexanol and methyl salicylate with citrus-floral, fruity and wintergreen-like flavors, respectively, but reduced the relative abundance of several non-volatile compounds such as eugenol, naringin, syringin, and 5-hydroxyferulate. Bao tea roasted at 120 °C showed the highest DPPH radical scavenging activity, and the ABTS radical scavenging activity was higher in all roasted groups than in the Control group. Roasting also gradually increased the lipase and α-glucosidase inhibition rates of Bao tea. Overall, under the tested 1 h roasting duration, roasting at 120 °C provided a favorable balance between changes in aroma profile and the measured in vitro activities. This research provides guidance and a theoretical basis for the processing of regional green tea.",
    "url": "https://doi.org/10.3390/foods15244431"
-  },
-  {
-   "key": "doi:10.1016/j.jare.2026.12.003",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "43154465",
-   "doi": "10.1016/j.jare.2026.12.003",
-   "pmid": "43154465",
-   "title": "Biointerface mineralization generates ultraresistant plant-derived exosome-like nanovesicles as oral biotherapeutics for ulcerative colitis.",
-   "journal": "",
-   "date": "2026-12-08",
-   "authors": "Shi R, Tan W, Jin H, Cui G, Song Y, Zhang K, Li N, Li P, Farag MA, Xie B, Zhong Z.",
-   "abstract": "Introduction Despite the plant-derived exosome-like nanovesicles (PDELNs)' potential as oral drug carriers, they have several limitations, including degradation and instability from production to intestinal delivery. Objectives Inspired by the protective mechanism of natural biomineralization, this study aimed to develop a cytocompatible biointerface mineralization strategy that can yield an ultra resistant yet self-removable coating on nanovesicles' surface to address these challenges. Methods A dual-layered protective architecture, consisting of a polydopamine (PDA) inner coating and a calcium carbonate (CaCO 3 ) outer shell, endows PDELNs with enhanced resistance against the gastrointestinal environment and biological barriers. Results The PDA/CaCO 3 coating improved resistance to simulated gastric conditions, with acid-responsive Ca 2+ release and preservation of vesicle-associated proteins. In a colitis mouse model, the combined Euodia rutaecarpa (ER)- and Ziziphus jujuba (ZJ)-derived formulations improved colon length, inflammatory markers, histological appearance, and gut microbiota profiles. Mineralized formulations showed greater therapeutic benefit than the uncoated and PDA-coated formulations under the tested conditions. Conclusions Biointerface mineralization offers a biomimetic and naturally inspired strategy for oral delivery of PDELNs. The therapeutic effects and short-term tolerability observed in mice support further preclinical investigation for ulcerative colitis (UC) patients.",
-   "url": "https://doi.org/10.1016/j.jare.2026.12.003"
   },
   {
    "key": "doi:10.9734/ajob/2026/v22i12732",
@@ -1928,142 +2064,6 @@
    "authors": "A. Öztürk, M. Gundogdu, Mehmet Zahit Aydın, Burhan Ozturk",
    "abstract": "Shade nets are increasingly used to protect berry crops from excessive radiation and heat, yet the optimal shade level for raspberry quality remains unclear. Over two seasons (2024–2025), raspberry (Rubus idaeus L. cv. ‘Heritage’) plants were grown unshaded (control) or under 20%, 35%, 50% or 70% shade nets to evaluate fruit quality, bioactive compounds, phenolics, organic acids and primocane carbohydrate reserves. Shade level was the dominant source of variation, although the year × shade interaction was significant for all traits. The unshaded control produced the sweetest fruit, with the highest vitamin C content and the most intense red color (lowest hue angle). Increasing shade progressively reduced soluble solids content (SSC; by 10–30%); all shade levels reduced vitamin C (29–54%), and 50–70% shade raised titratable acidity by up to 26%. Shaded fruit were lighter and more orange-red, most markedly under 35% shade. Shade levels of 35–70% increased several minor phenolic compounds, such as caffeic acid, rutin and protocatechuic acid, but did not increase total phenolics. In contrast, 20% shade never increased any phenolic compound. Primocane soluble sugars declined under ≥35% shade in 2024 and aligned with fruit SSC. Principal component and cluster analyses separated 0–20% from 35–70% shade. In TOPSIS, the control ranked first under balanced weighting and in taste- and nutrition-oriented scenarios, whereas shaded treatments ranked first only when individual phenolics received about half of the total weight. Thus, under the conditions of this study, the unshaded control provided the best overall fruit quality, moderate shading is justified only where phenolic enrichment is the main aim, and heavy (70%) shading should be avoided.",
    "url": "https://doi.org/10.3390/plants15233739"
-  },
-  {
-   "key": "doi:10.3390/agriculture16232618",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "ccc6c556c75b5af451da89703f65459aed16a7f0",
-   "doi": "10.3390/agriculture16232618",
-   "pmid": "",
-   "title": "Effects of Partial Chemical Nitrogen Substitution with Organic Amendments on Soil Aggregates and Nitrogen Retention in a Semi-Arid Maize Field",
-   "journal": "Agriculture",
-   "date": "2026-11-27",
-   "authors": "Zhong-Hao Yu, Ya-Nan Liu, Hai-Yan Wu, Chun-Lei Xue, Feng-Cheng Sun, Xu-Ting Zhang",
-   "abstract": "Partial substitution of chemical N fertilizer (N) with sheep manure is promoted as a strategy to improve soil structure and maintain N retention, but profile-scale evidence (0–60 cm) on aggregate-associated N remains limited, since most existing studies are restricted to topsoil layers. A two-year field experiment (2021–2022) was conducted on a semi-arid chestnut soil (Kastanozem, WRB) in Hohhot, Inner Mongolia. Six treatments were compared: no fertilizer (CK), P and K only (PK), conventional NPK, OF1 (1/6 sheep manure N + 1/6 straw N replacing 1/3 chemical N), OF2 (1/3 sheep manure N replacing 1/3 chemical N), and OF3 (100% sheep manure N), with all N-fertilized treatments receiving 240 kg N ha−1. Soil bulk density, total N (TN) concentration and stock, TN stratification ratio, dry-sieved aggregate size distribution, mean weight diameter (MWD), geometric mean diameter (GMD), and aggregate-associated TN stock and contribution were comprehensively measured across the entire 0–60 cm soil profile. Organic substitution reduced 0–10 cm bulk density by 7.2–9.4% relative to NPK and increased the TN concentration in 0–20 cm. OF2 and OF3 increased the proportions of >7 mm and 2–5 mm aggregates and improved MWD and GMD in surface soil; OF3 had the highest values in 2021, whereas OF2 had the highest values in 2022. OF2 increased the contribution of >7 mm and 2–5 mm aggregates to TN in 0–10 cm relative to NPK. The 0–60 cm TN stock under OF2 was comparable to NPK (10.73 vs. 10.31 t ha−1 in 2021; 9.78 vs. 10.25 t ha−1 in 2022), and OF2 maintained a yield comparable to NPK (15.29 vs. 14.95 t ha−1 in 2021; 14.50 vs. 14.19 t ha−1 in 2022), whereas OF3 reduced the yield by 10.6–11.1%. Treatment effects were most pronounced in 0–20 cm and markedly weakened below 20 cm across the measured …",
-   "url": "https://doi.org/10.3390/agriculture16232618"
-  },
-  {
-   "key": "doi:10.3390/plants15233725",
-   "groups": [
-    "pear-wild"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "39b4c0ecfd859a79767f606f0033a70493a0f251",
-   "doi": "10.3390/plants15233725",
-   "pmid": "",
-   "title": "Antifungal Effect of Myrtenol Against Black Spot on Yanbian Pingguoli Pears and Its Possible Mechanisms of Action",
-   "journal": "Plants",
-   "date": "2026-11-27",
-   "authors": "R. Zhang, Chen-Yu Hao, Zu-Xin Kou, Yu Fu",
-   "abstract": "Black spot on Yanbian pingguoli pears (Pyrus pyrifolia cv. ‘pingguoli’), caused by Alternaria alternata and A. tenuissima, severely compromises the yield and quality of pingguoli pears. At present, chemical fungicide application remains the dominant control measure for this disease. However, in consideration of the threats of environmental pollution and pathogen fungicide resistance, the development of biopesticides has emerged as a key research focus in the field. Although previous studies have documented that the essential oil of Artemisia sieversiana exhibits antifungal activity against the pathogens, its core active components have not been identified to date. In this study, we extracted essential oil from A. sieversiana in July 2025 and identified 41 constituent compounds via gas chromatography–mass spectrometry (GC-MS). In vitro antifungal bioassays confirmed that myrtenol is one of the primary active ingredients, with a minimum inhibitory concentration (MIC) of 0.06% (v/v) and a minimum fungicidal concentration (MFC) of 0.08% (v/v) against both Alternaria alternata and A. tenuissima. Scanning electron microscopy (SEM) observations revealed that myrtenol treatment induced obvious shrinkage and collapse of fungal spores. 86.2 ± 2.1% of A. alternata spores and 89.7 ± 1.8% of A. tenuissima spores exhibited severe shrinkage and collapse under 1/2 MIC myrtenol treatment. A significant increase in alkaline phosphatase activity and extracellular relative conductivity of the treated pathogens indicated that myrtenol treatment causes damage to cell wall integrity and increases cell membrane permeability. This dual-mode of action provides a theoretical foundation for the development of myrtenol as a natural botanical agent for the control of pingguoli pear black spot.",
-   "url": "https://doi.org/10.3390/plants15233725"
-  },
-  {
-   "key": "doi:10.1007/s13399-026-07359-5",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "d127d383ed015f27fa75e09bd460f36e2fe4296a",
-   "doi": "10.1007/s13399-026-07359-5",
-   "pmid": "",
-   "title": "Green hydrothermal synthesis of Ag/Ag2O/GO nanocomposites using Diospyros kaki fruit extract and their application in supercapacitors",
-   "journal": "Biomass Conversion and Biorefinery",
-   "date": "2026-11-27",
-   "authors": "Ayşe Bütün, S. Durmuş, Kübra Zenkin, Deniz Emre, Saadet Dinç, Selehattin Yılmaz",
-   "abstract": "Increasing global energy demand and environmental concerns have heightened interest in supercapacitors offering high power density and long cycle life. In this context, the synergistic effect of graphene oxide (GO) and silver nanoparticles (Ag NPs) plays a significant role in the development of electrode materials. In this study, an eco-friendly Ag/Ag2O/GO nanocomposite was successfully synthesized via a hydrothermal method using Diospyros kaki (D. kaki) fruit extract as a reducing and stabilizing agent. The structural and morphological properties of the synthesized nanocomposite were characterized in detail using FT-IR, UV-Vis, XRD, SEM-EDX, and TEM analyses. The electrochemical performance of the Ag/Ag2O/GO nanocomposite as a supercapacitor electrode was evaluated using CV, GCD, and EIS techniques. The nanocomposite exhibited a specific capacitance of 118.3 F g− 1 in CV and 94.67 F g− 1 in GCD measurements, indicating promising capacitive performance. Ag/Ag2O/GO nanocomposite exhibited remarkable cycling stability, retaining 90.02% of its initial capacitance after 2000 CV cycles, while maintaining stable specific capacitance (45–55 F g− 1) and approximately 100% Coulombic efficiency over 3000 consecutive GCD cycles at 12 A g− 1, confirming that this plant extract-assisted nanocomposite is a promising candidate for advanced energy storage applications.",
-   "url": "https://doi.org/10.1007/s13399-026-07359-5"
-  },
-  {
-   "key": "doi:10.1007/s10068-026-02386-4",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "9b495ace128f6079d2cdfd85ee829729358e5d61",
-   "doi": "10.1007/s10068-026-02386-4",
-   "pmid": "",
-   "title": "Pyrifluquinazon and its 1H metabolite in persimmon: tissue-specific responses to household washing and concentration changes during post-immersion ripening",
-   "journal": "Food Science and Biotechnology",
-   "date": "2026-11-27",
-   "authors": "Tae-Gyu Min, Jae-Woon Baek, Da-Geon Lee, Yong-Won Cho, Yoon-Hee Lee, Won-Geun Oh",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s10068-026-02386-4"
-  },
-  {
-   "key": "doi:10.3390/molecules31234344",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "9fe2bbbc654e5985cbb12cf931c442bbbd41b9b3",
-   "doi": "10.3390/molecules31234344",
-   "pmid": "",
-   "title": "Bioactive Compounds in Ziziphus jujuba Mill. Pulp/Peel and Stone: An Integrated Analytical Characterization",
-   "journal": "Molecules",
-   "date": "2026-11-27",
-   "authors": "F. Sabatini, M. di Berardino, Veronica Termopoli, H. Lange",
-   "abstract": "Ziziphus jujuba Mill., Rhamnaceae family, is an Asian native fruit of nutritional and phytochemical interest. This study applied a multi-analytical approach combining headspace solid-phase microextraction, pyrolysis, and gas and liquid chromatography coupled by mass spectrometry (HS-SPME-GC-MS, GC-MS, Py-GC-MS, HPLC-MS), together with infrared, UV-visible, and phosphorus 31 nuclear magnetic resonance spectroscopy (ATR-FTIR, UV-Vis, 31P NMR), to investigate the molecular profile of pulp/peel and stone (consisting of woody endocarp and the enclosed seed) fractions. The results revealed marked differences in chemical composition and extraction behavior. Pulp/peel, mainly characterized by a saccharide composition, is also rich in bioactive and volatile compounds, including terpenes, phenolic acids, flavonoids and anthocyanins, responsible for the red color. The stone is mainly lipidic, with a high content of polyphenols, compatible with hydrolysable tannins, and a lignocellulosic matrix. The combined chromatographic and spectroscopic results showed the different accessibility of these chemical fractions depending on the extraction strategy selected, highlighting the complementarity of different solvent extractions and thermal analysis. Overall, the study provides an integrated chemical characterization of Ziziphus jujube fractions, highlighting the potentiality of specific and separated future valorization strategies.",
-   "url": "https://doi.org/10.3390/molecules31234344"
-  },
-  {
-   "key": "doi:10.4081/jbr.2026.14029",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "8bc09dd0c020be3c7f8a8916ff3ed759ac980b24",
-   "doi": "10.4081/jbr.2026.14029",
-   "pmid": "",
-   "title": "UV–visible spectroscopy combined with chemometric tools for rapid and effective Moroccan honey authentication and adulteration detection",
-   "journal": "Journal of Biological Research - Bollettino della Società Italiana di Biologia Sperimentale",
-   "date": "2026-11-27",
-   "authors": "Asmaa Zriouel, Nisrine Tahori, Safaa Lahbabi, M. Afechtal, Matike Ganoudi, H. Majdoub",
-   "abstract": "Honey is a highly valued natural sweetener widely used in both medicine and food due to its rich composition of carbohydrates, antioxidants, vitamins, and enzymes. However, in Morocco, relatively low honey yields combined with high market prices have encouraged fraudulent practices, particularly honey adulteration with commercial sugar syrups. This phenomenon is becoming increasingly prevalent and represents a major challenge for honey authenticity control. The present study aims to develop a rapid, efficient, and non-destructive method for detecting honey adulteration through the intentional addition of commercial sucrose syrup. Ultraviolet–Visible (UV–Vis) spectroscopy combined with chemometric tools was employed to monitor adulteration in three Moroccan honey varieties: Jujube, Euphorbia, and Eucalyptus. A total of 150 samples were analyzed, and Partial Least Squares (PLS) regression models were developed using The Unscrambler software. The results demonstrated excellent model performance, with coefficients of determination (R²) exceeding 0.97, 0.95, and 0.98, and low Root Mean Square Error (RMSE) values below 2.51, 3.41, and 2.32 for Jujube, Euphorbia, and Eucalyptus honeys, respectively, in both calibration and cross-validation. External validation further confirmed model robustness, yielding R² values of 0.98, 0.98, and 0.97, with RMSE values of 2.16, 2.14, and 2.52 for the three honey varieties, respectively. Overall, the proposed approach proved to be simple, fast, cost-effective, and reliable for quantifying honey adulteration, making it a promising tool for routine honey authenticity verification.",
-   "url": "https://doi.org/10.4081/jbr.2026.14029"
-  },
-  {
-   "key": "doi:10.1177/18785093261510636",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "f6125bc70e56edc7df819579737dc5aa7d8345fd",
-   "doi": "10.1177/18785093261510636",
-   "pmid": "",
-   "title": "Research on innovative strategies for the production of dessert raspberry practically free from pesticide residues",
-   "journal": "Journal of Berry Research",
-   "date": "2026-11-27",
-   "authors": "S. Sadło, P. Krawiec, Magdalena Szczepanik, P. Grodzicki, Dominika Rzeszutek, B. Piechowicz",
-   "abstract": "The cultivation of raspberry (Rubus idaeus L.) requires the use of chemical plant protection. However, Plant Protection Products (PPPs) may lead to the presence of residues in fruit, which raises concerns regarding consumer health and increases demand for residue-free products. The aim of this study was to establish optimal conditions for PPP application in commercial dessert raspberry plantations, enabling a rational selection of application timing for recommended fungicides, as well as minimizing application rates (D) and frequency. This approach was intended to reduce the concentration of Active Ingredients (AIs) in ripe fruit to 0.01 mg kg −1 , corresponding to the limit of determination. The disappearance of AIs from PPPs was investigated under commercial cultivation conditions for both summer- and autumn-fruiting raspberries. Residues of AIs were extracted using the standard QuEChERS method and quantified by gas chromatography (GC) and liquid chromatography (LC) techniques. In autumn-fruiting raspberries, an AI applied at a dose of 0.1 kg ha −1 disappeared to the target level within 44 days. Higher application rates resulted in extended pre-harvest intervals; for example, captan applied at 1.52 kg ha −1 required up to 98 days. In summer-fruiting raspberries, the time required to reach the residue level of 0.01 mg kg −1 ranged from 29 days for fenpyroximate to 51 days for fluopyram. The physicochemical properties of the PPPs Active Ingredients used, its dose, and the number of treatments influenced the rate of its disappearance.",
-   "url": "https://doi.org/10.1177/18785093261510636"
-  },
-  {
-   "key": "t:biosynthesized jujube mediated trimetallic ag zn mn nanoparticles supported on graphene oxide new tyrosinase inhibitors ",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "europepmc",
-   "id": "PMC13810522",
-   "doi": "",
-   "pmid": "",
-   "title": "Biosynthesized jujube mediated trimetallic (Ag–Zn–Mn) nanoparticles supported on graphene oxide: new tyrosinase inhibitors with environmental remediation applications",
-   "journal": "",
-   "date": "2026-11-27",
-   "authors": "Shah Z, Hafsa H, Khan M, Shah L, Ali W, Ali B, Matinise N, Shaheen K.",
-   "abstract": "",
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13810522/?tool=EBI"
   }
  ]
 }
