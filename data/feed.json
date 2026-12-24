@@ -1,16 +1,33 @@
 {
- "generated_at": "2026-12-23T20:32:31.394Z",
+ "generated_at": "2026-12-24T20:32:37.576Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 108,
+ "count": 111,
  "errors": [
   "semanticscholar:hardy-kiwi: HTTP 429",
   "semanticscholar:raspberry: HTTP 429"
  ],
  "items": [
+  {
+   "key": "doi:10.1007/s12550-026-00695-5",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43234954",
+   "doi": "10.1007/s12550-026-00695-5",
+   "pmid": "43234954",
+   "title": "Multi-mycotoxin analysis of chestnuts and chestnut-based products by UHPLC-MS/MS: occurrence, risk assessment, and the contribution of simulated weevil-induced Damage to Alternaria alternata infection.",
+   "journal": "",
+   "date": "2026-12-24",
+   "authors": "Schneidemann-Bostelmann S, Nöth F, Asam S, Rychlik M.",
+   "abstract": "We quantified Aspergillus, Fusarium, and Alternaria toxins in thirty‑eight commercial samples of sweet chestnuts (Castanea sativa) and their derived products using UHPLC‑MS/MS with stable isotope dilution analysis and QuEChERS clean up. At least one mycotoxin was detected in all samples, with Alternaria and Aspergillus toxins being the predominant toxins in the overall analysed samples. Chestnut flour and derived products showed the highest contamination levels. Risk assessment across age groups identified potential exposure concerns, particularly from Alternaria toxins and aflatoxin B1 in products rich in chestnut flour. However, these estimates were derived from hypothetical worst-case exposure scenarios and should therefore be interpreted with caution. Toddlers showed the highest exposure, with hazard quotients exceeding health‑based guidance values in several scenarios. Because chestnut-weevil damage is a primary pathway for fungal entry, a controlled inoculation experiment simulated this damage to investigate this as a source of mycotoxin loads in chestnuts. Inoculation of drilled chestnuts with Alternaria alternata demonstrated significant toxin formation under optimal growth conditions. Toxin formation was also observed during post-harvest treatments, although at lower levels. These results indicate that insect-damaged nuts and post-harvest processing conditions may influence mycotoxin contamination and therefore warrant further investigation. Particular attention may be justified for young children and in conservative exposure scenarios involving extensive use of chestnut-based products as cereal substitutes.",
+   "url": "https://doi.org/10.1007/s12550-026-00695-5"
+  },
   {
    "key": "doi:10.23736/s2784-8671.26.08718-9",
    "groups": [
@@ -22,11 +39,45 @@
    "doi": "10.23736/s2784-8671.26.08718-9",
    "pmid": "43229767",
    "title": "Efficacy of a Ziziphus jujuba and Viola odorata extract syrup in mild-to-moderate atopic dermatitis: a randomized, triple-blind, placebo-controlled trial.",
-   "journal": "",
+   "journal": "Italian journal of dermatology and venereology",
    "date": "2026-12-23",
    "authors": "Mehrsharif M, Shokri S, Farajzadeh S, Vakili V, Salari R.",
-   "abstract": "Atopic dermatitis; a chronic inflammatory skin disorder with severe dryness and persistent pruritus can decrease patients' quality of life. Topical corticosteroids and systemic therapies often provide only temporary symptom relief and may be associated with significant adverse effects. Consequently, increasing attention is directed toward natural and traditional medical approaches and remedies for the management of atopic dermatitis. Ziziphus jujuba and Viola odorata are traditionally used for its anti-inflammatory, moisturizing, and heat modulating properties. This combination may offer a safe and effective complementary approach for improving clinical symptoms and quality of life in atopic dermatitis. The aim of this study was to evaluate the efficacy of syrup containing jujube and violet extracts in improving symptoms of mild to moderate atopic dermatitis in adults. Forty patients with atopic dermatitis were assigned to this randomized, triple-blind, parallel-group clinical trial. The intervention group (N.=20) received daily syrup containing jujube and violet extracts, and the control group (N.=20) received placebo. Scoring Atopic Dermatitis (SCORAD) and Dermatology Life Quality Index (DLQI) questionnaires were completed at baseline, weeks 3 and 5. The mean age in the intervention and placebo group was 35.20±12.10 and 39.45±12.38, respectively. Females were 75% of participants in both groups. After three weeks, the total SCORAD Score in the intervention group compared with placebo significantly decreased (11.68±5.77 vs. 16.97±8.07, P=0.02). At week five, clinical symptoms such as redness, scaling, skin thickening, improved significantly in the intervention group (P<0.05). Quality of life was also better compared to placebo (P=0.05). A significant reduction in diseas…",
+   "abstract": "Background Atopic dermatitis; a chronic inflammatory skin disorder with severe dryness and persistent pruritus can decrease patients' quality of life. Topical corticosteroids and systemic therapies often provide only temporary symptom relief and may be associated with significant adverse effects. Consequently, increasing attention is directed toward natural and traditional medical approaches and remedies for the management of atopic dermatitis. Ziziphus jujuba and Viola odorata are traditionally used for its anti-inflammatory, moisturizing, and heat modulating properties. This combination may offer a safe and effective complementary approach for improving clinical symptoms and quality of life in atopic dermatitis. The aim of this study was to evaluate the efficacy of syrup containing jujube and violet extracts in improving symptoms of mild to moderate atopic dermatitis in adults. Methods Forty patients with atopic dermatitis were assigned to this randomized, triple-blind, parallel-group clinical trial. The intervention group (N.=20) received daily syrup containing jujube and violet extracts, and the control group (N.=20) received placebo. Scoring Atopic Dermatitis (SCORAD) and Dermatology Life Quality Index (DLQI) questionnaires were completed at baseline, weeks 3 and 5. Results The mean age in the intervention and placebo group was 35.20±12.10 and 39.45±12.38, respectively. Females were 75% of participants in both groups. After three weeks, the total SCORAD Score in the intervention group compared with placebo significantly decreased (11.68±5.77 vs. 16.97±8.07, P=0.02). At week five, clinical symptoms such as redness, scaling, skin thickening, improved significantly in the intervention group (P Conclusions Jujube and violet extract syrup may have significant efficacy a…",
    "url": "https://doi.org/10.23736/s2784-8671.26.08718-9"
+  },
+  {
+   "key": "doi:10.16984/saufenbilder.1846991",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "b8a1a74ee09ef8c63d718b5337386bcb53a88c87",
+   "doi": "10.16984/saufenbilder.1846991",
+   "pmid": "",
+   "title": "Hemicellulose-Derived Activated Carbon from Chestnut Shells for Electrochemical Double-Layer Capacitors",
+   "journal": "Sakarya University Journal of Science",
+   "date": "2026-12-22",
+   "authors": "Hamza Dunya",
+   "abstract": "Activated carbon derived from chestnut shells was studied as a sustainable electrode material for electrochemical double-layer capacitors (EDLCs). Hemicellulose extracted from chestnut shells was converted into activated carbon through pyrolysis and chemical activation with ZnCl₂ at 900 °C. The activated carbon displayed a high specific surface area of 1345.8 m² g⁻¹ and a well-developed multiscale pore structure consisting of 48.41% micropores, 31.94% mesopores, and 19.65% macropores, which can facilitate electrolyte penetration and ion transport. The synthesized material was systematically characterized in terms of its structural and surface properties using scanning electron microscopy (SEM), X-ray diffraction (XRD), and nitrogen adsorption–desorption isotherm analyses. Its electrochemical performance was subsequently examined by cyclic voltammetry (CV), galvanostatic charge–discharge (GCD), and electrochemical impedance spectroscopy (EIS) employing a three-electrode configuration. The electrode exhibited typical EDLC behavior with stable capacitive response at low current densities. GCD measurements revealed an areal specific capacitance of 0.498 F cm⁻² at a current density of 1 mA cm⁻². Overall, these results indicate the potential of hemicellulose-derived activated carbon from chestnut shell biomass as a sustainable and effective electrode material for advanced EDLC applications.",
+   "url": "https://doi.org/10.16984/saufenbilder.1846991"
+  },
+  {
+   "key": "doi:10.16984/saufenbilder.1967377",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "b77586c8ce1ef7cea9aa7b0c76bb82638ed65eb8",
+   "doi": "10.16984/saufenbilder.1967377",
+   "pmid": "",
+   "title": "Development and Characterization of Biodegradable Packaging Films Incorporating Chestnut Shell Extracts (Castanea sativa Mill.) and Deep Eutectic Solvents",
+   "journal": "Sakarya University Journal of Science",
+   "date": "2026-12-22",
+   "authors": "Melike Sevme, Sezen Sivrikaya Özak",
+   "abstract": "Biodegradable packaging films are thin edible layers applied to food surfaces and have gained significant attention as sustainable alternatives to plastic packaging. Because they can be consumed together with the product, they are biodegradable and environmentally friendly. These films form a protective barrier on food surfaces, limiting external environmental effects, suppressing oxidative reactions, and delaying quality deterioration through their antioxidant activity. Their use also reduces product losses during storage and transportation and increases marketability, supporting sustainable packaging approaches. In this study, bioactive compounds were extracted from chestnut shells (Castanea sativa Mill.) collected in the Düzce region using an environmentally friendly method, and the resulting extracts were evaluated as functional additives in biodegradable packaging film systems. Antioxidant capacity was determined using ABTS and DPPH assays. The films produced were characterized for physicochemical properties, including thickness, moisture absorption, and solubility, as well as surface morphology and mechanical properties, such as tensile strength and elongation at break. The protective effect of the films was evaluated by coating a natural food product, and the results suggested improved preservation performance under the tested conditions. Overall, the findings indicate that biodegradable packaging films containing chestnut shell extracts are promising alternatives for sustainable food packaging applications.",
+   "url": "https://doi.org/10.16984/saufenbilder.1967377"
   },
   {
    "key": "doi:10.21203/rs.3.rs-11851348/v1",
@@ -61,6 +112,40 @@
    "authors": "Zhang R, Bu Y, Wang J, Yang C, Xia D, Zhou C, Li J.",
    "abstract": "",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13891458/?tool=EBI"
+  },
+  {
+   "key": "doi:10.15237/gida.gd26143",
+   "groups": [
+    "jujube"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d80fbe445a2441a2f929ffa99ff663815fff89b4",
+   "doi": "10.15237/gida.gd26143",
+   "pmid": "",
+   "title": "GELENEKSEL YÖNTEMLE ÜRETİLEN HÜNNAP (Ziziphus jujuba Mill.) SİRKESİNİN FİZİKOKİMYASAL, ANTİOKSİDAN, MİKROBİYOLOJİK VE ANTİMİKROBİYAL ÖZELLİKLERİNİN BELİRLENMESİ",
+   "journal": "Gıda",
+   "date": "2026-12-22",
+   "authors": "S. Özkan, Deniz Koçan",
+   "abstract": "Hünnap (Ziziphus jujuba Mill.), meyveleri zengin biyoaktif bileşenler içeren tıbbi bir bitkidir. Bu çalışmada, hünnap meyvelerinden geleneksel yüzey kültürü yöntemiyle üretilen ve olgunlaştırılan sirkenin fizikokimyasal, biyoaktif, mikrobiyolojik ve antimikrobiyal özellikleri belirlenmiştir. Çalışma sonucunda hünnap sirkesinin pH değeri 3.18, titrasyon asitliği 1.44 g/100 mL (asetik asit) ve suda çözünür kuru madde miktarı 2.68 °Briks olarak saptanmıştır. Başlıca organik asitler tartarik, fumarik, asetik, propiyonik ve laktik asittir. DPPH, FRAP ve CUPRAC yöntemleriyle belirlenen antioksidan kapasite değerleri sırasıyla 3836 µmol TE/L, 659 mg TE/L ve 7.70 mmol TE/L olarak bulunmuş olup, toplam fenolik madde miktarı 539.18 mg GAE/L olarak tespit edilmiştir. Baskın fenolik bileşen kateşin (130.42 mg/L) olup bunu klorojenik, kafeik ve protokateşik asit izlemiştir. Maya ve asetik asit bakterisi sayıları sırasıyla 4.18 ve 3.68 log kob/mL'dir. Sirke, test edilen Gram-pozitif ve Gram-negatif bakterilere karşı antibakteriyel etki göstermiştir. Sonuçlar yüksek antioksidan kapasiteye sahip hünnap sirkesinin, yeni fonksiyonel gıdaların geliştirilmesinde değerlendirilebileceğini göstermektedir.",
+   "url": "https://doi.org/10.15237/gida.gd26143"
+  },
+  {
+   "key": "doi:10.20473/jfiki.v13i32026.468-484",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "89191bf172e8b25a7ad3cb6d541ab0c500c09147",
+   "doi": "10.20473/jfiki.v13i32026.468-484",
+   "pmid": "",
+   "title": "Phytochemical Composition and Skin-Aging-Related Activities of Persimmon (Diospyros kaki) Peel Extracts: A Systematic Review",
+   "journal": "JURNAL FARMASI DAN ILMU KEFARMASIAN INDONESIA",
+   "date": "2026-12-22",
+   "authors": "Fitriyani, N. Rosita, Suciati",
+   "abstract": "Background: Persimmon (Diospyros kaki) peel is a potential source of bioactive compounds with antioxidant and other biological properties. However, evidence of its relevance to skin aging remains scattered. Objective: This systematic review aimed to synthesize evidence on the phytochemical composition, antioxidant, and tyrosinase-inhibitory activities of persimmon peel extracts related to skin aging. Methods: Literature searches were conducted in Scopus, Web of Science, and PubMed from January to August 2026, without publication year restrictions. English-language studies investigating persimmon peel phytochemicals or biological activities were selected based on predefined criteria. All three authors participated in study selection and methodological quality assessment using a study-specific checklist. Eleven studies were included in the qualitative synthesis. Results: The studies reported various phytochemicals, including flavonoids, phenolic acids, tannins, and carotenoids. Antioxidant activity was the most frequently investigated property, evaluated through chemical assays and selected cell-based oxidative stress models. Cellular protective effects were also reported in non-skin-specific models. Additionally, two studies investigated tyrosinase inhibition using enzyme-based assays. However, no studies directly established efficacy in skin aging models or demonstrated effects on related molecular pathways. Conclusion: Persimmon peel contains diverse bioactive compounds and exhibits antioxidant and tyrosinase-inhibitory activities under evaluated experimental conditions. These findings suggest potential relevance to oxidative stress and pigmentation-related processes in skin aging. Nevertheless, its anti-aging potential remains preliminary and requires validation throu…",
+   "url": "https://doi.org/10.20473/jfiki.v13i32026.468-484"
   },
   {
    "key": "doi:10.33045/fgr.v42.2026.16",
@@ -384,6 +469,23 @@
    "authors": "M. Balint, I. Imbrea, G. Poșta",
    "abstract": "Green bean (Phaseolus vulgaris L.) is a very important species of the Leguminosae family, grown in North, Central and South America, East and South Africa, West and South-East Europe and East Asia. The evaluation and conservation of germplasm, especially in gene banks or seed repositories, represent an important source for developing lines with increased resistance to abiotic stress factors. Garden bean (Phaseolus vulgaris L. var. vulgaris) is frequently grown in protected environments (high tunnels) and greenhouses, as it provides early spring consumption and contributes to improving the natural fertility of the soil. The biological material consisted of four yellow-podded green bean lines: BRGV L5, USVT L19, USVT L20 and USVT L21. The research was carried out to evaluate morphological traits at the Timisoara Experimental Center of the University of Life Sciences “King Mihai I” from Timisoara between 2024 and 2026, in a high tunnel. The evaluation followed the IPGRI, UPOV and BBCH scale descriptors. Pod length ranged from a minimum of 13.39 cm in line USVT L21 to a maximum of 20.12 cm in USVT L19. Pod diameter varied within a narrow range, but the highest average values were recorded for the lines USVT L19 (2.435 cm) and USVT L20 (2.503 cm). In the same lines the number of seeds per pod was high, between 10 and 11, while seed weight had similar values among lines, the highest being recorded in line BRGV L5 (3.758 g). Analysis of variance revealed significant differences among lines, the highest being recorded in line BRGV L5 (0.376 g). The analysis of variance revealed significant differences between lines for all five quantitative characteristics analysed (p ≤ 0.001). Green bean line BRGV L5 is a uniform line, with coefficients of variation below 4% for all five chara…",
    "url": "https://doi.org/10.59463/n2r3ak78"
+  },
+  {
+   "key": "doi:10.13057/asianjethnobiol/y090226",
+   "groups": [
+    "dus-pvp"
+   ],
+   "cat": "pvp",
+   "source": "semanticscholar",
+   "id": "192b64f8deffbe0bac7f800bc7d9883e19668e66",
+   "doi": "10.13057/asianjethnobiol/y090226",
+   "pmid": "",
+   "title": "Ethnobotany, morphological diversity, and nutritional composition of wax vegetable (Saccharum × edule) from Jayapura District, Papua, Indonesia",
+   "journal": "Asian Journal of Ethnobiology",
+   "date": "2026-12-18",
+   "authors": "Ayu Cahyaningsih, Desi Anugra Safitri, Syahrul Hidayat",
+   "abstract": "Abstract. Cahyaningsih A, Safitri DA, Hidayat S. 2026. Ethnobotany, morphological diversity, and nutritional composition of wax vegetable (Saccharum × edule) from Jayapura District, Papua, Indonesia. Asian J Ethnobiol 9 (2): y090226. https://doi.org/10.13057/asianjethnobiol/y090226. Wax vegetable (Saccharum × edule Hassk.) is traditionally cultivated in Jayapura District, Papua, Indonesia. However, information on its varietal diversity and nutritional composition remains limited. Local communities recognize several varieties based on morphological characteristics. This study aimed to examine ethnobotanical knowledge, morphological diversity, and nutritional composition in four villages of Jayapura District, Indonesia. The study was conducted through field exploration and key informant interviews. Morphological characterization followed the International Union for the Protection of New Varieties of Plants (UPOV) guidelines and was analyzed using descriptive and multivariate approaches. Nutritional composition was determined by proximate and micronutrients analyses. Six local varieties of Saccharum × edule were identified in Jayapura District, namely White Long (Yu Timbyom), White Short (Yu Barlia), Red Long (Manggarai), Red Short (Manggarai Nandu), Patterned Motif (Yu Kom), and Feathered (Yu Koit). Local communities distinguished these varieties based on stem length, color, and inflorescence characteristics. Nutritional analysis showed that wax vegetable is characterized by high moisture and protein contents, but low fat, carbohydrate, ash, vitamin C and Calcium levels, indicating its potential as a low-energy vegetable with potential as a supplementary source of plant-based protein.",
+   "url": "https://doi.org/10.13057/asianjethnobiol/y090226"
   },
   {
    "key": "doi:10.59463/gez2qy61",
@@ -1795,57 +1897,6 @@
    "authors": "Srijana Mahar, B. P. Kandel, Sujan Chapagain, Anu Karki",
    "abstract": "Documentation of genetic variability is a foundational step for any breeding program to identify and utilize traits of economic importance. Although it is a crop of economic importance, there are limited studies and use of foxtail millet. The current study was conducted to document phenotypic diversity and genetic variability in 11 Nepalese foxtail millet genotypes in Khairahani, Nepal. The experiment was carried out from January to May 2025 in a randomized complete block design with three replications. Thirteen qualitative and eight quantitative traits were recorded based on International Board for Plant Genetic Resources (IBPGR) and International Union for the Protection of New Varieties of Plants (UPOV) descriptors. Brace root color, grain color, leaf pedestal anthocyanin coloration, and flag leaf anthocyanin showed significant variation ( p 80%) with high phenotypic coefficient of variation (PCV), genotypic coefficient of variation (GCV) (>20%), and genetic advance as a percentage of the mean (GAM). In summary, this study reported high phenotypic diversity in Nepalese foxtail millet and NGRC06659 and Bariyo Kaguno as potential genotypes to use in yield improvement and breeding programs.",
    "url": "https://doi.org/10.1002/jsf2.70113"
-  },
-  {
-   "key": "doi:10.3390/foods15234347",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "a4b6e091b1ea9270749dfb20849274de53468441",
-   "doi": "10.3390/foods15234347",
-   "pmid": "",
-   "title": "HS-SPME-GC-MS Characterization of Wild Cherry Honey Headspace and Its Chiral Composition Determined by Heart-Cut Two-Dimensional Gas Chromatography",
-   "journal": "Foods",
-   "date": "2026-12-02",
-   "authors": "Liudmyla Khvalbota, Barbora Paľová, Artem Nikipelov, S. Prđun, D. Bubalo, L. Svečnjak",
-   "abstract": "The combination of volatile organic compound profiling with chiral separation of enantiomers of major chiral compounds present in honey represents a promising and reliable approach for chemical fingerprinting and botanical origin determination. This study was the first to characterize the volatile profile and enantiomeric composition of wild cherry honeys. The volatile profile of wild cherry honeys was analyzed using headspace solid-phase microextraction coupled with gas chromatography-mass spectrometry. Additionally, the enantiomeric composition of the main chiral volatile compounds in wild cherry honey samples was determined using heart-cut two-dimensional gas chromatography with two independent GC ovens. The high enantiomeric purity was observed for (2S,2′S,5′S)-lilac aldehyde A, (2S,2′R,5′R)-lilac aldehyde B, (2S,2′R,5′S)-lilac aldehyde C, and (2R,2′R,5′S)-lilac aldehyde D. Their characteristic enantiomer composition provides a distinctive chemical fingerprint of wild cherry honey. The headspace profile of wild cherry honey also differed from those of rapeseed, chestnut, sunflower, orange, false acacia, and linden honeys that also contain lilac aldehyde stereoisomers. The specific enantiomer composition of lilac aldehydes may serve as a chemical marker for wild cherry honey. This study contributes to a deeper understanding of the chemical diversity of monofloral honeys and may contribute to their authentication and traceability.",
-   "url": "https://doi.org/10.3390/foods15234347"
-  },
-  {
-   "key": "doi:10.1017/s0008197326102050",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "b1563d325a78f9954f2abb5133ae11bc8cf98a7f",
-   "doi": "10.1017/s0008197326102050",
-   "pmid": "",
-   "title": "RECTIFICATION FOR COMMON MISTAKE: APPLYING THE “SUBJECTIVE” TEST OF INTENTION",
-   "journal": "The Cambridge Law Journal",
-   "date": "2026-12-02",
-   "authors": "Lachlan Peake",
-   "abstract": "Since 2019, English courts have followed FSHC Group Holdings Ltd. v GLAS Trust Corporation Ltd . [2019] EWCA Civ 1361, [2020] Ch. 365 and ostensibly applied a subjective test when making factual findings as to parties’ intentions in common mistake rectification claims. Commentators widely assumed that the return from the objective approach favoured in Chartbrook Ltd. v Persimmon Homes Ltd. [2009] UKHL 38, [2009] 1 A.C. 1101 to a subjective test would make common mistake rectification claims more difficult to establish. Analysis of trial decisions, however, reveals that courts following FSHC Group Holdings v GLAS Trust are still in substance taking an objective approach, and in certain commercial contexts the bar for claimants appears to have been lowered. The article explores the reasons for this and its doctrinal and policy implications.",
-   "url": "https://doi.org/10.1017/s0008197326102050"
-  },
-  {
-   "key": "doi:10.1007/s42161-026-02372-z",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "a18f32c99ad53521095b71561012f9c75c9d73ff",
-   "doi": "10.1007/s42161-026-02372-z",
-   "pmid": "",
-   "title": "Discovery and genome characterization of Rubus sadwavirus 1: a novel stramovirus infecting wild blackberry",
-   "journal": "Journal of plant pathology",
-   "date": "2026-12-02",
-   "authors": "P. Hellin, E. Demonty, P. Richet, S. Steyer, S. Massart",
-   "abstract": "",
-   "url": "https://doi.org/10.1007/s42161-026-02372-z"
   }
  ]
 }
