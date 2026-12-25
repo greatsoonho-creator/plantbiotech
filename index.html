@@ -101,6 +101,15 @@ main{min-width:0}
 .pill.soon{border-color:var(--new);color:var(--new)}
 .pill.dl.past{text-decoration:line-through;opacity:.55}
 .evmeta{font-size:13.5px;margin:3px 0 0;color:var(--fg)}
+.evrow h3{font-size:16px;margin:4px 0 0}
+.evrow h3 a .ext{font-size:12px;color:var(--muted);margin-left:2px}
+.evrow h3 a{text-decoration:none;border-bottom:1px solid var(--line)}
+.evrow .body{padding-top:11px;padding-bottom:11px}
+.pts{margin:6px 0 0;padding:0;list-style:none;font-size:13.5px;line-height:1.55;color:var(--fg)}
+.pts li{position:relative;padding-left:14px}
+.pts li::before{content:"•";position:absolute;left:2px;color:var(--c)}
+.pill.dl.na{color:var(--muted);text-decoration:none}
+.evmeta .src{color:var(--muted);font-size:12px}
 .evdl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
 .mon{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.04em;color:var(--muted);margin:18px 0 8px;display:flex;align-items:center;gap:10px}
 .mon::after{content:"";flex:1;height:1px;background:var(--line-soft)}
@@ -260,7 +269,7 @@ main{min-width:0}
     if (state.scope!=="all" && ev.scope!==state.scope) return false;
     if (state.fields.size && !(ev.fields||[]).some(f=>state.fields.has(f))) return false;
     if (q){
-      const hay = [ev.name_ko, ev.name, ev.location, ev.note, (ev.tags||[]).join(" "), (ev.fields||[]).join(" ")].join(" ").toLowerCase();
+      const hay = [ev.name_ko, ev.name, ev.location, ev.note, (ev.points||[]).join(' '), (ev.tags||[]).join(" "), (ev.fields||[]).join(" ")].join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -270,30 +279,32 @@ main{min-width:0}
     const n = tbd ? null : dd(ev.start);
     const running = !tbd && ev.start<=todayStr && ev.end>=todayStr;
     let pills = '<span class="cat">'+(ev.scope==="domestic"?"국내":"국외")+'</span><span class="pill">'+esc(ev.kind||"학회")+'</span>';
-    if (tbd) pills += '<span class="pill">일정 미공지</span>';
+    if (tbd) pills += '<span class="pill">'+(ev.est?(+ev.est.slice(5,7))+'월 예정 · 상세 미공지':'일정 미공지')+'</span>';
     else if (running) pills += '<span class="pill dd">진행 중</span>';
     else pills += '<span class="pill dd'+(n<=30?" soon":"")+'">'+ddLabel(n)+'</span>';
     (ev.fields||[]).forEach(f=>{ pills += '<span class="pill">'+esc(f)+'</span>'; });
     const dls = (ev.deadlines||[]).map(x=>{
       const m = dd(x.date), past = m<0;
-      return '<span class="pill dl'+(past?" past":(m<=30?" soon":""))+'">'+esc(x.label)+' '+esc(x.date)+(past?' (마감)':' · '+ddLabel(m))+'</span>';
-    }).join("");
-    const title = ev.url ? '<a href="'+esc(ev.url)+'" target="_blank" rel="noopener">'+esc(ev.name_ko||ev.name)+'</a>' : esc(ev.name_ko||ev.name);
-    return '<article class="item" style="--c:var(--c-event)"><div class="stripe"></div><div class="body">' +
+      const rng = x.from ? esc(x.from.slice(5))+' ~ '+esc(x.date.slice(5)) : esc(x.date);
+      return '<span class="pill dl'+(past?" past":(m<=30?" soon":""))+'">'+esc(x.label)+' '+rng+(past?' (마감)':' 마감 · '+ddLabel(m))+'</span>';
+    }).join("") || '<span class="pill dl na">초록 접수 일정 미공지</span>';
+    const intl = ev.scope!=="domestic";
+    const main = (intl && ev.name) ? ev.name : (ev.name_ko||ev.name);
+    const sub = intl ? (ev.name_ko && ev.name_ko!==main ? ev.name_ko : "") : (ev.name && ev.name!==main ? ev.name : "");
+    const title = ev.url ? '<a href="'+esc(ev.url)+'" target="_blank" rel="noopener" title="공식 페이지 열기">'+esc(main)+' <span class="ext">↗</span></a>' : esc(main);
+    const pts = (ev.points && ev.points.length) ? '<ul class="pts">'+ev.points.map(p=>'<li>'+esc(p)+'</li>').join("")+'</ul>' : (ev.note ? '<p class="sum">'+esc(ev.note)+'</p>' : '');
+    const when = tbd ? (ev.est ? '<b>'+esc(ev.est.slice(0,4))+'년 '+(+ev.est.slice(5,7))+'월 (예정)</b>' : '') : '<b>'+esc(fmtRange(ev.start,ev.end))+'</b>';
+    return '<article class="item evrow" style="--c:var(--c-event)"><div class="stripe"></div><div class="body">' +
       '<div class="row1">'+pills+'</div>' +
-      '<h3>'+title+'</h3>' +
-      (ev.name && ev.name!==ev.name_ko ? '<p class="orig">'+esc(ev.name)+'</p>' : '') +
-      '<p class="evmeta">'+(tbd?'':'<b>'+esc(fmtRange(ev.start,ev.end))+'</b>')+(ev.location?(tbd?'':' · ')+esc(ev.location):'')+'</p>' +
-      (dls ? '<div class="evdl">'+dls+'</div>' : '') +
-      (ev.note ? '<p class="sum">'+esc(ev.note)+'</p>' : '') +
-      ((ev.tags||[]).length ? '<div class="tags">'+ev.tags.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>' : '') +
-      (ev.source ? '<p class="orig">출처: '+esc(ev.source)+'</p>' : '') +
+      '<h3>'+title+'</h3>' + (sub ? '<p class="orig">'+esc(sub)+'</p>' : '') +
+      '<p class="evmeta">'+when+(ev.location?(when?' · ':'')+esc(ev.location):'')+(ev.source?' <span class="src">· 출처 '+esc(ev.source)+'</span>':'')+'</p>' +
+      '<div class="evdl">'+dls+'</div>' + pts +
       '</div></article>';
   }
   function renderFieldChips(){
     const all = new Set(); state.events.forEach(ev=>(ev.fields||[]).forEach(f=>all.add(f)));
     const names = FIELD_ORDER.filter(f=>all.has(f)).concat([...all].filter(f=>!FIELD_ORDER.includes(f)));
-    const cnt = {}; upcoming().forEach(ev=>(ev.fields||[]).forEach(f=>{ cnt[f]=(cnt[f]||0)+1; }));
+    const cnt = {}; upcoming().concat(state.events.filter(ev=>ev.status==='tbd' && ev.est && ev.est>=todayStr.slice(0,7))).forEach(ev=>(ev.fields||[]).forEach(f=>{ cnt[f]=(cnt[f]||0)+1; }));
     $("#fields").innerHTML = '<button class="chip" aria-pressed="'+(state.fields.size?"false":"true")+'" data-field="all">전체</button>' +
       names.map(f=>'<button class="chip'+((cnt[f]||0)?'':' zero')+'" aria-pressed="'+(state.fields.has(f)?"true":"false")+'" data-field="'+esc(f)+'">'+esc(f)+' <span class="n">'+(cnt[f]||0)+'</span></button>').join("");
     $("#scopes").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed", c.dataset.scope===state.scope?"true":"false"));
@@ -303,8 +314,10 @@ main{min-width:0}
     const list = $("#list"), sum = $("#summary");
     $("#empty").hidden = true;
     renderFieldChips();
-    const dated = upcoming().filter(ev=>evMatch(ev,q));
-    const tbd = state.events.filter(ev=>ev.status==="tbd" && evMatch(ev,q));
+    const dated0 = upcoming().filter(ev=>evMatch(ev,q));
+    const dated = dated0.concat(state.events.filter(ev=>ev.status==="tbd" && ev.est && evMatch(ev,q) && ev.est>=todayStr.slice(0,7)).map(ev=>Object.assign({},ev,{start:ev.est+"-28",_est:1}))).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0);
+    const tbdAll = state.events.filter(ev=>ev.status==="tbd" && evMatch(ev,q) && (!ev.est || ev.est>=todayStr.slice(0,7)));
+    const estd = tbdAll.filter(ev=>ev.est), tbd = tbdAll.filter(ev=>!ev.est);
     sum.hidden = false;
     sum.innerHTML = '<span><strong>'+dated.length+'</strong>건 예정'+(tbd.length?' · 일정 미공지 '+tbd.length+'건':'')+'</span>' +
       '<span>종료된 행사는 자동으로 숨겨지고, 마감일은 D-day로 표시됩니다</span>';
@@ -313,7 +326,7 @@ main{min-width:0}
     dated.forEach(ev=>{
       const m = ev.start.slice(0,4)+"년 "+(+ev.start.slice(5,7))+"월";
       if (m!==cur){ html += '<div class="mon">'+m+'</div>'; cur = m; }
-      html += evCardHtml(ev);
+      html += evCardHtml(ev._est ? Object.assign({},ev,{start:null}) : ev);
     });
     if (tbd.length){ html += '<div class="mon">일정 미공지 (정례 행사)</div>' + tbd.map(evCardHtml).join(""); }
     if (!dated.length && !tbd.length) html = '<div class="empty"><h2>조건에 맞는 학회가 없습니다</h2><p>분야·구분·검색어를 바꿔 보세요.</p></div>';
