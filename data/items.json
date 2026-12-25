@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-25T15:27:32+09:00",
-  "latest_run": "2026-12-25",
+  "generated_at": "2026-12-26T06:05:28+09:00",
+  "latest_run": "2026-12-26",
   "runs": [
+    {
+      "run": "2026-12-26",
+      "at": "2026-12-26T06:05:28+09:00",
+      "count": 9,
+      "note": "논문 9(genome 4: 가래나무아과 비교유전체·피칸 LOX, 루마니아 키위·다래 교잡 계통 관능평가, 튀르키예 재래 호두 품종 등록 이력, 석류 F1 계통 세균성마름병; fruit 5: 산조인 유산균 발효, 다래 키토산 코팅, 베리류 10종 25품종 비교, 잣나무 구과 항산화, 석류 품종 성분), policy 0·pvp 0(12.24~25 신규 보도·공고·법 개정·UPOV 소식 미확인, 가을철 산불 결과·백두대간 협의체·전북 2027 제도는 기수록 또는 7일 초과로 제외); 피드 7일내 미수록 후보 47건 중 9건 채택(피드 갱신 12.25 20:31Z, errors 0); 초록 없음 1건(잣나무 구과, doi.org DNS 차단); 원문 미열람 0건(youngnong·newscj·webeconomy DNS 차단이나 채택 기사 없음); 토요일이라 events.json 미수정"
+    },
     {
       "run": "2026-12-25",
       "at": "2026-12-25T15:27:32+09:00",
@@ -355,12 +361,6 @@
       "at": "2026-10-29T06:53:41+09:00",
       "count": 2,
       "note": "논문 0·정책/법령 2. 피드 후보 3건(밤나무 GATA는 기등록, 나머지 2건 무관). 원문 미열람 2건(businesskorea·mt·mobickeconomy DNS 차단). pvp 신규 없음. 국유림 시행령 개정(10/27 공포)은 월 확인 불가로 제외."
-    },
-    {
-      "run": "2026-10-28",
-      "at": "2026-10-28T06:55:00+09:00",
-      "count": 3,
-      "note": "논문 2(genome1,fruit1)·정책/법령 2. 피드 후보 4건(관련 없는 마가목류 2건 제외). 원문 미열람 2건(뉴스; newscj·heraldcorp·ncbi DNS 차단). 밤나무 GATA 논문은 초록 없음. pvp 신규 없음."
     }
   ],
   "items": [
@@ -411,6 +411,29 @@
       ],
       "collected_at": "2026-12-25",
       "run": "2026-12-25"
+    },
+    {
+      "id": "20261224-11913566",
+      "cat": "genome",
+      "title": "Comparative Genomics of Juglandoideae Reveals Lipid-Related Gene Family Dynamics and Identifies a Functional 13-Lipoxygenase Candidate in Pecan (Carya illinoinensis).",
+      "title_ko": "가래나무아과 비교유전체 분석으로 본 지질 관련 유전자군의 변화와 피칸(Carya illinoinensis)의 기능성 13-리폭시게나아제 후보 유전자 발굴",
+      "source": "Journal of Agricultural and Food Chemistry (DOI 기준, 피드 학술지명 미기재)",
+      "url": "https://doi.org/10.1021/acs.jafc.6c12877",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "paper",
+      "summary_ko": "피칸과 호두는 지방산 조성이 서로 다른 고유지 견과 작물이지만, 가래나무아과(Juglandoideae)에서 지질 형질의 유전체적 기반은 잘 밝혀져 있지 않다. Wang·Nieuwenhuizen·Xuan 등은 가래나무아과 9개 유전체와 포플러(Populus trichocarpa)를 비교해 오소그룹 구성, 유전자군 진화, 신터니, 지질·자스몬산 관련 유전자를 분석했다. 후보 오소그룹 대부분은 보존되어 있었고 일부에서만 계통 특이적 복제수 변화가 나타났다. 전장 리폭시게나아제(LOX) 166개를 찾아 9-LOX와 13-LOX로 분류했으며, 이 중 피칸은 16개였고 피칸 13-LOX 4개는 13번 염색체에 클러스터를 이루어 대표 가래나무아과 종에서 부분적으로 보존되어 있었다. 발현 분석에서 과실 발달 시료 중 전사체량이 가장 높은 CiLOX16을 우선 후보로 골랐고, 재조합 단백질 분석과 CiLOX16을 일시 발현시킨 잎의 정성 LC-MS 분석에서 13-HPOT로 판단되는 산물이 검출되었다. 다만 기능 근거는 정성 분석 수준이다. 호두·가래 등 소득지원 수실류의 지방산·향기 형질 후보 유전자를 찾을 때 참고할 비교유전체 틀이며, 밤나무 리시퀀싱 자료에서 유전자군 복제수 변이와 염색체 클러스터를 해석하는 방법론으로도 쓸 수 있다.",
+      "tags": [
+        "호두",
+        "피칸",
+        "가래나무아과",
+        "비교유전체",
+        "리폭시게나아제",
+        "지방산",
+        "유전자군 진화"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
     },
     {
       "id": "20261223-73dfcb5e",
@@ -671,6 +694,97 @@
       "run": "2026-12-25"
     },
     {
+      "id": "20261222-8c19b701",
+      "cat": "genome",
+      "title": "CONSUMER PREFERENCES FOR LOCALLY PRODUCED KIWIFRUIT: SENSORY EVALUATION OF SOME SELECTED HYBRID GENOTYPES AND NEW ROMANIAN CULTIVARS",
+      "title_ko": "지역 생산 키위에 대한 소비자 선호: 선발 교잡 계통과 루마니아 신품종(다래 포함)의 관능평가",
+      "source": "Fruit Growing Research",
+      "url": "https://doi.org/10.33045/fgr.v42.2026.17",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "루마니아에서 키위 산업이 빠르게 커지고 자국산 과실 수요가 늘면서, 새로 육성한 품종과 교잡 계통에 대한 소비자 평가 자료가 필요해졌다. Udrea·Stan·Moloșag·Toma·Stănică는 루마니아 육성 Actinidia deliciosa 품종 ‘Kisweet’·‘Kiball’·‘Kigiant’와 다래(A. arguta) 품종 ‘Ariana’, 25개가 넘는 종내·종간 Actinidia 교잡 계통, 대조 품종 ‘Bruno’·‘Hayward’를 대상으로 삼았다. 훈련된 전문 평가원과 주로 비훈련 일반 소비자가 5점 기호 척도로 외관·모양·크기·과육색·경도·다즙성·맛·향을 평가했고, 참가자는 성별·연령·거주지로 구분했으며, 식용 적숙기의 과중·과형지수·과육 경도·가용성 고형물·적정산도도 측정했다. 계통 간 관능 수용도의 차이가 컸고, 여러 실험 교잡 계통이 개별 항목과 종합 기호도에서 대조 품종보다 높은 평균 점수를 받았으며 등록된 루마니아 품종들도 뚜렷이 구별되는 양호한 관능 특성을 보였다(초록에 계통별 점수는 제시되지 않음). 저자들은 지역 적응 품종 육성 프로그램에 소비자 평가를 계속 통합할 것을 제안했다. 다래 품종 육성에서 종간 교잡 계통을 선발할 때 관능평가 항목과 패널 구성을 설계하는 참고 사례이며, 품종보호 출원 품종의 과실 품질 특성을 설명하는 보조 자료 구성에도 응용할 수 있다.",
+      "tags": [
+        "다래",
+        "Actinidia arguta",
+        "키위",
+        "종간교잡",
+        "관능평가",
+        "품종 육성",
+        "루마니아"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
+      "id": "20261222-b7bad685",
+      "cat": "fruit",
+      "title": "Lactiplantibacillus plantarum fermentation restructures physicochemical attributes, antioxidant potential, and volatile profiles of sour jujube seed.",
+      "title_ko": "Lactiplantibacillus plantarum 발효에 따른 산조인(묏대추 씨)의 이화학적 특성·항산화능·휘발성 성분 변화",
+      "source": "Food Chemistry (DOI 기준, 피드 학술지명 미기재)",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152811",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "산조인(묏대추 씨)은 수면·진정 소재로 쓰이지만 유산균 발효로 기능 성분을 높이는 가공 연구는 많지 않다. Pang·Li·Gu 등은 γ-아미노부티르산(GABA) 생성 균주 Lactiplantibacillus plantarum CHNP-91004로 산조인을 발효하고 이화학·구조·휘발성 성분·비표적 대사체 분석으로 변화를 평가했다. 발효 48시간 뒤 GABA는 0.512±0.025 mg/mL, 젖산은 3.413±0.102 mg/mL에 이르렀고 환원당과 다당은 각각 81.6%, 50.3% 줄었다. 총페놀은 66.2% 늘고 플라보노이드는 초기의 3.49배가 되었으며 DPPH·ABTS·PFRAP 활성도 높아졌다. 표면 공극 면적 비율과 휘발성 성분 총량(반정량)은 무접종 대조구의 2.52배와 9.52배였고, ROAV 분석에서 β-다마세논·데카날·노나날이 주요 향기 기여 성분으로 꼽혔다. 비표적 대사체 분석에서는 차등 대사물질 255개(주석 수준 2)가 확인되어 탄수화물·질소·페닐프로파노이드·플라보노이드·지질 대사가 함께 바뀐 것으로 나타났다. 대추 부산물(씨)의 발효 가공으로 GABA 강화 식품 소재를 만드는 근거이며, 대추·산림과수 가공품의 기능성 평가 지표를 정할 때 참고할 수 있다.",
+      "tags": [
+        "대추",
+        "산조인",
+        "유산균 발효",
+        "GABA",
+        "항산화",
+        "휘발성 성분",
+        "대사체"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
+      "id": "20261222-c95b20cf",
+      "cat": "genome",
+      "title": "Bazı Yerli Ceviz (Juglans regia L.) Çeşitlerinin Sicil Kayitlarina Dayali Orijin ve Seleksiyon Tarihçesi ile Pomolojik Karakterizasyonu",
+      "title_ko": "등록 기록에 근거한 튀르키예 재래 호두(Juglans regia L.) 품종의 기원·선발 이력과 과실 특성 조사",
+      "source": "Meyve Bilimi",
+      "url": "https://doi.org/10.51532/meyve.2060994",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "튀르키예 호두 재배와 육종의 바탕이 된 재래 품종들은 널리 쓰이지만 어디서 어떤 나무로부터 선발되었는지에 대한 공식 기록이 학술적으로 정리된 적이 없었다. Erdal Orman은 아타튀르크 원예중앙연구소(Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü)의 호두 등록 대장과 보관 문서를 근거로 재래 호두 품종·계통의 기원을 처음으로 연대순으로 정리했다. 등록 카드 기록을 통해 Yalova-1, Yalova-3, Yalova-4, Bilecik, Şebin(Giresun/8), Şen-1 등 핵심 품종이 어느 지역, 어느 생산자 과원에서 어떤 수체 특성으로 선발되었는지를 공식적으로 확인했다. 2024~2025년 생육기의 과실 특성·생물계절 조사에서 등록 품종의 표현형 발현이 안정적임을 확인했고, 과실 품질 자료를 주성분분석(PCA)과 히트맵 군집분석에 적용해 품종 간 농업형태적 변이와 유연관계를 제시했다(초록에 개별 수치는 없음). 저자는 재래 호두 유전자원의 이력 추적, 등록 이력의 문서화, 육종 프로그램의 지역·품종 조합 설계에 쓰일 자료라고 평가했다. 품종의 유래와 선발 경위를 기록으로 입증하는 방식은 밤나무·호두 재래 품종의 육성 경과를 정리하거나 품종보호 출원서의 육성 과정 항목을 작성할 때 참고할 만하다.",
+      "tags": [
+        "호두",
+        "Juglans regia",
+        "재래 품종",
+        "품종 등록",
+        "선발 이력",
+        "과실 특성",
+        "유전자원"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
+      "id": "20261222-8f17ddb4",
+      "cat": "fruit",
+      "title": "Farklı Nar (Punica granatum L.) Çeşit ve Genotiplerinin Fiziksel Özellikleri ve Biyokimyasal İçeriklerinin Değerlendirmesi",
+      "title_ko": "석류(Punica granatum L.) 품종·계통별 과실의 물리적 특성과 생화학 성분 평가",
+      "source": "Meyve Bilimi",
+      "url": "https://doi.org/10.51532/meyve.2003794",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "석류는 품종과 계통에 따라 과실 특성과 기능 성분 함량이 크게 달라 품종별 비교 자료가 필요하다. Çolak·Pepe·Çelik은 튀르키예의 석류 품종 Hicaz와 계통 Tatlı Hacıkadem(단맛), Tatlı Aktaş(단맛), Ekşi Hacıkadem(신맛)의 과실 특성과 생화학 성분을 비교했다. 과중은 139.29~321.48 g, 과경은 66.16~84.71 mm, 과실당 가종피 수는 285~555개, 가종피 무게는 88.93~178.82 g 범위였고 과실 특성은 대체로 Hicaz가 가장 우수했다. 가용성 고형물은 19.74~23.50%로 Ekşi Hacıkadem이 가장 높았고, 총페놀은 443.11~616.01 mg GAE/100 g(최고 Tatlı Hacıkadem), 총플라보노이드는 12.40~35.33 mg CAE/100 g(최고 Hicaz), 항산화능은 91.61~98.09%(최고 Ekşi Hacıkadem)였다. 저자들은 단맛 계통이 대체로 페놀·플라보노이드 함량이 높고 신맛 계통은 항산화능이 높다고 정리했다. 석류는 소득지원 수실류 품목으로, 소수 품종·계통의 과실 특성과 기능 성분을 함께 제시하는 구성은 돌배·산딸기 등 산림과수 품종 특성표를 만들 때 참고가 된다.",
+      "tags": [
+        "석류",
+        "품종 비교",
+        "과실 특성",
+        "총페놀",
+        "플라보노이드",
+        "항산화"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
       "id": "20261221-4259dc65",
       "cat": "policy",
       "title": "[인사] 산림청",
@@ -785,6 +899,29 @@
       "run": "2026-12-24"
     },
     {
+      "id": "20261221-7f3e2652",
+      "cat": "genome",
+      "title": "Assessment of genetic variability, trait associations and bacterial blight response in F₁ pomegranate (Punica granatum L.) hybrids using multivariate analysis",
+      "title_ko": "다변량 분석을 이용한 석류(Punica granatum L.) F1 교잡 계통의 유전 변이·형질 상관 및 세균성마름병 반응 평가",
+      "source": "Discover Plants",
+      "url": "https://doi.org/10.1007/s44372-026-01106-w",
+      "date": "2026-12-21",
+      "date_key": "2026-12-21",
+      "type": "paper",
+      "summary_ko": "석류 육종에서는 과실 품질이 좋으면서 세균성마름병에 견디는 계통의 선발이 과제다. Sharma·Thakur·Dangi·Verma는 14개 교배조합에서 얻은 석류 F1 교잡 계통 58개를 대상으로 수체·잎·꽃·과실·가종피 형질과 세균성마름병 반응을 양적·질적 형질 53개로 조사했다. 변이계수는 2.74~38.10%로 변이 폭이 컸고, 과중은 75.60~274.25 g(최대 ‘G-137 × NT-1 (I)’), 가종피 비율은 ‘MH-1 × KK (III)’에서 58.29%로 가장 높았으며, ‘KK × NT-1 (IV)’는 가용성 고형물 13.90 °Brix와 총당 11.40%로 가장 높았다. 과중은 과장(r=0.86), 과경(r=0.90), 주당 수량(r=0.99)과 강한 정의 상관을 보였고, 고유값 1 이상인 주성분 9개가 전체 변이의 80.96%를 설명했다(PC1 21.46%, PC2 20.15%). 모든 계통에서 병징이 나타나 잎 발병률은 100%, 과실 발병률은 62.50~100%였고 병 심각도는 잎 30~88%, 과실 16.60~77.01%였으나 ‘G × NT-1’과 ‘G × MH-1’ 조합 계통은 상대적으로 중간 정도의 감수성을 보였다. Ward 군집분석으로 58개 계통은 32개와 26개의 두 군으로 나뉘었다. 석류는 소득지원 수실류 품목이며, 교배 실생 집단의 특성 조사와 선발에 형질 상관·PCA·군집분석을 함께 쓰는 틀은 밤나무·산딸기 교잡 계통 평가에도 그대로 적용할 수 있다.",
+      "tags": [
+        "석류",
+        "F1 교잡 계통",
+        "세균성마름병",
+        "유전 변이",
+        "PCA",
+        "군집분석",
+        "육종"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
       "id": "20261220-86ee0829",
       "cat": "genome",
       "title": "Genome-Wide Identification of the ATP-Binding Cassette (ABC) Protein Superfamily in Jujube (Ziziphus jujuba Mill.) and Its Expression Profiles During Fruit Development",
@@ -853,6 +990,75 @@
       ],
       "collected_at": "2026-12-24",
       "run": "2026-12-24"
+    },
+    {
+      "id": "20261219-ed5899e4",
+      "cat": "fruit",
+      "title": "Effects of chitosan/chitosan-silica nanoparticle coatings on kiwiberry ( Actinidia arguta ) ripening metabolism",
+      "title_ko": "키토산 및 키토산-실리카 나노입자 코팅이 다래(Actinidia arguta) 후숙 대사에 미치는 영향",
+      "source": "Journal of Berry Research",
+      "url": "https://doi.org/10.1177/18785093261516808",
+      "date": "2026-12-19",
+      "date_key": "2026-12-19",
+      "type": "paper",
+      "summary_ko": "다래(Actinidia arguta)는 영양가가 높지만 저장 수명이 짧아 상업화에 제약이 있고, 키토산계 가식성 코팅이 안전한 저장성 연장 수단으로 주목받고 있다. Cao·Qi·Han·Qiao·Wang·Guo는 키토산(CTS)과 키토산-실리카 나노입자(CTS-SiNPs) 코팅을 처리한 다래를 25°C와 4°C에 저장하면서 플라보노이드·유기산·아미노산·당·식물호르몬 변화를 HPLC-MS/MS로 분석했다. 차등 대사물질은 모두 48개였고, CTS-SiNP 코팅이 CTS보다 더 많은 대사물질을 바꾸었으며 그 차이는 4°C에서 두드러졌다. 저장 초기에는 두 코팅 모두 아미노산 수준이 높았고, 25°C에서는 플라보노이드 전구체인 L-페닐알라닌이 늘었지만 대부분의 플라보노이드는 줄었으며, 4°C에서는 저장 초기에 L-아르기닌과 L-글루타민이 감소했다. 식용 적숙기에는 두 코팅 모두 이소류신/류신과 페닐알라닌을 높이고 자당을 낮추었다. 저자들은 키토산계 코팅, 특히 CTS-SiNP가 온도에 따라 달라지는 후숙 대사를 조절해 저장 중 품질 유지에 도움이 될 수 있다고 보았다. 다래 수확 후 관리 기술과 유통 지침을 검토할 때 저장 온도별 코팅 효과의 대사 근거로 쓸 수 있다.",
+      "tags": [
+        "다래",
+        "Actinidia arguta",
+        "키토산 코팅",
+        "실리카 나노입자",
+        "후숙",
+        "저장성",
+        "대사체"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
+      "id": "20261219-e0ef9c98",
+      "cat": "fruit",
+      "title": "Quality characteristics and nutrients of different berry species",
+      "title_ko": "여러 베리류 종·품종의 품질 특성과 영양 성분 비교",
+      "source": "BMC Plant Biology",
+      "url": "https://doi.org/10.1186/s12870-026-10675-7",
+      "date": "2026-12-19",
+      "date_key": "2026-12-19",
+      "type": "paper",
+      "summary_ko": "베리류의 종과 품종 생산이 해마다 늘고 있어 주요 품질 특성을 비교하고 상업성이 있는 품종을 가려낼 필요가 있다. Atak·Baydoğan·Sönmez·Mohamed는 튀르키예에서 베리류 10종 25품종을 대상으로 주요 품질 요소 16개를 분석하고, 과실이 충분히 달린 품종은 건강 관련 성분 6개를 추가로 조사했으며 품질 요소 간 상관도 살폈다. 다래(kiwiberry) 품종들은 가용성 고형물(Brix), 과실 크기(폭·길이), 신초 특성에서 두드러졌다. 구스베리 ‘Niesluchowski’와 사스카툰베리 ‘Northline’은 가용성 고형물이 높았고, 산딸기류(raspberry) ‘Polana’는 산도가 가장 높았다. 건강 관련 성분에서는 다래 품종 Issai·Roter Riese·Chang Bai가 총페놀과 비타민 C에서 다른 품종보다 높았고, 흑구기자와 산딸기류 ‘Poronna Rosa’는 항산화 활성이, ‘Sugano’는 총플라보노이드 함량이 높았다(초록에 구체적 함량 수치는 없음). 저자들은 결과를 생식용 적합성 중심으로 해석했으며 가공·기능성 용도에는 별도 지표로 포장 연구가 필요하다고 밝혔다. 다래와 산딸기 품종을 같은 조건에서 비교한 자료이므로, 산딸기 품종보호 출원 시 대조품종 선정이나 다래·산딸기 품질 평가 항목을 정할 때 참고할 수 있다.",
+      "tags": [
+        "다래",
+        "산딸기",
+        "베리류",
+        "품종 비교",
+        "가용성 고형물",
+        "총페놀",
+        "비타민 C"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
+    },
+    {
+      "id": "20261219-90fa3351",
+      "cat": "fruit",
+      "title": "Integrated metabolomics and network pharmacology reveal key antioxidant compounds in Pinus koraiensis Siebold & Zucc. pinecones",
+      "title_ko": "대사체학과 네트워크 약리학 통합 분석으로 밝힌 잣나무(Pinus koraiensis) 구과의 핵심 항산화 성분",
+      "source": "BMC Plant Biology",
+      "url": "https://doi.org/10.1186/s12870-026-10637-z",
+      "date": "2026-12-19",
+      "date_key": "2026-12-19",
+      "type": "paper",
+      "summary_ko": "Wen·Li·Jiang·Li·Zhao·Zheng이 BMC Plant Biology에 발표한 논문으로, 제목에 따르면 잣나무(Pinus koraiensis) 구과(잣송이)를 대상으로 대사체 분석과 네트워크 약리학을 통합해 핵심 항산화 화합물을 찾은 연구다. 피드에 초록이 실려 있지 않고 DOI 원문도 열리지 않아 분석 시료, 검출 화합물 수, 활성 수치 등 구체적 결과는 확인하지 못했다. 잣은 산림청 소득지원 수실류 품목이며, 잣 수확 후 남는 구과 부산물의 기능성 소재화 가능성을 다룬 자료로 보이므로 원문 확인 후 임산 부산물 활용 연구에 참고할 만하다. (초록 없음)",
+      "tags": [
+        "잣",
+        "Pinus koraiensis",
+        "구과",
+        "항산화",
+        "대사체",
+        "네트워크 약리학",
+        "부산물"
+      ],
+      "collected_at": "2026-12-26",
+      "run": "2026-12-26"
     },
     {
       "id": "20261218-db0b597c",
