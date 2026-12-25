@@ -1,0 +1,726 @@
+{
+ "updated_at": "2026-12-25T15:30:00+09:00",
+ "events": [
+  {
+   "id": "pag34-2027",
+   "name_ko": "국제 식물·동물 유전체 학회 (PAG 34)",
+   "name": "Plant & Animal Genome Conference (PAG 34)",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-01-08",
+   "end": "2027-01-12",
+   "location": "San Diego, 미국 (Town & Country Resort)",
+   "url": "https://www.intlpag.org/",
+   "deadlines": [],
+   "tags": [
+    "유전체",
+    "육종"
+   ],
+   "note": "식물·동물 유전체 프로젝트의 최신 성과를 나누는 대형 국제 학회로, 해마다 약 3,000명이 60여 개국에서 참가합니다. 사전등록이 열려 있습니다.",
+   "source": "intlpag.org",
+   "fields": [
+    "유전체",
+    "육종학",
+    "식물"
+   ]
+  },
+  {
+   "id": "iufro-treebiotech-2027",
+   "name_ko": "IUFRO 수목 생명공학 학회 (Tree Biotechnology 2027)",
+   "name": "IUFRO Tree Biotechnology 2027",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-04-25",
+   "end": "2027-04-30",
+   "location": "Stellenbosch, 남아프리카공화국",
+   "url": "https://www.iufro.org/",
+   "deadlines": [],
+   "tags": [
+    "산림유전체",
+    "수목 생명공학"
+   ],
+   "note": "산림 수목의 유전체·분자생물·생명공학을 다루는 격년 IUFRO 학회입니다(2024년은 미국 애나폴리스). 일정은 제3자 일정 사이트 기준이므로 IUFRO 공식 공지로 확인이 필요합니다.",
+   "source": "luminik.io (제3자, 공식 확인 필요)",
+   "fields": [
+    "산림과학",
+    "생명공학",
+    "유전체"
+   ]
+  },
+  {
+   "id": "upov-twm5-2027",
+   "name_ko": "UPOV 기술작업반 TWM/5 (시험방법·기법)",
+   "name": "UPOV Technical Working Party on Testing Methods and Techniques (TWM/5)",
+   "kind": "국제회의",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-05-10",
+   "end": "2027-05-13",
+   "location": "Alexandria, Virginia, 미국 (하이브리드)",
+   "url": "https://www.upov.int/en/about-upov/events",
+   "deadlines": [],
+   "tags": [
+    "품종보호",
+    "DUS"
+   ],
+   "note": "DUS 심사에 쓰는 시험 방법과 분자 기법을 다루는 UPOV 작업반입니다.",
+   "source": "UPOV 회의 일정",
+   "fields": [
+    "품종보호",
+    "육종학"
+   ]
+  },
+  {
+   "id": "minority-trees-2027",
+   "name_ko": "희소 수종 국제회의 (Minority Tree Species 2027)",
+   "name": "Minority Tree Species 2027",
+   "kind": "국제회의",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "location": "Aalborg, 덴마크",
+   "url": "https://www.slu.se/en/about-slu/organisation/departments/southern-swedish-forest-research-centre/research-ssv2/minority_tree_species2027/about/",
+   "deadlines": [],
+   "tags": [
+    "희귀수종",
+    "참나무"
+   ],
+   "note": "희귀·소수 수종의 보전과 임업 활용(목재·열매 등)을 다루는 4일 일정의 회의로, 야외 답사 2회가 포함됩니다.",
+   "source": "SLU",
+   "fields": [
+    "산림과학"
+   ]
+  },
+  {
+   "id": "ishs-pear-2027",
+   "name_ko": "제15회 국제 배 심포지엄",
+   "name": "XV International Pear Symposium",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-05-30",
+   "end": "2027-06-03",
+   "location": "Lleida, 스페인",
+   "url": "https://ishs.org/symposium/816",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2026-10-31"
+    },
+    {
+     "label": "원고 마감",
+     "date": "2027-05-31"
+    }
+   ],
+   "tags": [
+    "돌배"
+   ],
+   "note": "ISHS 후원 배 분야 국제 심포지엄입니다. 초록 접수는 지났고 원고 마감이 남아 있습니다.",
+   "source": "ISHS",
+   "fields": [
+    "원예"
+   ]
+  },
+  {
+   "id": "upov-two59-2027",
+   "name_ko": "UPOV 기술작업반 TWO/59 (관상식물·산림수목)",
+   "name": "UPOV Technical Working Party for Ornamental Plants and Forest Trees (TWO/59)",
+   "kind": "국제회의",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-06-08",
+   "end": "2027-06-11",
+   "location": "Yokohama, 일본 (하이브리드)",
+   "url": "https://www.upov.int/en/about-upov/events",
+   "deadlines": [],
+   "tags": [
+    "품종보호",
+    "DUS",
+    "산림수목"
+   ],
+   "note": "관상식물과 산림수목의 DUS 심사지침을 논의하는 UPOV 작업반입니다.",
+   "source": "UPOV 회의 일정",
+   "fields": [
+    "품종보호",
+    "산림과학"
+   ]
+  },
+  {
+   "id": "eucarpia-fruit-2027",
+   "name_ko": "제17회 EUCARPIA 과수 육종·유전학 심포지엄",
+   "name": "XVII EUCARPIA Symposium on Fruit Breeding and Genetics",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "location": "Alnarp, 스웨덴",
+   "url": "https://ishs.org/symposium/855",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "원고 마감",
+     "date": "2027-06-14"
+    }
+   ],
+   "tags": [
+    "육종",
+    "유전체"
+   ],
+   "note": "과수 육종과 유전학을 다루는 유럽 육종학회(EUCARPIA)의 정례 심포지엄입니다. 초록 접수는 지났습니다.",
+   "source": "ISHS",
+   "fields": [
+    "육종학",
+    "유전체",
+    "원예"
+   ]
+  },
+  {
+   "id": "ishs-chestnut-2027",
+   "name_ko": "제8회 국제 밤 심포지엄",
+   "name": "VIII International Chestnut Symposium",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-06-16",
+   "end": "2027-06-18",
+   "location": "Torino, 이탈리아",
+   "url": "https://www.ics2027.com/",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2027-01-20"
+    },
+    {
+     "label": "원고 마감",
+     "date": "2027-04-30"
+    }
+   ],
+   "tags": [
+    "밤"
+   ],
+   "note": "ISHS 후원 밤 분야 전문 국제 심포지엄입니다. 초록 마감이 가장 가깝습니다.",
+   "source": "ISHS",
+   "fields": [
+    "원예",
+    "산림과학"
+   ]
+  },
+  {
+   "id": "ishs-walnut-2027",
+   "name_ko": "제10회 국제 호두·피칸 심포지엄",
+   "name": "X International Symposium on Walnut and Pecan",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "location": "Istanbul, 튀르키예",
+   "url": "https://ishs.org/symposium/844",
+   "deadlines": [],
+   "tags": [
+    "호두"
+   ],
+   "note": "ISHS 후원 호두·피칸 분야 국제 심포지엄입니다. 마감일은 아직 공지되지 않았습니다.",
+   "source": "ISHS",
+   "fields": [
+    "원예"
+   ]
+  },
+  {
+   "id": "upov-twf58-2027",
+   "name_ko": "UPOV 기술작업반 TWF/58 (과수)",
+   "name": "UPOV Technical Working Party for Fruit Crops (TWF/58)",
+   "kind": "국제회의",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-07-05",
+   "end": "2027-07-08",
+   "location": "온라인",
+   "url": "https://www.upov.int/en/about-upov/events",
+   "deadlines": [],
+   "tags": [
+    "품종보호",
+    "DUS",
+    "과수"
+   ],
+   "note": "과수 DUS 심사지침을 논의하는 UPOV 작업반입니다. 2026년 57차(독일 라이프치히) 안건에는 개암 심사지침이 포함됐습니다.",
+   "source": "UPOV 회의 일정",
+   "fields": [
+    "품종보호",
+    "원예"
+   ]
+  },
+  {
+   "id": "ishs-rubus-2027",
+   "name_ko": "제14회 국제 Rubus·Ribes 심포지엄",
+   "name": "XIV International Rubus and Ribes Symposium",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-07-11",
+   "end": "2027-07-16",
+   "location": "Pergine Valsugana, 이탈리아",
+   "url": "https://ruri.santorsola.com/",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2027-01-11"
+    },
+    {
+     "label": "원고 마감",
+     "date": "2027-05-31"
+    }
+   ],
+   "tags": [
+    "산딸기",
+    "복분자"
+   ],
+   "note": "ISHS 후원 산딸기류(Rubus)·까치밥나무류(Ribes) 전문 국제 심포지엄입니다. 초록 마감이 임박했습니다.",
+   "source": "ISHS",
+   "fields": [
+    "원예"
+   ]
+  },
+  {
+   "id": "iufro-foresthealth-2027",
+   "name_ko": "IUFRO 산림건강 국제회의 (Division 7)",
+   "name": "IUFRO Division 7 Forest Health Conference",
+   "kind": "국제회의",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-08-09",
+   "end": "2027-08-13",
+   "location": "Edmonton, Alberta, 캐나다",
+   "url": "https://www.iufro.org/",
+   "deadlines": [],
+   "tags": [
+    "산림병해충"
+   ],
+   "note": "산림 병해충·침입종 관리와 피해 평가를 중심으로 한 IUFRO 산림건강 분과 국제회의입니다.",
+   "source": "IUFRO 메일링 공지",
+   "fields": [
+    "산림과학"
+   ]
+  },
+  {
+   "id": "ishs-kiwifruit-2027",
+   "name_ko": "제12회 국제 키위 심포지엄",
+   "name": "XII International Symposium on Kiwifruit",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-09-05",
+   "end": "2027-09-10",
+   "location": "Matera, 이탈리아",
+   "url": "https://www.ishs.org/symposium/782",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2026-12-16"
+    },
+    {
+     "label": "원고 마감",
+     "date": "2027-06-06"
+    }
+   ],
+   "tags": [
+    "다래"
+   ],
+   "note": "ISHS 후원 키위(Actinidia) 분야 국제 심포지엄입니다. 초록 접수는 지났고 원고 마감이 남아 있습니다.",
+   "source": "ISHS",
+   "fields": [
+    "원예"
+   ]
+  },
+  {
+   "id": "upov-oct-2027",
+   "name_ko": "UPOV 기술위원회·행정법률위원회·이사회",
+   "name": "UPOV Technical Committee, CAJ, Consultative Committee and Council",
+   "kind": "국제회의",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-10-25",
+   "end": "2027-10-29",
+   "location": "Geneva, 스위스 (하이브리드)",
+   "url": "https://www.upov.int/en/about-upov/events",
+   "deadlines": [],
+   "tags": [
+    "품종보호",
+    "UPOV"
+   ],
+   "note": "기술위원회(TC) 10/25~26, 행정법률위원회(CAJ) 10/27, 자문위원회 10/28, 이사회 10/29 순으로 열립니다. 일정은 UPOV 공지 기준입니다.",
+   "source": "UPOV 회의 일정",
+   "fields": [
+    "품종보호"
+   ]
+  },
+  {
+   "id": "kr-forest-joint",
+   "name_ko": "산림과학 공동학술대회 (한국산림과학회 등 7개 학회)",
+   "name": "Korean Forest Science Joint Conference",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "서울 (최근 한국과학기술회관)",
+   "url": "https://www.manuscriptlink.com/society/ksfs/conference/ksfs2025winter/invite",
+   "deadlines": [],
+   "tags": [
+    "산림유전생리",
+    "산림과학"
+   ],
+   "note": "한국산림유전생리학회 등이 함께 여는 연 1회 겨울 학술대회입니다. 2024년은 2월 14일, 2025년은 2월 18~19일에 열렸고 2027년 일정은 아직 확인되지 않았습니다.",
+   "source": "한국산림과학회",
+   "fields": [
+    "산림과학"
+   ]
+  },
+  {
+   "id": "kr-hort-spring",
+   "name_ko": "한국원예학회 정기총회 및 춘계학술발표회",
+   "name": "Korean Society for Horticultural Science Spring Meeting",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "2026년은 수원컨벤션센터",
+   "url": "",
+   "deadlines": [],
+   "tags": [
+    "원예",
+    "과수"
+   ],
+   "note": "2026년에는 5월 20~23일(제123차)에 열렸습니다. 2027년 일정은 아직 확인되지 않았습니다.",
+   "source": "한국원예학회",
+   "fields": [
+    "원예"
+   ]
+  },
+  {
+   "id": "kr-kspbt",
+   "name_ko": "한국식물생명공학회 정기학술대회 및 총회",
+   "name": "Korean Society of Plant Biotechnology Annual Meeting",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "2025년은 부산",
+   "url": "https://www.kspbt.or.kr/conference/main.html",
+   "deadlines": [],
+   "tags": [
+    "식물생명공학"
+   ],
+   "note": "2024년은 8월 26~28일(제주), 2025년은 8월 16~19일(부산)에 열렸고 2027년 일정은 아직 확인되지 않았습니다.",
+   "source": "한국식물생명공학회",
+   "fields": [
+    "생명공학",
+    "식물"
+   ]
+  },
+  {
+   "id": "kr-breeding",
+   "name_ko": "한국육종학회 학술발표회",
+   "name": "Korean Society of Breeding Science Meeting",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "",
+   "url": "https://www.breeding.or.kr/html/",
+   "deadlines": [],
+   "tags": [
+    "육종"
+   ],
+   "note": "2026년 학술발표회가 끝났고 2027년 일정은 아직 확인되지 않았습니다.",
+   "source": "한국육종학회",
+   "fields": [
+    "육종학"
+   ]
+  },
+  {
+   "id": "kr-forest-outlook",
+   "name_ko": "산림·임업 전망 (국립산림과학원)",
+   "name": "Forest and Forestry Outlook (NIFoS)",
+   "kind": "설명회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "서울 (2026년은 여의도 전경련회관)",
+   "url": "https://www.heraldk.com/article/2025122318212660302",
+   "deadlines": [],
+   "tags": [
+    "산림정책",
+    "임업"
+   ],
+   "note": "국립산림과학원이 해마다 1월에 여는 행사입니다. 2026년에는 1월 15일에 제9회가 열렸고 제10회 일정은 아직 확인되지 않았습니다.",
+   "source": "헤럴드경제",
+   "fields": [
+    "산림과학"
+   ]
+  },
+  {
+   "id": "dbg-mbp-2027",
+   "name_ko": "식물분자생물학 학술회의 (DBG Molecular Biology of Plants)",
+   "name": "DBG Molecular Biology of Plants (SPPMB)",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-02-08",
+   "end": "2027-02-11",
+   "location": "Hennef, 독일",
+   "url": "https://www.deutsche-botanische-gesellschaft.de/en/dates",
+   "deadlines": [],
+   "tags": [
+    "식물분자생물학"
+   ],
+   "fields": [
+    "식물",
+    "생명공학"
+   ],
+   "note": "독일식물학회(DBG) 식물생리·분자생물학 분과의 학술회의입니다.",
+   "source": "DBG"
+  },
+  {
+   "id": "nappn-2027",
+   "name_ko": "북미 식물 표현체 네트워크 연례학회 (NAPPN 2027)",
+   "name": "North American Plant Phenotyping Network Annual Conference",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-02-15",
+   "end": "2027-02-18",
+   "location": "Raleigh, North Carolina, 미국 (NC State)",
+   "url": "https://plantphenotyping.org/conference-home",
+   "deadlines": [],
+   "tags": [
+    "표현체",
+    "phenomics"
+   ],
+   "fields": [
+    "표현체",
+    "식물"
+   ],
+   "note": "식물 표현체(phenomics) 분야의 대표 학회로, 개막일 2/15에는 PlantCV 실습 등 사전 워크숍이 열립니다.",
+   "source": "NAPPN"
+  },
+  {
+   "id": "york-peb-2027",
+   "name_ko": "식물 공학생물학 심포지엄 (Plant Engineering Biology Symposium 2027)",
+   "name": "Plant Engineering Biology Symposium 2027",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-03-17",
+   "end": "2027-03-19",
+   "location": "York, 영국",
+   "url": "https://globalplantcouncil.org/event/plant-engineering-biology-symposium-2027/",
+   "deadlines": [],
+   "tags": [
+    "식물생명공학"
+   ],
+   "fields": [
+    "생명공학",
+    "식물"
+   ],
+   "note": "학계와 산업계의 식물 공학생물학 전문가가 모이는 심포지엄으로, 영국·유럽 초청 연사가 발표합니다.",
+   "source": "Global Plant Council"
+  },
+  {
+   "id": "ishs-soilless-2027",
+   "name_ko": "제5회 국제 무토양 재배·수경 심포지엄 (ISSCH 2027)",
+   "name": "V International Symposium on Soilless Culture and Hydroponics",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-03-30",
+   "end": "2027-04-03",
+   "location": "Palermo, 이탈리아",
+   "url": "https://ishs.org/?p=5313",
+   "deadlines": [],
+   "tags": [
+    "수경재배"
+   ],
+   "fields": [
+    "스마트온실",
+    "원예"
+   ],
+   "note": "ISHS 후원으로 무토양 재배와 수경 재배의 지속가능 생산, 자원 효율, 순환·폐쇄형 시스템을 다룹니다.",
+   "source": "ISHS"
+  },
+  {
+   "id": "greensys-2027",
+   "name_ko": "국제 스마트·지속가능 온실 시스템 심포지엄 (GreenSys2027)",
+   "name": "GreenSys2027 – International Symposium on Smart and Sustainable Greenhouse Systems",
+   "kind": "심포지엄",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-06-06",
+   "end": "2027-06-10",
+   "location": "Wageningen, 네덜란드",
+   "url": "https://www.greensys2027.com/",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2026-10-01"
+    }
+   ],
+   "tags": [
+    "스마트온실",
+    "CEA"
+   ],
+   "fields": [
+    "스마트온실",
+    "원예"
+   ],
+   "note": "ISHS 후원 제어환경농업(CEA)·스마트 온실 심포지엄입니다. 초록 접수는 지났습니다.",
+   "source": "ISHS / Wageningen Univ."
+  },
+  {
+   "id": "ift-first-2027",
+   "name_ko": "IFT FIRST 2027 (식품과학 연례 학회·박람회)",
+   "name": "IFT FIRST 2027",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-07-11",
+   "end": "2027-07-14",
+   "location": "Chicago, 미국 (McCormick Place)",
+   "url": "https://www.ift.org/events/ift-first",
+   "deadlines": [
+    {
+     "label": "초록 마감",
+     "date": "2027-01-08"
+    }
+   ],
+   "tags": [
+    "식품가공"
+   ],
+   "fields": [
+    "식품·가공"
+   ],
+   "note": "미국식품기술자협회(IFT)의 연례 행사로, 초록 접수가 곧 마감됩니다.",
+   "source": "IFT"
+  },
+  {
+   "id": "aspb-2027",
+   "name_ko": "식물생물학 2027 (ASPB Plant Biology 2027)",
+   "name": "Plant Biology 2027 (ASPB Annual Meeting)",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-07-31",
+   "end": "2027-08-03",
+   "location": "Albuquerque, New Mexico, 미국",
+   "url": "https://plantbiology.aspb.org/",
+   "deadlines": [],
+   "tags": [
+    "식물생물학"
+   ],
+   "fields": [
+    "식물",
+    "생명공학"
+   ],
+   "note": "미국식물생물학회(ASPB)의 연례 학회로, 해마다 40여 개국 1,300명 안팎이 참가합니다.",
+   "source": "ASPB"
+  },
+  {
+   "id": "phenplas-2027",
+   "name_ko": "식물 표현형 가소성 국제학회 (PhenPlasPlants 2027)",
+   "name": "PhenPlasPlants 2027 – International Conference on Phenotypic Plasticity in Plants",
+   "kind": "학회",
+   "scope": "intl",
+   "status": "confirmed",
+   "start": "2027-10-07",
+   "end": "2027-10-08",
+   "location": "Potsdam, 독일",
+   "url": "https://www.uni-potsdam.de/en/ppp/phenplasplants-2027",
+   "deadlines": [],
+   "tags": [
+    "표현형 가소성"
+   ],
+   "fields": [
+    "표현체",
+    "식물"
+   ],
+   "note": "식물의 표현형 가소성을 다루는 학회로, 등록은 2027년에 열립니다.",
+   "source": "Univ. Potsdam"
+  },
+  {
+   "id": "kr-taxonomy",
+   "name_ko": "한국식물분류학회 학술발표회",
+   "name": "Korean Society of Plant Taxonomists Meeting",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "2026년은 한림대학교(춘천)",
+   "url": "https://dsai.hallym.ac.kr/bbs/multibiomics/625/381181/artclView.do",
+   "deadlines": [],
+   "tags": [
+    "식물분류학"
+   ],
+   "fields": [
+    "식물분류학"
+   ],
+   "note": "제57회가 2026년 2월 5~6일에 열렸고(국제심포지엄 포함), 2027년 제58회 일정은 아직 확인되지 않았습니다.",
+   "source": "한림대 융복합유전체연구소"
+  },
+  {
+   "id": "kr-kosfost",
+   "name_ko": "한국식품과학회 학술대회",
+   "name": "Korean Society of Food Science and Technology Meeting",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "",
+   "url": "",
+   "deadlines": [],
+   "tags": [
+    "식품가공"
+   ],
+   "fields": [
+    "식품·가공"
+   ],
+   "note": "정례 학술대회이며 2027년 일정은 아직 확인되지 않았습니다.",
+   "source": ""
+  },
+  {
+   "id": "kr-bioenv",
+   "name_ko": "한국생물환경조절학회 학술대회",
+   "name": "Korean Society for Bio-Environment Control Meeting",
+   "kind": "학회",
+   "scope": "domestic",
+   "status": "tbd",
+   "start": null,
+   "end": null,
+   "location": "",
+   "url": "",
+   "deadlines": [],
+   "tags": [
+    "스마트온실",
+    "환경조절"
+   ],
+   "fields": [
+    "스마트온실",
+    "원예"
+   ],
+   "note": "정례 학술대회이며 2027년 일정은 아직 확인되지 않았습니다.",
+   "source": ""
+  }
+ ]
+}
