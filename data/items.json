@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-26T06:05:28+09:00",
-  "latest_run": "2026-12-26",
+  "generated_at": "2026-12-27T06:04:58+09:00",
+  "latest_run": "2026-12-27",
   "runs": [
+    {
+      "run": "2026-12-27",
+      "at": "2026-12-27T06:04:58+09:00",
+      "count": 11,
+      "note": "논문 11(genome 2: 잣나무 bHLH 전사체, 루브라참나무 AGPase 유전자군; fruit 9: 대추씨 로스팅 음료·대추 대사체 간 보호·대추 분말 파스타, 호두 잎 추출·호두박 펩타이드·호두 탄저병균 AGE 진단, 잣나무 재선충병 드론 예찰, 베리 착즙박 탄닌 항균, 개암나무 세포 배양 파클리탁셀), policy 0·pvp 0(검색 10회, 12.24~26 신규 보도·공고·법 개정·UPOV 소식 미확인, 예산 확정·KNOW AI 개방·품종보호 설명회 등은 기수록 또는 7일 초과); 피드 7일내 미수록 후보 51건 중 11건 채택(피드 갱신 12.26 20:32Z); 초록 없음 0건; 원문 미열람 0건; 피드 errors 5건(Semantic Scholar HTTP 429: hardy-kiwi·nuts-b, 요청 예산 초과: forest-genomics·dus-pvp 2건); 일요일이라 events.json 미수정"
+    },
     {
       "run": "2026-12-26",
       "at": "2026-12-26T06:05:28+09:00",
@@ -355,15 +361,31 @@
       "at": "2026-10-30T06:53:09+09:00",
       "count": 3,
       "note": "논문 2(대추 가공, DUS), 정책 1(가을철 산불방지대책). 피드 후보 6건(7일 내 미등록), 원문 미열람 1건. 밤나무 GATA 논문·대추/보호구역 기사는 기존 등록분. 일부 언론 도메인 DNS 차단"
-    },
-    {
-      "run": "2026-10-29",
-      "at": "2026-10-29T06:53:41+09:00",
-      "count": 2,
-      "note": "논문 0·정책/법령 2. 피드 후보 3건(밤나무 GATA는 기등록, 나머지 2건 무관). 원문 미열람 2건(businesskorea·mt·mobickeconomy DNS 차단). pvp 신규 없음. 국유림 시행령 개정(10/27 공포)은 월 확인 불가로 제외."
     }
   ],
   "items": [
+    {
+      "id": "20261225-5b8bef25",
+      "cat": "fruit",
+      "title": "Controlled Roasting of Jujube Pits into a Bioactive-Enriched Functional Beverage: Balancing Maillard-Derived Flavor, Bioactive Compound Enhancement, and Thermal Contaminant Formation.",
+      "title_ko": "대추씨 로스팅을 통한 생리활성 강화 기능성 음료 개발: 마이야르 유래 풍미, 생리활성 성분 증진, 열 유해물질 생성의 균형",
+      "source": "Journal of Agricultural and Food Chemistry (DOI 기준, 피드 학술지명 미기재)",
+      "url": "https://doi.org/10.1021/acs.jafc.6c14028",
+      "date": "2026-12-25",
+      "date_key": "2026-12-25",
+      "type": "paper",
+      "summary_ko": "대추씨는 대추 가공에서 대량으로 나오지만 거의 활용되지 않는 목질계 부산물이다. Gu 등(저자 소속은 초록에 없음)은 대추씨를 180~220 °C에서 4~30분 로스팅해 우려 마시는 음료 원료로 만들고, 씨의 이화학 특성과 침출액의 관능 특성, 생리활성 성분, 마이야르 반응 산물을 조사했다. 로스팅이 진행될수록 수분이 줄고 착색과 미세 기공 형성이 뚜렷해졌으며, 총페놀·총플라보노이드 함량과 DPPH·FRAP 항산화 활성의 평균값은 220 °C 8분에서 가장 높았다. 주주보사이드 A는 180 °C 30분, 주주보사이드 B는 220 °C 8분에서 최고였고 cAMP는 처리 조건에 따라 달리 반응했다. 맛과 스피노신 보존의 균형은 200 °C 8분이 가장 좋았으나, 글리옥살·메틸글리옥살·형광성 최종당화산물(AGEs)·멜라노이딘·5-HMF 같은 마이야르 유래 물질은 로스팅 강도에 비례해 늘었다. 대추씨를 차·음료 원료로 쓰는 부산물 고부가가치화 근거이며, 국내 대추 가공 부산물 활용 연구에서 기능성 성분과 열 유해물질을 함께 평가하는 조건 설계의 참고가 된다.",
+      "tags": [
+        "대추",
+        "대추씨",
+        "로스팅",
+        "주주보사이드",
+        "부산물 활용",
+        "기능성 음료"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
     {
       "id": "20261224-fbbd6136",
       "cat": "fruit",
@@ -434,6 +456,94 @@
       ],
       "collected_at": "2026-12-26",
       "run": "2026-12-26"
+    },
+    {
+      "id": "20261224-598592ed",
+      "cat": "fruit",
+      "title": "Identification and Characterization of Bioactive Metabolites from Xinjiang Huizao and Junzao (Ziziphus jujuba Mill.) with Potential Hepatoprotective Effects",
+      "title_ko": "신장 회조·준조 대추(Ziziphus jujuba Mill.)의 간 보호 가능 생리활성 대사체 동정 및 특성 구명",
+      "source": "Foods",
+      "url": "https://doi.org/10.3390/foods0004726878",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "paper",
+      "summary_ko": "대사이상 지방간질환(MASLD)은 유병률이 높지만 효과적인 중재 수단이 제한적이며, 대추의 지질 강하·간 보호 효과를 담당하는 성분은 명확하지 않았다. Luo 등(저자 소속은 초록에 없음)은 중국 신장산 대추 품종 '회조(Huizao)'와 '준조(Junzao)' 과실을 대상으로 비표적 대사체 분석, 네트워크 약리학, 분자 도킹, 세포 실험을 결합해 MASLD 관련 대사체를 선별했다. 두 품종이 공유하고 평균 풍부도 5 이상인 대사체 356종을 확인했고 그중 9종이 MASLD와 연관되었으며, 단백질 상호작용 네트워크에서 핵심 표적 10개를 찾았다. 도킹 에너지는 아시아티코사이드가 가장 낮고 루틴이 뒤를 이었다. 지방산 처리 HepG2 세포에서 아시아티코사이드는 중성지방·총콜레스테롤·지방방울 면적·MDA·AST·ALT를 유의하게 낮추고 SOD 활성을 높였으며, 같은 농도(80 μg/mL)의 루틴보다 효과가 컸다. 세포 수준 결과이므로 생체 효능은 추가 검증이 필요하지만, 국내 대추 품종·자원의 기능성 지표 성분 탐색과 품종 간 대사체 비교 설계에 참고할 수 있다.",
+      "tags": [
+        "대추",
+        "대사체",
+        "지방간",
+        "아시아티코사이드",
+        "네트워크 약리학",
+        "기능성"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
+      "id": "20261224-c12f4561",
+      "cat": "fruit",
+      "title": "Quantifying Individual-Tree Physiological Deterioration and Infection Risk of Korean Pine During Pine Wilt Disease Progression Using Multi-Temporal UAV Remote Sensing",
+      "title_ko": "다시기 무인기 원격탐사를 이용한 소나무재선충병 진행 중 잣나무 개체목의 생리적 쇠퇴와 감염 위험 정량화",
+      "source": "Remote Sensing",
+      "url": "https://doi.org/10.3390/rs0004662460",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "paper",
+      "summary_ko": "소나무재선충병은 소나무류를 빠르게 고사시키지만 기주의 생리적 쇠퇴가 시간에 따라 어떻게 진행되고 감염 위험과 어떻게 연결되는지는 정량화가 부족했다. Zhai 등(저자 소속은 초록에 없음)은 2023~2025년 23회의 무인기 다중분광 촬영과 항공 LiDAR, 현장 측정을 결합해 잣나무(Pinus koraiensis) 개체목의 수관 엽록소(CCL)와 수관 수분 함량(CWC)을 추정했다. 다중선형회귀·서포트벡터회귀·랜덤포레스트를 비교한 결과 랜덤포레스트가 가장 우수했고(R² CCL 0.87, CWC 0.84) 여러 시기에 걸친 외삽 검증도 거쳤다. 병 진행 단계에 따라 두 지표가 모두 감소했는데 초기에는 수분 함량 감소가 엽록소 감소보다 커, 엽록소 손실이 뚜렷해지기 전에 수분 상태 변화를 먼저 탐지할 수 있음을 시사한다. 반경 20 m 이웃 분석에서 CCL·CWC가 낮고 수고와 수관 면적이 크며 남사면에 있는 나무일수록 감염 오즈가 높았고, CCL 0.1 mg/L 감소는 약 1.20배, CWC 10%p 감소는 약 7.14배의 오즈 증가에 해당했다. 저자들은 현장 적용 전 독립 검증과 진단 확인이 필요하다고 밝혔으며, 잣나무림 재선충병 예찰에서 드론 반복 촬영으로 정밀 조사 대상목을 우선 선별하는 방법의 근거로 쓸 수 있다.",
+      "tags": [
+        "잣나무",
+        "소나무재선충병",
+        "드론",
+        "다중분광",
+        "LiDAR",
+        "예찰"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
+      "id": "20261224-cf8f0fd7",
+      "cat": "fruit",
+      "title": "Statistical Modeling and Optimization of Ultrasound-Assisted Extraction of Phenolic Compounds from Walnut (Juglans Regia L.) Leaves from Romania",
+      "title_ko": "루마니아산 호두(Juglans regia L.) 잎 페놀 화합물의 초음파 보조 추출에 대한 통계 모형화와 최적화",
+      "source": "Agronomy",
+      "url": "https://doi.org/10.3390/agronomy0004751353",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "paper",
+      "summary_ko": "호두 잎은 항산화 페놀 화합물이 풍부한 부산물이지만 추출 조건에 따라 회수율이 크게 달라진다. Brezoiu 등(저자 소속은 초록에 없음)은 루마니아산 호두 잎을 에탄올 수용액으로 초음파 보조 추출하면서 에탄올 농도(0~100%), 용매/시료 비(10~20 mL/g), 추출 온도(20~60 °C)의 세 인자를 Box–Behnken 설계로 최적화했다. 세 인자의 선형·이차항과 상호작용은 총페놀 함량과 ABTS·DPPH 항산화능에 유의한 영향을 주었으나 총플라보노이드 함량에는 유의하지 않았다. 최적 조건(에탄올 50%, 17.5 mL/g, 60 °C)에서 총페놀 55.252 mg GAE/g DM, 총플라보노이드 12.674 mg QE/g DM, ABTS 84.285, DPPH 81.671 mg TE/g DM을 얻었다. 이 추출물에서 HPLC-PDA로 플라보노이드 2종(카테킨, 루틴)과 하이드록시신남산류 5종(카페산, 카프타르산, 클로로겐산, p-쿠마르산, 네오클로로겐산)을 정량했고 루틴(9.157 mg/g DM)이 가장 많았으며 네오클로로겐산(1.762 mg/g DM)이 뒤를 이었다. 호두를 비롯한 견과·산림과수 잎 부산물의 기능성 소재화에서 추출 조건을 반응표면법으로 잡는 사례로 참고할 만하다.",
+      "tags": [
+        "호두",
+        "잎 추출물",
+        "초음파 추출",
+        "반응표면법",
+        "루틴",
+        "항산화"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
+      "id": "20261224-27945fbb",
+      "cat": "genome",
+      "title": "Transcriptome-Based Identification and Expression Analysis of the bHLH Transcription Factor Family and Its Responses to Abiotic Stress in Pinus koraiensis",
+      "title_ko": "잣나무(Pinus koraiensis) bHLH 전사인자 유전자군의 전사체 기반 동정·발현 분석과 비생물적 스트레스 반응",
+      "source": "Horticulturae",
+      "url": "https://doi.org/10.3390/horticulturae0004734268",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "paper",
+      "summary_ko": "잣나무는 잣과 목재를 함께 생산하는 경제·생태적 가치가 큰 수종이지만 비생물적 스트레스 반응에 핵심적인 bHLH 유전자군은 연구된 바 없었다. Li 등(저자 소속은 초록에 없음)은 전사체 자료에서 PkbHLH 유전자 28개를 찾아 단백질 이화학 특성, 보존 모티프, 계통 관계를 분석했다. 예측 단백질은 대부분 친수성이고 핵에 위치하는 것으로 예측되었으며, 애기장대 기준으로는 3개, 마미송(Pinus massoniana) 기준으로는 5개 소그룹으로 나뉘었다. GO·KEGG 주석에서는 주로 식물 호르몬 신호전달 경로에 관여하는 것으로 나타났고, qRT-PCR에서 조직 특이적 발현이 뚜렷했으며 여러 유전자가 암구화수에서 가장 높게 발현되었다. 가뭄·염·카드뮴·ABA 처리에서 PkbHLH11, PkbHLH26, PkbHLH28의 발현 변동이 커 스트레스 반응 후보로 제시되었다. 유전체가 아닌 전사체 기반 목록이라 유전자군 전체를 포괄하지 못할 수 있으나, 잣나무 스트레스 내성 육종과 침엽수 전사인자 기능 연구의 후보 유전자 자원으로 쓸 수 있다.",
+      "tags": [
+        "잣나무",
+        "bHLH",
+        "전사인자",
+        "전사체",
+        "비생물적 스트레스",
+        "qRT-PCR"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
     },
     {
       "id": "20261223-73dfcb5e",
@@ -527,6 +637,72 @@
       ],
       "collected_at": "2026-12-25",
       "run": "2026-12-25"
+    },
+    {
+      "id": "20261223-a351cc0f",
+      "cat": "fruit",
+      "title": "Effects of Ziziphus jujuba Powder Incorporation on the Physicochemical Properties, Technological Quality, Antioxidant Activity, and Starch Digestibility of Durum Wheat Spaghetti",
+      "title_ko": "대추(Ziziphus jujuba) 분말 첨가가 듀럼밀 스파게티의 이화학 특성, 가공 품질, 항산화 활성, 전분 소화성에 미치는 영향",
+      "source": "Foods",
+      "url": "https://doi.org/10.3390/foods0004748179",
+      "date": "2026-12-23",
+      "date_key": "2026-12-23",
+      "type": "paper",
+      "summary_ko": "대추 분말은 페놀 성분이 풍부해 곡물 가공식품의 기능성 강화 소재로 주목된다. Falciano 등(저자 소속은 초록에 없음)은 듀럼밀 스파게티의 2.5, 5.0, 7.5%(w/w)를 대추 분말로 대체하고 무첨가 대조구와 함께 조리 품질, 기기 조직감, 색, 추출 가능 식물화학 성분, 라디칼 소거능, 시험관 내 전분 소화성을 평가했다. 첨가량이 늘수록 수분 흡수능(1.46→1.29 g/g)과 팽윤 지수(2.03→1.86 g/g)는 줄고 조리 손실은 조금 늘었으며(7.03→7.28%), 경도는 11.36에서 14.54 N으로 높아졌다. 색은 농도 의존적으로 어두워졌고, 7.5% 첨가 생면의 총페놀은 1.187 mg GAE/g, 총플라보노이드는 0.098 mg QE/g(건물 기준), ABTS·DPPH 저해율은 62.36%와 43.94%였으며 조리 후에도 활성이 검출되었다. 반면 총전분은 74.56에서 66.26 g/100 g으로 줄면서 급속 소화성 전분 비율이 49.41%에서 58.47%로 늘고 완만 소화성 전분은 감소했다. 대추 분말 첨가가 항산화 성분은 높이지만 전분 소화 속도에는 불리할 수 있음을 보여 주므로, 대추 가공품 개발에서 기능성 표시와 혈당 관련 품질을 함께 검토해야 한다는 근거가 된다.",
+      "tags": [
+        "대추",
+        "대추 분말",
+        "파스타",
+        "항산화",
+        "전분 소화성",
+        "가공"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
+      "id": "20261223-4e45299a",
+      "cat": "fruit",
+      "title": "Effect of Residual Oil Content of Xinjiang Walnut Meal on the Quality of Walnut Peptides Prepared by Sequential Enzymatic Hydrolysis",
+      "title_ko": "신장산 호두박의 잔류 유분 함량이 순차 효소 가수분해로 제조한 호두 펩타이드의 품질에 미치는 영향",
+      "source": "Foods",
+      "url": "https://doi.org/10.3390/foods0004755255",
+      "date": "2026-12-23",
+      "date_key": "2026-12-23",
+      "type": "paper",
+      "summary_ko": "호두 착유 부산물인 호두박은 단백질 원료로 가치가 크지만 남아 있는 기름이 효소 가수분해 효율과 제품 품질에 미치는 영향은 정리되지 않았다. Liu 등(저자 소속은 초록에 없음)은 잔류 유분 2~20%의 호두박을 원료로, 알칼리 추출–산 침전으로 얻은 호두 단백질을 대조구로 삼아 알칼리성·중성·산성 단백질 분해효소를 차례로 처리해 펩타이드를 제조했다. 잔류 유분이 20%에서 2%로 낮아질수록 가수분해도가 20.68%에서 28.34%로 높아지고 펩타이드 함량도 늘었으며, 2% 시료의 펩타이드 수율(77.75%)은 대조구(65.16%)보다 높았다. 2%·5% 시료 펩타이드의 용해도는 95.34%와 92.61%로 대조구(91.50%)를 웃돌았고, 2% 시료의 ABTS 소거율은 92.14%, 시험관 내 소화율은 2%·5% 시료에서 93.85%와 92.39%였다. 내인성 형광·FTIR·GC-IMS 분석에서 잔류 유분 2~5% 시료는 단백질 구조가 더 잘 보존되고 지질 산화 유래 이취 성분이 적었다. 호두·잣 등 유지 견과류 착유박을 단백질·펩타이드 소재로 쓸 때 탈지 수준을 어디까지 맞춰야 하는지에 대한 공정 기준으로 참고할 수 있다.",
+      "tags": [
+        "호두",
+        "호두박",
+        "펩타이드",
+        "효소 가수분해",
+        "부산물 활용",
+        "가공"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
+      "id": "20261223-2138ddbc",
+      "cat": "genome",
+      "title": "The AGPase Gene Family in Quercus rubra: Genome-Wide Characterization and Expression Analysis Under Drought Stress",
+      "title_ko": "루브라참나무(Quercus rubra) AGPase 유전자군의 전장 유전체 수준 특성 분석과 가뭄 스트레스 하 발현 분석",
+      "source": "Horticulturae",
+      "url": "https://doi.org/10.3390/horticulturae0004720831",
+      "date": "2026-12-23",
+      "date_key": "2026-12-23",
+      "type": "paper",
+      "summary_ko": "ADP-포도당 피로포스포릴레이스(AGPase)는 전분 합성의 핵심 효소로 환경 스트레스 반응에도 관여하지만 루브라참나무에서는 유전자군이 정리되지 않았다. Hye-Min Lim과 Jong-Kyu Lee(소속은 초록에 없음)는 유전체 전체에서 QrAGPase 유전자 5개(대소단위 AGPL 3개, 소소단위 AGPS 2개)를 찾아 이화학 특성, 계통 관계, 염색체 위치, 엑손–인트론 구조, 모티프, 프로모터 시스 조절 요소, 세포 내 위치, 단백질 상호작용을 분석했다. 공선성 분석에서 두 유전자 사이의 분절 중복 관계가 확인되었고, 프로모터에는 ABRE·MYB·MYC·W-box 등 스트레스·호르몬 관련 요소가 다수 있었다. qRT-PCR 결과 가뭄 처리에서 Qurub.02G055800.1은 줄기와 뿌리에서 약 21.7배와 11.0배, Qurub.11G061800.1은 약 28.0배와 13.5배로 강하게 유도된 반면 Qurub.06G236700.1은 두 조직 모두 0.1배 미만으로 억제되었다. 회복기에는 Qurub.10G002200.1이 뿌리에서 약 2.85배 유도되었다. 루브라참나무 AGPase에 대한 첫 체계적 조사로, 참나무류 가뭄 반응과 탄수화물 대사 후보 유전자 선정, 국내 참나무 유전체에서의 유전자군 비교 분석에 틀을 제공한다.",
+      "tags": [
+        "참나무",
+        "Quercus rubra",
+        "AGPase",
+        "유전자군",
+        "가뭄",
+        "전분 합성"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
     },
     {
       "id": "20261222-04a4f0d4",
@@ -785,6 +961,50 @@
       "run": "2026-12-26"
     },
     {
+      "id": "20261222-5c3b51fe",
+      "cat": "fruit",
+      "title": "Antibacterial Activity of Tannin-Rich Extracts from Berry-Processing By-Products Against Foodborne Bacteria",
+      "title_ko": "베리 가공 부산물 유래 탄닌 풍부 추출물의 식품 매개 세균에 대한 항균 활성",
+      "source": "Applied Sciences",
+      "url": "https://doi.org/10.3390/app0004705589",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "식품의 미생물 오염과 항생제 내성 확산으로 천연 보존제 수요가 커지고 있으나, 베리 착즙박 탄닌의 조성과 식중독균 억제 활성의 관계는 자료가 적다. Hejduk 등(저자 소속은 초록에 없음)은 라즈베리·블랙베리(Rubus)와 딸기·산딸기류(Fragaria) 가공 착즙박에서 아세톤 추출 후 Amberlite XAD 1600 N 수지와 크기 배제 크로마토그래피로 정제한 탄닌 풍부 추출물을 얻고 HPLC-DAD-MS와 HPLC-FD로 조성을 분석했다. 엘라지탄닌 10~72 g/100 g, 축합형 탄닌 4~25 g/100 g으로 조성이 다른 추출물 8종을 Listeria·Escherichia·Salmonella·Staphylococcus 속 균주에 디스크 확산법으로 시험했다. 모든 추출물이 항균 활성을 보였고, 시험한 14개 균주 중 5개에서 엘라지탄닌 함량과 생육 저지환 사이에 유의한 양의 상관이 있었다. 디스크법 기준 생육 억제 한계값(GIDM)은 대부분의 균에서 0.391~12.5 mg/mL였으며, 이 값은 통상적인 MIC와 직접 같지 않다고 저자들은 밝혔다. 산딸기·복분자 가공 뒤 남는 박을 엘라지탄닌 기반 천연 항균 소재로 쓰는 근거가 되며, 산딸기 품종·계통의 엘라지탄닌 함량을 기능성 평가 지표로 삼는 데 참고할 수 있다.",
+      "tags": [
+        "산딸기",
+        "Rubus",
+        "엘라지탄닌",
+        "착즙박",
+        "항균",
+        "부산물 활용"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
+      "id": "20261222-b268766d",
+      "cat": "fruit",
+      "title": "Analysis of whole-GEnome (AGE) for identification of some Colletotrichum species.",
+      "title_ko": "전장 유전체 분석(AGE) 기법을 이용한 일부 탄저병균(Colletotrichum) 종 동정",
+      "source": "Pest Management Science",
+      "url": "https://doi.org/10.1002/ps.71579",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "Colletotrichum 속은 여러 작물·과수·채소에 탄저병을 일으켜 큰 경제적 손실을 주지만 신속하고 정확한 종 동정 기술이 부족해 방제에 어려움이 있다. Shi 등(저자 소속은 초록에 없음)은 79종 254개 해독 유전체를 바탕으로 Colletotrichum 종 특이 서열 라이브러리를 구축하고, 경제적으로 중요한 10종 각각에 대한 종 특이 서열을 선발했다. 선발 서열의 특이성은 생어 시퀀싱과 CRISPR-Cas12a 검출 시스템으로 검증했다. 이어 C. fructicola와 C. siamense의 종 특이 서열과 ITS 바코딩을 현장 시료 6점에 적용해 비교했는데, 탄저병에 걸린 호두 잎에서 ITS 바코딩으로는 균 DNA를 검출하지 못했으나 AGE로는 대상 종을 검출했다. 저자들은 AGE가 탄저병균 종 동정의 틀이 되고 정밀 예찰·방제에 실용 가능성이 크다고 평가했다. 호두·밤·감·대추 등 산림과수의 탄저병은 종 복합체 수준 구분이 약제 선택과 직결되므로, 유전체 기반 종 특이 마커와 Cas12a 현장 진단을 병해 진단 체계에 도입할 때 참고가 된다.",
+      "tags": [
+        "탄저병",
+        "Colletotrichum",
+        "호두",
+        "종 특이 마커",
+        "CRISPR-Cas12a",
+        "병해 진단"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
+    },
+    {
       "id": "20261221-4259dc65",
       "cat": "policy",
       "title": "[인사] 산림청",
@@ -920,6 +1140,28 @@
       ],
       "collected_at": "2026-12-26",
       "run": "2026-12-26"
+    },
+    {
+      "id": "20261221-32ae6ed6",
+      "cat": "fruit",
+      "title": "Effects of UV-C radiation and methyl jasmonate on paclitaxel production in cell suspension culture of Taxus baccata L. and Corylus avellana L.",
+      "title_ko": "UV-C 조사와 메틸자스모네이트가 유럽주목(Taxus baccata L.)과 유럽개암나무(Corylus avellana L.) 세포 현탁 배양의 파클리탁셀 생산에 미치는 영향",
+      "source": "PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0363038",
+      "date": "2026-12-21",
+      "date_key": "2026-12-21",
+      "type": "paper",
+      "summary_ko": "항암제 파클리탁셀(탁솔)은 주목뿐 아니라 개암나무 세포에서도 생산되어 세포 배양을 통한 생산성 향상이 연구되고 있다. Khanjaripour 등(저자 소속은 초록에 없음)은 유럽주목과 유럽개암나무 세포 현탁 배양에 메틸자스모네이트(0, 50, 75, 100 µM)와 UV-C 조사(0, 5, 10, 20, 30분)를 처리하고 세포 내 및 배지로 분비된 파클리탁셀을 정량했다. 개암나무에서는 무처리 세포의 15.1 µg/g DW에 비해 UV-C 20분과 메틸자스모네이트 50 µM 병용 처리에서 496.25 µg/g DW로 32.86배 증가했고, 이때 배지 분비량은 3.73 µg/L로 대조구의 1.79배였다. 개암나무의 배지 분비량은 메틸자스모네이트 75 µM 단독 처리에서 4.33 µg/L(대조구 2.08 µg/L의 2.08배)로 가장 높았다. 유럽주목에서는 대조구 75.5 µg/g DW에서 UV-C 10분과 메틸자스모네이트 50 µM 병용 시 1,376.65 µg/g DW로 18.23배 늘었으나 이 처리의 배지 분비량(45.02 µg/L)은 대조구보다 낮았다. 개암나무 세포주가 주목보다 절대 함량은 낮아도 유도 처리에 크게 반응함을 보여 주며, 개암 등 산림자원의 세포 배양 기반 유용 물질 생산 연구에서 유도인자 조합 설계의 참고가 된다.",
+      "tags": [
+        "개암나무",
+        "주목",
+        "파클리탁셀",
+        "세포 현탁 배양",
+        "메틸자스모네이트",
+        "UV-C"
+      ],
+      "collected_at": "2026-12-27",
+      "run": "2026-12-27"
     },
     {
       "id": "20261220-86ee0829",
