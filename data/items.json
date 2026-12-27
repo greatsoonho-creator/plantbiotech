@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-27T06:04:58+09:00",
-  "latest_run": "2026-12-27",
+  "generated_at": "2026-12-28T06:06:06+09:00",
+  "latest_run": "2026-12-28",
   "runs": [
+    {
+      "run": "2026-12-28",
+      "at": "2026-12-28T06:06:06+09:00",
+      "count": 11,
+      "note": "논문 9(genome 1: 개암 Hsp 유전자군; pvp 1: 헝가리 배 106자원 UPOV TG/15/3 형질 다양성; fruit 7: 개암 노린재 방제 농가조사·개암 발효 음료, 야생 석류 건조법·석류 과피 캡슐화, 은행나무 형성층 온도 임계값·암수 잎 무기성분, 감 저장), pvp 뉴스 1(베트남 품종보호 업무 2027.3.1 과학기술부 이관), policy 1(산림청 직제 시행규칙 개정 12.24 공포); 피드 7일내 미수록 후보 51건 중 9건 채택(피드 갱신 12.27 20:31Z, errors 0); 초록 없음 0건; 원문 미열람 2건(vietnamtimes·newerakorea DNS 차단, sedaily·dkitnews·ishs.org·pltaxa.or.kr·breeding.or.kr·kfs21.or.kr도 차단); 검색 11회, 12.26 기장·과천 산불과 산림청 인사 기사는 날짜·내용 미확인으로 제외; 월요일 events.json: 변경 1(ISHS 호두·피칸 심포지엄 일정 6.28~7.2로 정정·마감일 추가), 신규 1(Postharvest Unlimited 2027 파도바)"
+    },
     {
       "run": "2026-12-27",
       "at": "2026-12-27T06:04:58+09:00",
@@ -355,15 +361,31 @@
       "at": "2026-10-31T06:55:00+09:00",
       "count": 4,
       "note": "논문 4(밤나무 잉크병 생물방제, Ophiostomatales 유전체, 대추 묘목, 동물 신품종 법제), 뉴스·정책 0. 피드 후보 9건(7일 내 미등록, 무관 5건 제외), 원문 미열람 0건. 웹검색 신규 7일내 자료는 기존 등록분(가을철 산불대책) 외 없음"
-    },
-    {
-      "run": "2026-10-30",
-      "at": "2026-10-30T06:53:09+09:00",
-      "count": 3,
-      "note": "논문 2(대추 가공, DUS), 정책 1(가을철 산불방지대책). 피드 후보 6건(7일 내 미등록), 원문 미열람 1건. 밤나무 GATA 논문·대추/보호구역 기사는 기존 등록분. 일부 언론 도메인 DNS 차단"
     }
   ],
   "items": [
+    {
+      "id": "20261226-0a360b9f",
+      "cat": "pvp",
+      "title": "Plant Variety Protection: Ensuring a Smooth Transfer and Promoting the Commercialisation of Research Results",
+      "title_ko": "베트남, 식물품종보호 업무를 2027년 3월 1일 과학기술부로 이관…연구 성과 사업화 촉진",
+      "source": "Vietnam Times",
+      "url": "https://vietnamtimes.thoidai.com.vn/plant-variety-protection-ensuring-a-smooth-transfer-and-promoting-the-commercialisation-of-research-results-765689.html",
+      "date": "2026-12-26",
+      "date_key": "2026-12-26",
+      "type": "news",
+      "summary_ko": "베트남이 식물품종보호(품종권) 국가관리 업무의 소관 부처를 바꾼다. 12월 25일 열린 세미나에서 베트남 지식재산청 르우 호앙 롱(Luu Hoang Long) 청장은 지식재산법을 개정한 법률 제61/2026/QH16호에 따라 2027년 3월 1일부터 식물 품종권의 국가관리 업무가 농업환경부에서 과학기술부로 넘어간다고 밝혔다. 당국은 품종보호를 과학기술·혁신과 연계해 연구 성과의 사업화를 촉진하려는 조치라고 설명했으며, UPOV 협약이 이 기능을 농업 부처에 두도록 요구하지 않는다는 점도 언급됐다. 과학기술부는 농업환경부와 함께 출원 서류, 심사 결과, 재배시험 자료, 수수료, 처리 결과가 끊기지 않도록 이관 계획을 마련했고, 새 행정기관 신설이나 정원 증가는 없다고 한다. 관련 개정안에는 품종권 이전 등록 절차를 따로 두지 않고 보호증서 기재사항 변경 절차로 처리하는 등 산업재산권과 절차를 맞추는 내용도 들어 있다. 기사는 베트남의 UPOV 가입 20년(2006~2026)도 함께 다뤘다. 베트남에 산딸기 등 산림과수 품종을 출원하거나 해외 품종보호 동향을 조사할 때 2027년 3월부터 접수·심사 창구가 과학기술부(지식재산청)로 바뀐다는 점을 확인해야 한다. (원문 미열람)",
+      "tags": [
+        "베트남",
+        "품종보호",
+        "UPOV",
+        "지식재산법",
+        "소관 부처 이관",
+        "해외 출원"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
     {
       "id": "20261225-5b8bef25",
       "cat": "fruit",
@@ -385,6 +407,50 @@
       ],
       "collected_at": "2026-12-27",
       "run": "2026-12-27"
+    },
+    {
+      "id": "20261225-ae9fb4d7",
+      "cat": "genome",
+      "title": "The Hsp Gene Family in Hazelnut: Genome-Wide Identification, Characterization and Bioinformatic Insights",
+      "title_ko": "개암나무 Hsp 유전자군: 전장 유전체 수준 동정·특성 분석과 생물정보학적 고찰",
+      "source": "Kastamonu University Journal of Forestry Faculty",
+      "url": "https://doi.org/10.17475/kastorman.2122048",
+      "date": "2026-12-25",
+      "date_key": "2026-12-25",
+      "type": "paper",
+      "summary_ko": "열충격단백질(Hsp)은 식물의 스트레스 내성을 높이는 핵심 유전자군이지만 개암나무에서는 체계적으로 정리된 적이 없었다. Akıllı 등(저자 소속은 초록에 없음)은 유럽개암(Corylus avellana) 유전체에서 Hsp 유전자군을 찾아 염색체 분포, 계통 관계, miRNA, 단백질 상호작용, 보존 모티프, 3차 구조 예측을 생물정보학 도구로 분석했다. 그 결과 sHsp 37개, Hsp40 112개, Hsp60 31개, Hsp70 27개, Hsp90 6개, Hsp100 71개 유전자가 확인됐고 대부분 1번 염색체에 자리했다. 애기장대와의 신테니 분석에서는 CavHsp40이 43개로 가장 많은 상동 관계를 보였으며, 예측 3차 구조는 α-나선이 우세했다. 기존에 공개된 'Cakildak'·'Tombul'·'Palaz' 품종 RNA-Seq 자료로 발현을 살핀 결과 CavHsp40-107, CavHsp60-12·13, CavHsp70-4·5의 발현이 가장 높았다. 개암은 산림청 소득지원 수실류 품목이어서, 고온·건조 등 스트레스 내성 후보 유전자 목록으로 쓸 수 있고 밤나무 리시퀀싱 자료에서 같은 참나무목 Hsp 유전자군을 찾아 비교할 때 분석 틀로 참고할 만하다.",
+      "tags": [
+        "개암",
+        "Corylus avellana",
+        "Hsp",
+        "유전자군",
+        "스트레스 내성",
+        "전사체"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
+      "id": "20261225-939e3d02",
+      "cat": "fruit",
+      "title": "Factors Influencing Pest Management of the Green Shield Bug (Palomena prasina L., Hemiptera: Pentatomidae) in Hazelnut Orchards and its Impact on Hazelnut Production of Türkiye",
+      "title_ko": "튀르키예 개암 과원의 풀색노린재류(Palomena prasina) 방제 결정 요인과 개암 생산에 미치는 영향",
+      "source": "Tekirdağ Ziraat Fakültesi Dergisi (Journal of Tekirdag Agricultural Faculty)",
+      "url": "https://doi.org/10.33462/jotaf.1643839",
+      "date": "2026-12-25",
+      "date_key": "2026-12-25",
+      "type": "paper",
+      "summary_ko": "튀르키예는 세계 개암 재배 면적의 69.33%, 생산량의 63%를 차지하는 최대 생산·수출국이지만 과원에 흔한 노린재(Palomena prasina)가 생산과 수출에 큰 피해를 준다. Başer(저자 소속은 초록에 없음)는 오르두·기레순·삼순·사카리아·뒤즈제 5개 주의 개암 농가 193곳을 층화추출해 대면 설문하고, 로짓 모형으로 방제 실시 여부에 영향을 주는 요인을 분석했다. 노린재 방제를 하는 농가는 59%였고, 과원에 노린재가 있는데도 방제하지 않는 농가가 21.76%였으며 이들 농가의 수량과 소득은 각각 24.56%, 27.35% 줄었다. 방제하지 않는 가장 큰 이유(34.7%)는 노린재의 빠른 번식이었다. 2023년 튀르키예는 744,047 ha에서 765,000톤을 생산했는데 노린재로 인한 생산 손실은 40,884톤으로 추정됐다. 방제 여부에는 해충 발생 정도, 교육 수준, 직업, 영농 경력, 생산자조직 가입, 정보원, 수량, 개암 가격이 영향을 미쳤다. 국내 개암·밤 등 견과류 과원에서도 노린재류 흡즙 피해가 문제여서, 방제 지도와 재배 지침을 만들 때 농가의 방제 참여 요인과 미방제 시 손실 규모를 제시하는 근거 사례로 쓸 수 있다.",
+      "tags": [
+        "개암",
+        "노린재",
+        "Palomena prasina",
+        "병해충 방제",
+        "농가 조사",
+        "튀르키예"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
     },
     {
       "id": "20261224-fbbd6136",
@@ -546,6 +612,50 @@
       "run": "2026-12-27"
     },
     {
+      "id": "20261224-ecb67c29",
+      "cat": "fruit",
+      "title": "Effect of Drying Method on the Antioxidant Capacity and Bioactive Compound Composition of Wild Pomegranate Peel and Arils from Artvin, Türkiye",
+      "title_ko": "튀르키예 아르트빈 야생 석류의 과피와 가종피에서 건조 방법이 항산화능과 생리활성 성분 조성에 미치는 영향",
+      "source": "Artvin Çoruh Üniversitesi Orman Fakültesi Dergisi",
+      "url": "https://doi.org/10.17474/artvinofd.1994221",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "paper",
+      "summary_ko": "석류 과피는 생리활성 성분이 많은 부산물이지만 건조 방법에 따라 성분 보존 정도가 달라진다. Altuntaş 등(저자 소속은 초록에 없음)은 튀르키예 아르트빈 지역에 자생하는 야생 석류(Punica granatum)의 과피와 가종피를 음건, 동결건조, 40 °C 열풍(오븐) 건조로 처리하고 신선 시료와 비교했다(처리당 3반복). 항산화능은 철환원력과 DPPH로, 아스코르브산·페놀 화합물·당(포도당·과당·자당)은 HPLC로, 카로티노이드는 분광법으로 분석했다. 모든 처리에서 과피의 항산화능이 가종피보다 뚜렷이 높았고, 철환원력은 동결건조 과피에서 가장 높았으며 DPPH IC50은 오븐·동결건조 과피에서 가장 낮았다. 건조 과피 중 아스코르브산은 음건 과피에서, 주된 페놀 화합물인 갈산은 동결건조 과피에서 가장 많았고, 포도당과 과당은 음건 가종피에서 가장 높았으며 카로티노이드도 과피에 더 많았다. 모든 지표에 최적인 단일 건조법은 없다는 결론이다. 석류는 산림청 소득지원 수실류 품목이므로, 과피 부산물을 기능성 원료로 쓸 때 목표 성분에 맞춰 건조 조건을 고르는 근거가 되고 산림과수 가공 지침에서 건조법 비교 설계의 참고가 된다.",
+      "tags": [
+        "석류",
+        "야생 석류",
+        "과피",
+        "건조 방법",
+        "항산화",
+        "갈산"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
+      "id": "20261224-0930a02f",
+      "cat": "policy",
+      "title": "산림청, 숲길등산레포츠팀 존속기한 2028년까지 연장",
+      "title_ko": "산림청, 숲길등산레포츠팀 존속기한 2028년까지 연장",
+      "source": "뉴에라코리아",
+      "url": "https://newerakorea.com/news/2026/12/bill-law-293559",
+      "date": "2026-12-24",
+      "date_key": "2026-12-24",
+      "type": "law",
+      "summary_ko": "한시 조직의 존속기한이 끝나기 전에 직제를 고쳐 업무 공백을 막으려는 개정이다. 「산림청과 그 소속기관 직제 시행규칙」 일부개정령이 12월 24일 공포됐다. 개정으로 산림청 숲길등산레포츠팀의 존속기한이 2028년까지 연장됐다. 이 팀은 숲길 조성·관리 기본계획 수립, 숲길의 조성·운영·관리, 국가숲길 지정·운영, 장거리 트레일인 동서트레일의 조성·운영·관리를 맡는다. 또 산림 분야에 최첨단기술을 활용하려고 총액인건비제로 증원한 인력 1명(7급)의 존속기한도 2027년 1월 24일에서 2030년 1월 24일로 3년 늘어난다. 담당 기관은 산림청이며 적용 대상은 산림청 본청 조직·정원이다. 연구·재난 업무에 직접 영향은 없지만, 산림청 조직·정원 변동 사항으로 2027년 업무 협의 창구를 확인할 때 참고할 수 있다. (원문 미열람)",
+      "tags": [
+        "산림청",
+        "직제 시행규칙",
+        "숲길등산레포츠팀",
+        "존속기한",
+        "동서트레일",
+        "조직"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
       "id": "20261223-73dfcb5e",
       "cat": "fruit",
       "title": "Efficacy of a Ziziphus jujuba and Viola odorata extract syrup in mild-to-moderate atopic dermatitis: a randomized, triple-blind, placebo-controlled trial.",
@@ -703,6 +813,51 @@
       ],
       "collected_at": "2026-12-27",
       "run": "2026-12-27"
+    },
+    {
+      "id": "20261223-4ba477b4",
+      "cat": "pvp",
+      "title": "Morphological Diversity of Pear (Pyrus communis L.) Germplasm Conserved in the Hungarian National Gene Bank",
+      "title_ko": "헝가리 국립 유전자은행 보존 서양배(Pyrus communis) 유전자원의 형태적 다양성",
+      "source": "Agronomy (MDPI)",
+      "url": "https://doi.org/10.3390/agronomy0004770460",
+      "date": "2026-12-23",
+      "date_key": "2026-12-23",
+      "type": "paper",
+      "summary_ko": "서양배는 헝가리 농업생물다양성의 중요한 부분으로, 다수의 재래 품종과 지방종이 현지외 보존원에 유지되고 있다. Gyurkó 등은 헝가리 국립 생물다양성·유전자보전센터(NBGK) 포장 유전자은행의 배 106자원을 대상으로 2022~2025년에 70개 형질(UPOV TG/15/3 지침 62개와 추가 8개)을 조사했다. 혼합형 자료용 Gower 유사 거리와 UPGMA 군집, 랜덤 포레스트(RF) 분류, 주좌표분석(PCoA)으로 표현형 다양성을 평가한 결과 자원은 5개 주요 군집으로 나뉘었다. 'Kieffer körte 1'과 'Kieffer körte 2'처럼 같은 이름으로 보존되던 자원이 서로 다른 군집에 배치된 사례도 여럿 확인됐다. 100회 반복한 RF 분류의 평균 OOB 정확도는 75.04%였고, 과실 길이, 어린 신초 끝의 안토시아닌 착색, 엽신 너비, 과실 최대 지름, 과실 크기가 군집 구분에 가장 중요한 형질로 꼽혔다. PCoA에서는 'Jégkörte', 'Bőr körte', 'Nagy macskafej' 등 형태적으로 뚜렷이 구별되는 자원이 드러났다. UPOV 배 조사 지침 형질을 유전자원 평가에 그대로 적용해 구별성이 큰 형질의 우선순위를 뽑아낸 사례로, 돌배·산돌배 자원 특성조사와 표준재배지침 작성, 산림과수 품종보호 출원 때 대조품종 선정과 중점 조사 형질을 정하는 데 참고가 된다.",
+      "tags": [
+        "배",
+        "Pyrus",
+        "UPOV TG/15/3",
+        "DUS",
+        "유전자원",
+        "형태 형질",
+        "랜덤 포레스트"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
+      "id": "20261223-d7442aab",
+      "cat": "fruit",
+      "title": "Encapsulation of pomegranate peel extract using a novel insoluble dietary fiber-based wall matrix derived from pomegranate seed meal byproducts.",
+      "title_ko": "석류씨박 부산물 유래 불용성 식이섬유 기반 벽재를 이용한 석류 과피 추출물 캡슐화",
+      "source": "Food Chemistry",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152840",
+      "date": "2026-12-23",
+      "date_key": "2026-12-23",
+      "type": "paper",
+      "summary_ko": "석류 과피 추출물(PPE)은 페놀 화합물이 풍부하지만 안정성 확보를 위해 캡슐화가 필요하고, 벽재도 부산물에서 얻으면 자원 순환 효과가 크다. Moradabbasi 등(저자 소속은 초록에 없음)은 석류씨박의 불용성 식이섬유(PSMF)를 단독으로 또는 카제인나트륨·말토덱스트린과 섞어 벽재로 쓰고, 심재 대 벽재 비율 1:6과 1:9에서 PPE를 캡슐화했다. 마이크로캡슐의 총페놀 함량은 22.29~24.99 mg GAE/g으로 PPE(71.97 mg GAE/g)보다 낮았지만, 벽재 성분의 항산화 효과로 DPPH 활성은 PPE보다 높았다. 벽재 비율을 1:6에서 1:9로 높이면 캡슐화 효율이 76.55~86.46%에서 81.72~88.15%로 올랐으나 적재 용량은 줄었고, 말토덱스트린과 단백질을 더하면 효율이 더 높아졌다. FTIR·SEM·TGA/DTG로 PPE의 포접이 확인됐고, 분말은 밀도와 유동성이 좋았으며 3성분 벽재가 수용액에서 페놀을 더 완만하게 방출했다. 과피와 씨박이라는 두 부산물을 함께 쓰는 설계로, 석류뿐 아니라 밤 속껍질·감 껍질 등 산림과수 부산물 추출물을 분말 소재로 만들 때 벽재 선택과 평가 항목의 참고가 된다.",
+      "tags": [
+        "석류",
+        "과피 추출물",
+        "캡슐화",
+        "식이섬유",
+        "부산물 활용",
+        "폴리페놀"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
     },
     {
       "id": "20261222-04a4f0d4",
@@ -1005,6 +1160,73 @@
       "run": "2026-12-27"
     },
     {
+      "id": "20261222-d017a9fe",
+      "cat": "fruit",
+      "title": "Development and Characterization of Hazelnut- and Almond Milk-Based Fruit Beverages Fermented with Lactobacillus plantarum",
+      "title_ko": "Lactobacillus plantarum으로 발효한 개암·아몬드 밀크 기반 과일 음료의 개발과 특성 평가",
+      "source": "Gıda (The Journal of Food)",
+      "url": "https://doi.org/10.15237/gida.gd26050",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "식물성 발효 음료에 대한 관심이 커지고 있으나 과즙을 섞은 식물성 발효 음료 연구는 아직 적다. Ergün 등(저자 소속은 초록에 없음)은 사과·파인애플 주스를 넣은 개암 음료(H), 발효 개암 음료(FH), 아몬드 음료(A), 발효 아몬드 음료(FA) 네 가지를 만들고 Lactobacillus plantarum 발효 전후의 이화학·영양·항산화·관능·미생물 특성을 비교했다. 발효로 pH는 개암 음료에서 4.29에서 3.34로, 아몬드 음료에서 4.26에서 3.52로 유의하게 낮아졌다. 단백질 함량은 아몬드 음료가 1.59%로 더 높았고, 발효는 가용성 고형물과 총페놀, 비타민 C를 줄였으며 항산화 활성은 대체로 아몬드 시료가 높았다. 모든 제형의 관능 기호도는 양호했고 발효 음료의 유산균 수는 10⁸ CFU/mL를 넘어 프로바이오틱 기능성 음료 기준을 충족했다. 개암을 식물성 발효 음료 원료로 쓰는 가공 사례로, 국내 개암·밤·잣 등 견과류의 가공품 개발에서 발효에 따른 페놀·비타민 C 감소를 함께 점검해야 한다는 점을 보여 준다.",
+      "tags": [
+        "개암",
+        "식물성 음료",
+        "유산균 발효",
+        "Lactobacillus plantarum",
+        "프로바이오틱",
+        "가공"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
+      "id": "20261222-f20f8dfb",
+      "cat": "fruit",
+      "title": "Phase specific temperature thresholds reveal cambial dynamics in deciduous gymnosperm Ginkgo biloba",
+      "title_ko": "낙엽성 겉씨식물 은행나무의 형성층 활동 단계별 온도 임계값",
+      "source": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-026-82490-x",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "온대 수목에서 온도가 목재 형성기의 계절적 형성층 활동 각 단계를 어떻게 조절하는지는 아직 분명하지 않다. Rahman 등(저자 소속은 초록에 없음)은 낙엽성 겉씨식물인 은행나무(Ginkgo biloba)에서 형성층 재활성화, 목부 분화, 형성층 활동 정지를 잎 생물계절과 연결해 조사하고, 단계별 지수로 온도 임계값을 계산한 뒤 가상의 온난화 조건에서 변화를 예측했다. 형성층 재활성화는 눈이 트기 전에, 목부 분화는 잎이 나온 뒤에 시작됐고, 형성층 정지는 잎이 노랗게 물드는 시기에 일어났다. 임계 온도는 재활성화가 평균 6.5 °C·최고 11 °C, 목부 분화가 평균 11~11.5 °C·최고 16 °C·최저 5 °C, 정지가 평균 8 °C·최고 11 °C·최저 3 °C였다. 온난화 가정에서는 재활성화와 목부 분화가 앞당겨지고 정지가 늦어질 것으로 예측됐으며, 재활성화와 정지의 최고기온 임계값이 같다는 점은 활동기와 휴면기 형성층을 가르는 생리적 경계로 해석됐다. 은행은 산림청 소득지원 수실류 품목이고, 단계별 온도 임계값 접근은 밤나무·돌배 등 산림과수의 생장 개시 시기 예측과 기후변화에 따른 재배 적지·작업 시기 조정에 응용할 수 있다.",
+      "tags": [
+        "은행나무",
+        "Ginkgo biloba",
+        "형성층",
+        "목부 분화",
+        "온도 임계값",
+        "기후변화",
+        "생물계절"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
+      "id": "20261222-43d1956f",
+      "cat": "fruit",
+      "title": "Морфофизиологическая характеристика листьев женских и мужских деревьев Ginkgo biloba L. (Morphophysiological characteristics of leaves of female and male Ginkgo biloba L. trees)",
+      "title_ko": "은행나무 암나무와 수나무 잎의 형태·생리적 특성",
+      "source": "Лесохозяйственная информация (Forestry Information)",
+      "url": "https://doi.org/10.24419/lhi.2304-083.2026.4.03",
+      "date": "2026-12-22",
+      "date_key": "2026-12-22",
+      "type": "paper",
+      "summary_ko": "은행나무는 암수딴그루여서 암·수나무 사이의 생리적 차이가 조경수 선발과 잎 원료 이용에서 관심 대상이다. Nits 등(저자 소속은 초록에 없음)은 온대 대륙성 기후인 모스크바와 아열대 기후인 소치에서 자라는 은행나무 암나무와 수나무 잎의 다량·미량 원소, 중금속, 색소 함량을 분석했다. 암나무 잎이 수나무 잎보다 무기 원소가 더 풍부했고, 모스크바 지역 개체가 소치 개체보다 무기물 함량이 높았다. 모든 시료에서 Fe, Mn, Zn 농도가 높게 나타났다. 중금속(Cd, Pb, Co)은 최대 허용 농도를 넘지 않아 조사 개체의 잎은 오염되지 않은 것으로 평가됐다. 초록에 구체적 함량 수치는 제시되지 않았다. 은행은 산림청 소득지원 수실류 품목이며, 암수 구분과 재배 지역에 따라 잎 무기 성분이 달라진다는 결과는 은행잎 원료의 산지·성별 기준 설정과 암수 조기 판별 연구의 보조 자료가 된다.",
+      "tags": [
+        "은행나무",
+        "Ginkgo biloba",
+        "암수딴그루",
+        "잎 무기 성분",
+        "중금속",
+        "러시아"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
+    },
+    {
       "id": "20261221-4259dc65",
       "cat": "policy",
       "title": "[인사] 산림청",
@@ -1162,6 +1384,28 @@
       ],
       "collected_at": "2026-12-27",
       "run": "2026-12-27"
+    },
+    {
+      "id": "20261221-bb3de248",
+      "cat": "fruit",
+      "title": "A Study of Methods for Preserving the Nutritional and Biochemically Determinable Components of Persimmon Diospyros kaki",
+      "title_ko": "감(Diospyros kaki)의 영양 성분과 생화학적 측정 성분을 보존하는 방법에 관한 연구",
+      "source": "Central Asian Journal of Medical and Natural Science",
+      "url": "https://doi.org/10.51699/cajmns.v8i1.3536",
+      "date": "2026-12-21",
+      "date_key": "2026-12-21",
+      "type": "paper",
+      "summary_ko": "감은 폴리페놀 항산화 물질, 프로비타민 A, 비타민 C, 수용성 식이섬유가 풍부하지만 수확 후 대사와 효소적 산화가 빨라져 불안정한 미량 영양소가 빠르게 분해되고 저장 수명이 짧아진다. Jetkerbaeva(저자 소속은 초록에 없음)는 감의 영양·생화학 성분을 보존하는 수확 후 관리 방법을 정리했다. 신선 과실은 능동 환기가 되는 냉장실에서 0~+1 °C를 유지하면 2~3개월 저장할 수 있다고 제시했다. 더 긴 보존에는 저온 동결 후 물에서 서서히 해동하는 방법을 쓴다. 저온 처리나 온수 침지는 수용성 타닌을 불용성으로 바꾸는 탈삽 기술로도 활용된다. 초록에는 실험 설계나 성분 함량 수치가 없어 개괄적 정리에 가까운 논문으로 보인다. 떫은감 저장·탈삽 조건을 다루는 재배·수확 후 관리 지침에서 일반적인 저장 온도와 기간을 인용할 때 보조 자료 정도로 쓸 수 있다.",
+      "tags": [
+        "감",
+        "Diospyros kaki",
+        "수확 후 관리",
+        "저온 저장",
+        "탈삽",
+        "타닌"
+      ],
+      "collected_at": "2026-12-28",
+      "run": "2026-12-28"
     },
     {
       "id": "20261220-86ee0829",

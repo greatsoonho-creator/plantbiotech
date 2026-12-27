@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:00:00+09:00",
+  "updated_at": "2026-12-28T06:06:06+09:00",
   "events": [
     {
       "id": "pag34-2027",
@@ -252,22 +252,32 @@
       "kind": "심포지엄",
       "scope": "intl",
       "status": "confirmed",
-      "start": "2027-06-21",
-      "end": "2027-06-25",
+      "start": "2027-06-28",
+      "end": "2027-07-02",
       "location": "Istanbul, 튀르키예",
-      "url": "https://ishs.org/symposium/844",
-      "deadlines": [],
+      "url": "https://www.walnutpecan.org/",
+      "deadlines": [
+        {
+          "label": "초록 마감",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "원고 마감",
+          "date": "2027-06-21"
+        }
+      ],
       "tags": [
         "호두"
       ],
-      "note": "ISHS 후원 호두·피칸 분야 국제 심포지엄입니다. 마감일은 아직 공지되지 않았습니다.",
-      "source": "ISHS",
+      "note": "ISHS 후원 호두·피칸 분야 국제 심포지엄입니다. ISHS 일정 페이지와 공식 누리집 기준 개최일은 6월 28일~7월 2일입니다.",
+      "source": "ISHS 일정 페이지(ishs.org/symposium/844), 공식 누리집 walnutpecan.org (검색 결과로 확인, 원문 미열람)",
       "fields": [
         "원예"
       ],
       "points": [
         "ISHS 후원 호두·피칸 국제 심포지엄",
-        "마감일 미공지"
+        "개최일 6월 28일~7월 2일로 정정",
+        "초록 접수 종료, 원고 마감 6월 21일"
       ]
     },
     {
@@ -900,6 +910,44 @@
         "한국원예학회 추계학술발표회",
         "초록 접수 일정 미공지"
       ]
+    },
+    {
+      "id": "postharvest-unlimited-2027",
+      "name_ko": "VIII International Conference Postharvest Unlimited",
+      "name": "VIII International Conference Postharvest Unlimited & XIII International Symposium on Postharvest Quality of Ornamental Plants",
+      "kind": "국제회의",
+      "scope": "intl",
+      "status": "confirmed",
+      "start": "2027-08-31",
+      "end": "2027-09-03",
+      "location": "Padua(Padova), 이탈리아",
+      "url": "https://www.postharvest2027.com/",
+      "deadlines": [
+        {
+          "label": "초록 마감",
+          "date": "2027-02-15"
+        },
+        {
+          "label": "원고 마감",
+          "date": "2027-09-01"
+        }
+      ],
+      "fields": [
+        "식품·가공",
+        "원예"
+      ],
+      "tags": [
+        "수확 후 관리",
+        "저장",
+        "가공"
+      ],
+      "points": [
+        "ISHS 후원 수확 후 관리 분야 국제 학술회의",
+        "관상식물 수확 후 품질 심포지엄과 동시 개최",
+        "감·밤·다래 저장·유통 연구 발표에 적합",
+        "초록 마감 2월 15일"
+      ],
+      "source": "ISHS 일정 페이지(ishs.org/symposium/833), 공식 누리집 postharvest2027.com (검색 결과로 확인, 원문 미열람)"
     }
   ]
 }
