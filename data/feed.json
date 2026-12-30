@@ -1,28 +1,121 @@
 {
- "generated_at": "2026-12-29T20:33:03.047Z",
+ "generated_at": "2026-12-30T20:32:24.706Z",
  "window_days": 10,
  "sources": [
   "europepmc",
   "semanticscholar"
  ],
- "count": 220,
+ "count": 223,
  "errors": [
   "semanticscholar:chestnut: HTTP 429",
-  "semanticscholar:persimmon: HTTP 429",
-  "semanticscholar:raspberry: HTTP 429",
-  "semanticscholar:nuts-a: HTTP 429",
-  "semanticscholar:amur-grape: HTTP 429",
-  "semanticscholar:wild-veg-b: 요청 예산 초과(44)",
-  "europepmc:oak: 요청 예산 초과(44)",
-  "semanticscholar:oak: 요청 예산 초과(44)",
-  "europepmc:pine: 요청 예산 초과(44)",
-  "semanticscholar:pine: 요청 예산 초과(44)",
-  "europepmc:forest-genomics: 요청 예산 초과(44)",
   "semanticscholar:forest-genomics: 요청 예산 초과(44)",
   "europepmc:dus-pvp: 요청 예산 초과(44)",
   "semanticscholar:dus-pvp: 요청 예산 초과(44)"
  ],
  "items": [
+  {
+   "key": "doi:10.35940/ijese.b2430.06021126",
+   "groups": [
+    "nuts-a",
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "bd71fbccb191675be8d3e989903e2b14a7702e90",
+   "doi": "10.35940/ijese.b2430.06021126",
+   "pmid": "",
+   "title": "Medicinal and Functional Properties of Natural Dyes: Applications in the Fashion Industry",
+   "journal": "International Journal of Emerging Science and Engineering",
+   "date": "2026-12-30",
+   "authors": "Shruti Sutar, C. Meena",
+   "abstract": "Concern about the toxicity of synthetic dyes and conventional antimicrobial finishes has renewed interest in plant-based colorants, many of which come from plants with a long history of medicinal use. Aim. This review examines what the literature reports about the medicinal and antimicrobial properties of natural dyes and how they can be used in protective textiles. Method. This narrative review includes reviews and original textile studies found through web searches in October 2026; it is not a systematic review. Findings. Quinone, flavonoid, curcuminoid, and tannin dyes (for example, henna, walnut, turmeric, onion peel, pomegranate rind, and tamarind seed coat) show antibacterial, antioxidant, and UV-protective effects on cotton, wool, silk, viscose, and some synthetic fibres. Extract combinations and plant-derived mordants such as tannins and chitosan can improve performance, but results depend strongly on dye, fibre, mordant, pH and test method; some dyed fabrics showed no antibacterial activity, and one curcumin-finished wool kept only 30 to 45 percent inhibition after 30 washes. The review also covers Ayurvastra (herbal cloth sold for skin problems, asthma, and nervous-system benefits), mosquito-repellent, aroma, and coffee-based wellness textiles, brands, government schemes, and international requirements; for these, the evidence is mostly trading reports, manufacturer claims, and a few laboratory studies. Conclusion. Natural dyes can combine colouring with a modest, measurable antimicrobial function, which makes them promising for skin-contact and sustainable functional textiles. The studies reviewed do not support claims of medical benefit, and standardised testing, clinical trials, safety evaluation, and durability data are still needed.",
+   "url": "https://doi.org/10.35940/ijese.b2430.06021126"
+  },
+  {
+   "key": "doi:10.21608/esm.2026.544553",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "b68ea6dcc8d68d7b781e2b8c95b6871b5302ad43",
+   "doi": "10.21608/esm.2026.544553",
+   "pmid": "",
+   "title": "Fortification of Refined Olive Oil via Green Maceration Extraction of Pomegranate Peels: Impact of Extraction Methods on Oxidative Stability and Quality",
+   "journal": "The Egyptian Science Magazine",
+   "date": "2026-12-30",
+   "authors": "H. Shalaby, A. Zeitoun, H. M. Mansour, M. Elsorady",
+   "abstract": "Refining process removes most of the phenolics that protect olive oil from oxidation. This study refined olive oil with an aqueous pomegranate ( Punica granatum L.) peel extract (total phenolics 204.6 mg/g; DPPH IC50 10.15 µg/mL) obtained by conventional (CM), incubator-shaking (ISM), or ultrasound-assisted (UAM) maceration oils fortified at four levels (0.05–0.35) and stored at 65°C for 30 days. The quality indices, total phenols, induction time, and fatty acid composition were monitored. Protection was dose-dependent; at the highest level, % free fatty acids were 0.52-0.86-0.86, respectively, in UAM, ISM, and CM; peroxide value was 6.4-7.1-7.5 mg O₂/kg oil, respectively, in UAM, ISM, and CM; and TBARS was 0.452-0.460-0.490 mg MDA/kg oil, respectively, in UAM, ISM, and CM, lower than in the controls at day 30, and induction time was 9.1-9.6 h against 6.8-7.7 h. Peroxide value stayed within the regulatory limit (≤5.0) for 12 days (CM) and 18 days (ISM, UAM), against 12 days for the controls, whereas free fatty acids exceeded the limit (≤0.30) in all treatments from day 18. UAM gave the best overall performance, including the highest phenolic retention (70%, against 54% for ISM and 45% for CM). Pomegranate peel extract, particularly via UAM, is a promising natural antioxidant for refined olive oil.",
+   "url": "https://doi.org/10.21608/esm.2026.544553"
+  },
+  {
+   "key": "doi:10.54940/ll73145310",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "677a244afe0ba1a3ddf32ae70aa617ec3e78518d",
+   "doi": "10.54940/ll73145310",
+   "pmid": "",
+   "title": "The Fruits of the Orchard on the Pomegranate Issue by al-Ghunaymī (d. 1044 AH): A Critical Edition",
+   "journal": "Umm Al-Qura University Journal of Language Sciences and Literature",
+   "date": "2026-12-30",
+   "authors": "Abdullah Alsulaymi",
+   "abstract": "This article presents a critical edition of a concise treatise on a disputed question of Arabic grammar by Shihab al-Din Ahmad ibn Muhammad al-Ghunaymi al-Ansari al-Khazraji (d. 1044 AH), a scholar renowned for his rigorous investigations. The treatise examines the “pomegranate issue” (masʾalat al-rummān), concerning a derived predicate that is multiple in wording but unified in meaning, as illustrated by al-rummān ḥulwun ḥāmiḍun (“The pomegranate is sweet and sour”). Describing the issue as difficult and obscure, the author addresses the numerous and divergent opinions advanced by earlier grammarians. As stated in his introduction, he seeks to establish the issue’s foundations, present and discuss the principal views, and defend what he regards as the strongest position through argument and evidence. The treatise comprises an introduction, three sections called “fruits,” and a conclusion. The work is valuable as an example of meticulous grammatical scholarship. Al-Ghunaymi enjoyed considerable prestige among his contemporaries, while his intellectual influence is reflected in his writings and in the students who drew on his work and cited him in grammatical glosses and commentaries. Despite its brevity, the treatise illuminates his method of presenting grammatical disputes, organizing competing opinions, supporting his preferences with evidence, and critically assessing the arguments advanced for opposing positions. The edited text is preceded by a brief study introducing the author, outlining his methodology, and summarizing the treatise’s subject and principal questions.",
+   "url": "https://doi.org/10.54940/ll73145310"
+  },
+  {
+   "key": "doi:10.20944/preprints202612.3094.v1",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "preprint",
+   "id": "PPR1403936",
+   "doi": "10.20944/preprints202612.3094.v1",
+   "pmid": "",
+   "title": "Three-Year Field Evidence of Blight Tolerance in Transgenic American Chestnuts",
+   "journal": "Preprints.org",
+   "date": "2026-12-29",
+   "authors": "Klak T, Travis SE, Tan EH, May VG, Chatfield MWH, Kennell JC, Wheeler M.",
+   "abstract": "Darling 54 is a transgenic American chestnut (Castanea dentata) expressing wheat oxalate oxidase that USDA-APHIS recently deregulated, yet multi-year field evidence of its blight tolerance is limited. Extending a previously reported two-year trial [1] to a third year, we tested advanced generation Darling 54 trees along with their non-transgenic wild-type siblings, and trees with Castanea mollissima (Cm) alleles in a permitted orchard near the northern edge of the species’ native range. Over three field seasons, 350 trees were inoculated with the highly virulent Cryphonectria parasitica isolate EP-155 using the alternative small stem assay to test for blight tolerance based on canker length measurements after 90 days. We show here that Darling 54's blight tolerance based on the alternative small stem assay was statistically reproducible even when field conditions shifted from a typical year (in 2024) to two consecutive drought years (2025 and 2026). In five of six canker measures (two different metrics over three years), Darling 54 had significantly shorter cankers than both wild-type siblings and trees with Cm alleles. Over the entire trial period, Darling 54 trees did not differ significantly in height from their wild-type siblings. These results show Darling 54's blight tolerance is durable across multiple years and water availability, supporting the efficacy of the alternative small stem assay for field studies of blight tolerance, and provide a baseline for testing Darling 54 in field sites across the range of American chestnut.",
+   "url": "https://doi.org/10.20944/preprints202612.3094.v1"
+  },
+  {
+   "key": "doi:10.1021/acs.inorgchem.6c04537",
+   "groups": [
+    "nuts-b"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43253072",
+   "doi": "10.1021/acs.inorgchem.6c04537",
+   "pmid": "43253072",
+   "title": "Mechanistic Insights and Optimization of Uranyl-Decorated TiO2 Nanoparticle Catalyzed Photochemical H2 Production from H2O.",
+   "journal": "",
+   "date": "2026-12-29",
+   "authors": "Urbank C, Ruhmlieb C, Takao K, Vondung L.",
+   "abstract": "Photocatalytic H2 production from water using anatase-TiO2 nanoparticles decorated with uranyl nitrate as catalyst was developed. Mechanistic studies showed that H2 production occurs at the TiO2, while the UO22+ functions as a hole scavenger. Combined chopped photocurrent linear sweep voltammetry and DRS measurements indicated an electronic structure reminiscent of a type II heterojunction in the uranyl-decorated TiO2 nanoparticles. Optimization studies showed that H2 yields are negatively affected by increasing ionic strength (NaCl, NaNO3, Na2SO4). Best results were obtained at pH 6.7, adjusted with HCl and using triethanolamine as sacrificial reducing agent. In addition, Ginkgo biloba leaf powder proved to be a suitable sacrificial reducing agent in combination with TiO2-[UO22+].",
+   "url": "https://doi.org/10.1021/acs.inorgchem.6c04537"
+  },
+  {
+   "key": "doi:10.1111/nph.71876",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "europepmc",
+   "id": "43252520",
+   "doi": "10.1111/nph.71876",
+   "pmid": "43252520",
+   "title": "Genomic basis for resistance to acute oak decline and mildew infection in English oak.",
+   "journal": "",
+   "date": "2026-12-29",
+   "authors": "Carleial R, Gathercole LAP, Nocchi G, Cornwell-Davison F, Denman S, Brown N, Buggs RJA.",
+   "abstract": "English oak (Quercus robur) in Britain is at risk from a young age due to powdery mildew and at over 50 yr due to acute oak decline (AOD). Understanding the genetic contribution to susceptibility is critical but until recently would have required extensive clonal or family trials. Here, we seek to overcome this practical burden with population genomic approaches. We sequence 1868 oak trees from 78 sites and identify 1491 trees exclusively of the species Q. robur, which we analyse. Using single-nucleotide polymorphisms (SNPs), we obtain imprecise estimates of low-to-moderate heritability for AOD and mildew. Heritability of Agrilus biguttatus exit hole presence, a symptom of AOD, was statistically significant ( hSNP2 = 0.156, SE = 0.140, P < 0.05). Using genome-wide association studies, no SNP markers show a significant association with AOD, but 183 are significantly associated with mildew. Whole-genome prediction models for AOD and its symptoms give low-to-moderate accuracies, ranging from 0.074 to 0.169. Our results confirm a large environmental contribution to both diseases yet also suggest a highly polygenic heritable component to AOD susceptibility and an oligogenic heritable component with fewer loci of large effect to mildew. This information could inform breeding programs.",
+   "url": "https://doi.org/10.1111/nph.71876"
+  },
   {
    "key": "doi:10.21203/rs.3.rs-12057662/v1",
    "groups": [
@@ -39,6 +132,40 @@
    "authors": "Kato D, Yanagida N, Takahashi K, Hananoe A, Enomoto M, Sato S, Kawakami E.",
    "abstract": "Abstract Background Evidence on recorded healthcare encounters, acute treatment at diagnosis, and healthcare resource use for tree nut (TN) allergy in Japan remains limited. Methods JMDC claims (2010–2022; ages 0–74 years) were analyzed for annual encounter trends, cohort-entry-month acute treatment, and healthcare resource use. TN diagnoses comprised walnut, cashew, and nonspecific nut allergy; comparators comprised hen’s egg, cow’s milk, wheat, and peanut allergy. Acute treatment required injectable adrenaline or admission with an emergency medical management fee. Firth models adjusted for age, sex, and entry year, including peanut-only comparisons; resource-use models accounted for repeated person-years. Results Among 72,599,267 eligible person-years, 1,399 TN diagnosis-positive patient-years were identified. The annual incidence rate ratio for TN encounters was 1.54 (95% confidence interval [CI], 1.42–1.66) across 2010–2022 and 1.34 (1.26–1.42) before 2021; a level-indicator model estimated an additional 2021 level ratio of 2.59 (1.91–3.51). In the strict cohorts (516 TN and 16,738 non-TN patients), entry-month acute-treatment claims occurred in 13/516 (2.52%) versus 135/16,738 (0.81%) (adjusted odds ratio [OR], 2.51; 95% CI, 1.33–4.40), including injectable adrenaline in 11/516 (2.13%) versus 87/16,738 (0.52%) (3.51; 1.73–6.53). Admission proportions were similar (0.39% versus 0.41%). Associations persisted among 2021–2022 entrants. Against 1,049 peanut-only comparators, adjusted ORs were 0.76 (0.37–1.48) and 0.84 (0.38–1.77), respectively. Across observed person-years, adrenaline auto-injector prescribing was more frequent (13.2% versus 4.0%), whereas outpatient and inpatient oral food challenges were less frequent (0.3% versus 1.5% and 0.9% versus 2.6%). Explorat…",
    "url": "https://doi.org/10.21203/rs.3.rs-12057662/v1"
+  },
+  {
+   "key": "doi:10.1155/ijm/1891079",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "europepmc",
+   "id": "43251957",
+   "doi": "10.1155/ijm/1891079",
+   "pmid": "43251957",
+   "title": "Antibacterial Activity and Membrane-Associated Effects of Aqueous Pomegranate Peel (&lt;i&gt;Punica granatum&lt;/i&gt; L.) Extract: Toward Potential Topical Applications.",
+   "journal": "International Journal of Microbiology",
+   "date": "2026-12-28",
+   "authors": "Bennour N, Aouadhi C, M'Rabet Y, Salah IB, Bejaoui S, Chaabane H, Horchani M, Boulila A, Hosni K, Mahmoudi H.",
+   "abstract": "The present study investigated the antibacterial activity, membrane-associated effects, and practical application of pomegranate peel aqueous extract (PPE). The aqueous extract was evaluated against Escherichia coli , Staphylococcus aureus , and Enterococcus faecium . Antibacterial activity was assessed using minimum inhibitory concentration (MIC), minimum bactericidal concentration (MBC), time-kill kinetics, bacteriolysis, membrane integrity assays, salt tolerance analysis, Fourier-transform infrared (FTIR) spectroscopy, and molecular docking. PPE exhibited antibacterial activity, with MIC values of 0.5 mg/mL against Gram-positive bacteria and 2 mg/mL against E. coli . Similarly, MBC values were 1 mg/mL for Gram-positive bacteria and 4 mg/mL for E. coli . Salt tolerance was strain-dependent, with Gram-positive strains showing greater tolerance to moderate osmotic stress (2.5%-5% NaCl) than E. coli , while 10% NaCl completely inhibited all tested strains under the experimental conditions used. Time-kill analysis demonstrated a marked time-dependent reduction in viable bacterial counts, particularly in S. aureus . Membrane integrity assays revealed substantial leakage of intracellular proteins and nucleic acids, suggesting disruption of the bacterial envelope. FTIR spectroscopy further revealed structural alterations in membrane- and cell-envelope-associated functional groups following treatment. Molecular docking predicted favorable interactions between major pomegranate polyphenols, including corilagin, quercetin, and 2,3-(S)-hexahydroxydiphenoyl-D-glucose, and selected bacterial target proteins. These findings provide complementary computational support for the potential contribution of these compounds to the observed antibacterial activity. In addition, a xanthan gum…",
+   "url": "https://doi.org/10.1155/ijm/1891079"
+  },
+  {
+   "key": "doi:10.46592/turkager.1914895",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "2c682ac11bf5e590a28a9641db8f0e9b9e717eb6",
+   "doi": "10.46592/turkager.1914895",
+   "pmid": "",
+   "title": "Mitigating Salinity Induced Germination Inhibition in Maize Using Hazelnut Husk-Derived Biochar",
+   "journal": "Turkish Journal of Agricultural Engineering Research",
+   "date": "2026-12-27",
+   "authors": "Hüseyin Eren Korkmaz, Mehmet Akgün, K. Korkmaz",
+   "abstract": "This study aimed to evaluate the effectiveness of hazelnut husk-derived biochar in mitigating the adverse effects of salinity on maize seed germination. The research addresses the problem of reduced germination and seedling growth under saline conditions and explores biochar as a sustainable solution to enhance germination performance. Hazelnut husk biochar was produced via slow pyrolysis at 400°C and applied at four rates (0%, 1%, 2%, and 4%) under salinity levels of 0, 25, 50, and 100 mM NaCl. A factorial completely randomized design with three replications was used. Germination percentage, mean germination time, radicle length, and plumula length were measured to assess treatment effects. Salinity significantly reduced all germination traits, while biochar improved performance under stress conditions. The 1% biochar treatment under 100 mM NaCl increased germination by 80% and reduced mean germination time by 16.7% compared to the control. The 4% dose improved radicle and plumula lengths by over 200% and 87%, respectively, under severe stress. However, higher doses were less effective under non-saline conditions. The results suggest that hazelnut husk-derived biochar may improve germination performance under saline conditions while supporting the sustainable utilization of agricultural waste.",
+   "url": "https://doi.org/10.46592/turkager.1914895"
   },
   {
    "key": "doi:10.1016/j.micpath.2026.108991",
@@ -92,6 +219,23 @@
    "url": "https://doi.org/10.67464/y9yabn64"
   },
   {
+   "key": "doi:10.66960/jof.3093-8899.70",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "c3a6880669e0bde808f897461f6b0390005db7e1",
+   "doi": "10.66960/jof.3093-8899.70",
+   "pmid": "",
+   "title": "ANOR PO‘STLOG‘I EKSTRAKSIYASI QOLDIG‘IDAN RUX (Zn) ASOSLI MIKROELEMENTLI O‘G‘IT OLISH TEXNOLOGIYASINING ILMIY-TEXNOLOGIK ASOSLARI: TANQIDIY SHARH",
+   "journal": "Journal of Future",
+   "date": "2026-12-26",
+   "authors": "Jalolov Jasurbek Mahmudjon o'g'li, Dilorom Jalolova, Xurshid Polvonov",
+   "abstract": "Industrial juice and concentrate processing of pomegranate fruit generates peel residues accounting for 40 to 50 percent of fresh fruit weight. Following aqueous or hydroalcoholic recovery of soluble polyphenols, 55 to 70 percent of initial dry peel mass remains as an exhausted pectin-lignocellulosic solid residue. This critical review evaluates physicochemical and chemical engineering principles governing the conversion of pomegranate peel extraction residue into slow-release zinc micronutrient fertilizers. Screening 312 records published between 2020 and 2026 yielded 36 quantitative published studies covering solid residue composition, divalent zinc coordination, alkaline soil fixation, and biopolymer matrix release kinetics. Compositional datasets indicate that dry spent peel residue retains 16.0 to 26.5 percent pectic polysaccharides, 22.0 to 31.5 percent cellulose, and 14.0 to 20.5 percent lignin. Mild de-esterification exposes free carboxylate sites that bind divalent zinc within pH 4.5 to 5.8 at capacities of 22.4 to 51.8 milligrams per gram on modified peel residue and up to 68.4 milligrams per gram in purified polysaccharide gels. In calcareous soils at pH 7.5 to 8.5, where 75 to 85 percent of soluble zinc sulfate undergoes carbonate and phosphate fixation, pectin-lignocellulose zinc biocomposites sustain 30-day controlled release and increase plant zinc uptake efficiency 3.5- to 4.4-fold without synthetic chelator persistence.",
+   "url": "https://doi.org/10.66960/jof.3093-8899.70"
+  },
+  {
    "key": "doi:10.1021/acs.jafc.6c14028",
    "groups": [
     "jujube"
@@ -107,6 +251,57 @@
    "authors": "Gu Y, Fan J, Wan Q, Zhou Y, Wang P, Jia L, Shao W, Tang Y, Yang X, Jiang Y.",
    "abstract": "Jujube pits, an underexploited lignocellulosic byproduct, were subjected to roasting (180-220 °C, 4-30 min) to produce a palatable and bioactive beverage. Roasting progressively reduced the moisture content, accompanied by marked coloration and microstructural pore formation. The physicochemical properties of pit samples and sensory attributes of their infusions were investigated. Total phenolic and flavonoid contents, DPPH, and FRAP reached their highest mean values at 220 °C for 8 min. The highest contents of jujuboside A and B were observed at 180 °C for 30 min and 220 °C for 8 min, respectively, while cAMP exhibited a treatment-dependent response. Sensory trade-offs favored 200 °C for 8 min to balance taste and spinosin retention, while Maillard-derived products (glyoxal, methylglyoxal, fluorescent AGEs, melanoidins, and 5-HMF) increased with roasting intensity. These findings characterize roasting-induced changes in jujube pits and support their valorization as a raw material for developing palatable beverages enriched in bioactive compounds.",
    "url": "https://doi.org/10.1021/acs.jafc.6c14028"
+  },
+  {
+   "key": "doi:10.33462/jotaf.2062983",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "f4ce363ebcd211e6bea30f7d4402d570f6f029c0",
+   "doi": "10.33462/jotaf.2062983",
+   "pmid": "",
+   "title": "Evaluation of the Effect of Pellet Diameter on the Physical and Mechanical Properties of Walnut Shell Pellets Using Multivariate Analysis Methods",
+   "journal": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2026-12-25",
+   "authors": "Fatih Keskinkılıç, Bahadır Demirel, Osman Mert Yaz",
+   "abstract": "Walnut-shell residues are a potential feedstock for solid biofuel production, and pellet quality varies depending on the production parameters. In this study, the effect of pellet diameter on the physical and mechanical properties of walnut-shell pellets was evaluated using univariate and multivariate analysis methods. Pellets were produced with nominal die diameters of 6 and 8 mm from material ground through sieves with 10, 14 and 18 mm openings, at a feedstock moisture content of approximately 8-10% (wet basis). Pellet diameter, length, mass, density, bulk density, tensile strength, shatter index in the drop test and mechanical durability in the tumbler test were determined in three observations for each of the six processing combinations. The data were evaluated by two-way analysis of variance and Tukey’s honestly significant difference test, and the six-treatment means were examined by principal component analysis and hierarchical clustering using five standardized quality variables. Mean pellet density ranged from 789.7 to 980.3 kg m-3, tensile strength from 0.51 to 3.20 MPa, shatter index from 82.74% to 98.61% and mechanical durability from 47.72% to 90.72%. The effect of pellet diameter differed according to the property and the grinding size. Diameter had no significant effect on pellet density, tensile strength or shatter index. In contrast, the mechanical durability was affected by diameter, grinding size and their interaction (p < 0.001); at the 14 and 18 mm grinding sizes, the 8 mm pellets had significantly lower values than the 6 mm pellets, whereas no significant difference was found at the 10 mm grinding size. For pellet bulk density, the interaction between diameter and grinding size was significant (p = 0.020). Grinding size also affected the shatter in…",
+   "url": "https://doi.org/10.33462/jotaf.2062983"
+  },
+  {
+   "key": "doi:10.17475/kastorman.2122048",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "5239b109985c5cea725ee21c0b345de9ff4aa65d",
+   "doi": "10.17475/kastorman.2122048",
+   "pmid": "",
+   "title": "The Hsp Gene Family in Hazelnut: Genome-Wide Identification, Characterization and Bioinformatic Insights",
+   "journal": "Kastamonu University Journal of Forestry Faculty",
+   "date": "2026-12-25",
+   "authors": "Gamze Akıllı, Necdet Mehmet Unel, Yasemin Çelik Altunoğlu, M. Baloğlu",
+   "abstract": "Aim of study: The objective of this study is to investigate the Heat shock protein (Hsp) gene family, which enhances stress tolerance, in the nutritionally rich hazelnut (Corylus avellana) plant using bioinformatics approaches.Material and method: The Hsp gene family in hazelnut was identified, and their chromosomal distribution, phylogenetic relationships, miRNAs, protein-protein interactions, conserved motifs, and predicted 3D structures were analyzed using bioinformatics tools.Main results: In the hazelnut genome, 37, 112, 31, 27, 6 and 71 genes belonging to sHsp, Hsp40, Hsp60, Hsp70, Hsp90 and Hsp100 proteins were identified, respectively. Most of these genes are located on chromosome 1. Syntenic relationships between A. thaliana and C. avellana were detected, and the highest orthologous relationship was found in CavHsp40 with 43 genes. The predicted 3D structure of CavHsps showed a dominance of α-helical structures. Gene expression profiles were determined using previously published RNA-Seq data for the hazelnut cultivars Cakildak, Tombul, and Palaz. The highest expression levels were detected in CavHsp40-107 for CavHsp40, CavHsp60-12 and CavHsp60-13 for CavHsp60, and CavHsp70-4 and CavHsp70-5 for CavHsp70.Research highlights: This study offers a foundational bioinformatic characterization of Hsp genes in hazelnut, providing insights for future research on their expression and biotechnological applications in this under-researched crop.",
+   "url": "https://doi.org/10.17475/kastorman.2122048"
+  },
+  {
+   "key": "doi:10.33462/jotaf.1643839",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "09cb178a92ec6f3228743f4a3d5d58d33501845e",
+   "doi": "10.33462/jotaf.1643839",
+   "pmid": "",
+   "title": "Factors Influencing Pest Management of the Green Shield Bug (Palomena prasina L., Hemiptera: Pentatomidae) in Hazelnut Orchards and its Impact on Hazelnut Production of Türkiye",
+   "journal": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2026-12-25",
+   "authors": "Uğur Başer",
+   "abstract": "Türkiye, the world's largest producer and exporter, has 69.33% of the world hazelnut production area and 63% of the world hazelnut production. However, the hazelnut green shield bugs, common in orchards in Türkiye, cause significant damage to hazelnut production and foreign trade. The objective of this study was to investigate the factors affecting pest management of the hazelnut green shield bug and to evaluate its impact on hazelnut production in Türkiye. The main data was derived from 193 hazelnut farms via face-to-face surveys in the provinces of Ordu, Giresun, Samsun, Sakarya, and Düzce using the stratified sampling method. The logit model was used to identify the factors affecting pest management against the hazelnut green shield bug. According to the results, the rate of agricultural farms applying pest management against green shields in hazelnut farms was 59%. The study also found that 21.76% of the farms do not apply pest management against green shield bugs, although they have them in their orchards. The yield and income of these farms decreased by 24.56% and 27.35%, respectively. With a rate of 34.7%, the most important reason producers did not apply pest management was the rapid reproduction of green shield bugs. In 2023, Türkiye produced a total of 765.000 tonnes of hazelnuts on 744.047 hectares of land. There was a production loss of 40.884 tonnes due to green shield bugs, resulting in a yield loss of 24.56% in areas where the green shield bugs were present but not controlled. According to logit model results, the variables affecting the pest management of hazelnut green shields were found the prevalence of the insect, education, occupation, experience, membership in producer organizations, information source, yield, and hazelnut price. Politicians should…",
+   "url": "https://doi.org/10.33462/jotaf.1643839"
   },
   {
    "key": "doi:10.1002/advs.79439",
@@ -228,57 +423,6 @@
    "url": "https://doi.org/10.52578/3134-8556-2026-4-133-143"
   },
   {
-   "key": "doi:10.33462/jotaf.2062983",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "f4ce363ebcd211e6bea30f7d4402d570f6f029c0",
-   "doi": "10.33462/jotaf.2062983",
-   "pmid": "",
-   "title": "Evaluation of the Effect of Pellet Diameter on the Physical and Mechanical Properties of Walnut Shell Pellets Using Multivariate Analysis Methods",
-   "journal": "Tekirdağ Ziraat Fakültesi Dergisi",
-   "date": "2026-12-25",
-   "authors": "Fatih Keskinkılıç, Bahadır Demirel, Osman Mert Yaz",
-   "abstract": "Walnut-shell residues are a potential feedstock for solid biofuel production, and pellet quality varies depending on the production parameters. In this study, the effect of pellet diameter on the physical and mechanical properties of walnut-shell pellets was evaluated using univariate and multivariate analysis methods. Pellets were produced with nominal die diameters of 6 and 8 mm from material ground through sieves with 10, 14 and 18 mm openings, at a feedstock moisture content of approximately 8-10% (wet basis). Pellet diameter, length, mass, density, bulk density, tensile strength, shatter index in the drop test and mechanical durability in the tumbler test were determined in three observations for each of the six processing combinations. The data were evaluated by two-way analysis of variance and Tukey’s honestly significant difference test, and the six-treatment means were examined by principal component analysis and hierarchical clustering using five standardized quality variables. Mean pellet density ranged from 789.7 to 980.3 kg m-3, tensile strength from 0.51 to 3.20 MPa, shatter index from 82.74% to 98.61% and mechanical durability from 47.72% to 90.72%. The effect of pellet diameter differed according to the property and the grinding size. Diameter had no significant effect on pellet density, tensile strength or shatter index. In contrast, the mechanical durability was affected by diameter, grinding size and their interaction (p < 0.001); at the 14 and 18 mm grinding sizes, the 8 mm pellets had significantly lower values than the 6 mm pellets, whereas no significant difference was found at the 10 mm grinding size. For pellet bulk density, the interaction between diameter and grinding size was significant (p = 0.020). Grinding size also affected the shatter in…",
-   "url": "https://doi.org/10.33462/jotaf.2062983"
-  },
-  {
-   "key": "doi:10.17475/kastorman.2122048",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "5239b109985c5cea725ee21c0b345de9ff4aa65d",
-   "doi": "10.17475/kastorman.2122048",
-   "pmid": "",
-   "title": "The Hsp Gene Family in Hazelnut: Genome-Wide Identification, Characterization and Bioinformatic Insights",
-   "journal": "Kastamonu University Journal of Forestry Faculty",
-   "date": "2026-12-25",
-   "authors": "Gamze Akıllı, Necdet Mehmet Unel, Yasemin Çelik Altunoğlu, M. Baloğlu",
-   "abstract": "Aim of study: The objective of this study is to investigate the Heat shock protein (Hsp) gene family, which enhances stress tolerance, in the nutritionally rich hazelnut (Corylus avellana) plant using bioinformatics approaches.Material and method: The Hsp gene family in hazelnut was identified, and their chromosomal distribution, phylogenetic relationships, miRNAs, protein-protein interactions, conserved motifs, and predicted 3D structures were analyzed using bioinformatics tools.Main results: In the hazelnut genome, 37, 112, 31, 27, 6 and 71 genes belonging to sHsp, Hsp40, Hsp60, Hsp70, Hsp90 and Hsp100 proteins were identified, respectively. Most of these genes are located on chromosome 1. Syntenic relationships between A. thaliana and C. avellana were detected, and the highest orthologous relationship was found in CavHsp40 with 43 genes. The predicted 3D structure of CavHsps showed a dominance of α-helical structures. Gene expression profiles were determined using previously published RNA-Seq data for the hazelnut cultivars Cakildak, Tombul, and Palaz. The highest expression levels were detected in CavHsp40-107 for CavHsp40, CavHsp60-12 and CavHsp60-13 for CavHsp60, and CavHsp70-4 and CavHsp70-5 for CavHsp70.Research highlights: This study offers a foundational bioinformatic characterization of Hsp genes in hazelnut, providing insights for future research on their expression and biotechnological applications in this under-researched crop.",
-   "url": "https://doi.org/10.17475/kastorman.2122048"
-  },
-  {
-   "key": "doi:10.33462/jotaf.1643839",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "09cb178a92ec6f3228743f4a3d5d58d33501845e",
-   "doi": "10.33462/jotaf.1643839",
-   "pmid": "",
-   "title": "Factors Influencing Pest Management of the Green Shield Bug (Palomena prasina L., Hemiptera: Pentatomidae) in Hazelnut Orchards and its Impact on Hazelnut Production of Türkiye",
-   "journal": "Tekirdağ Ziraat Fakültesi Dergisi",
-   "date": "2026-12-25",
-   "authors": "Uğur Başer",
-   "abstract": "Türkiye, the world's largest producer and exporter, has 69.33% of the world hazelnut production area and 63% of the world hazelnut production. However, the hazelnut green shield bugs, common in orchards in Türkiye, cause significant damage to hazelnut production and foreign trade. The objective of this study was to investigate the factors affecting pest management of the hazelnut green shield bug and to evaluate its impact on hazelnut production in Türkiye. The main data was derived from 193 hazelnut farms via face-to-face surveys in the provinces of Ordu, Giresun, Samsun, Sakarya, and Düzce using the stratified sampling method. The logit model was used to identify the factors affecting pest management against the hazelnut green shield bug. According to the results, the rate of agricultural farms applying pest management against green shields in hazelnut farms was 59%. The study also found that 21.76% of the farms do not apply pest management against green shield bugs, although they have them in their orchards. The yield and income of these farms decreased by 24.56% and 27.35%, respectively. With a rate of 34.7%, the most important reason producers did not apply pest management was the rapid reproduction of green shield bugs. In 2023, Türkiye produced a total of 765.000 tonnes of hazelnuts on 744.047 hectares of land. There was a production loss of 40.884 tonnes due to green shield bugs, resulting in a yield loss of 24.56% in areas where the green shield bugs were present but not controlled. According to logit model results, the variables affecting the pest management of hazelnut green shields were found the prevalence of the insect, education, occupation, experience, membership in producer organizations, information source, yield, and hazelnut price. Politicians should…",
-   "url": "https://doi.org/10.33462/jotaf.1643839"
-  },
-  {
    "key": "doi:10.1007/s12550-026-00695-5",
    "groups": [
     "chestnut"
@@ -323,7 +467,7 @@
    "doi": "10.1016/j.jenvman.2026.131716",
    "pmid": "43240252",
    "title": "Coupled bioethanol production and biosorption of Cr(VI) and Amaranth 123 dye by yeasts: A circular bioeconomy approach.",
-   "journal": "",
+   "journal": "Journal of Environmental Management",
    "date": "2026-12-24",
    "authors": "Açıkel E, Demiray E, Karatay SE.",
    "abstract": "Growing energy demand and rapid industrialization require sustainable energy production together with effective pollution control. In this context, the valorization of lignocellulosic residues and the reuse of microbial biomass offer significant opportunities within a circular bioeconomy framework. In this study, ethanol-producing yeasts isolated from industrial ice cream waste were evaluated for second-generation bioethanol production from lignocellulosic biomass. The effects of different metal oxide nanoparticles (Fe 2 O 3 , NiO, and ZnO; 100-400 mg/L), lignocellulosic feedstocks (passion fruit peel, tobacco waste, and walnut peel), biomass loading (50-200 g/L), fermentation time (12-72 h), and medium composition were optimized. The highest bioethanol concentration reached 52.35 g/L, with an ethanol yield of 0.49 g/g and a productivity of 2.18 g/L·h in the presence of 200 mg/L NiO, representing a 45.7% improvement over the control. The residual K. marxianus biomass and pretreated tobacco waste were subsequently evaluated as biosorbents for reducing aqueous Cr(VI) concentration and Amaranth 123 removal. A maximum decrease in aqueous Cr(VI) concentration of 55.50% and Amaranth 123 removal efficiency of 85.50% were achieved when K. marxianus was used at initial concentration of 25 mg/L, corresponding to experimental adsorption capacities of 13.76 and 20.20 mg/g, respectively. At initial concentration of 100 mg/L, a decrease in aqueous Cr(VI) concentration of 30.57% and a removal efficiency of 47.86% for Amaranth 123 were obtained, corresponding to the highest experimentally determined adsorption capacities of 31.02 and 47.97 mg/g, respectively. Biosorption kinetics were well described by the pseudo-second-order model, whereas equilibrium data were better described by the…",
@@ -340,96 +484,11 @@
    "doi": "10.1021/acs.jafc.6c12877",
    "pmid": "43235560",
    "title": "Comparative Genomics of Juglandoideae Reveals Lipid-Related Gene Family Dynamics and Identifies a Functional 13-Lipoxygenase Candidate in Pecan (Carya illinoinensis).",
-   "journal": "",
+   "journal": "Journal of Agricultural and Food Chemistry",
    "date": "2026-12-24",
    "authors": "Wang G, Nieuwenhuizen NJ, Yang B, Mo Z, Zhang J, Hu L, Wang W, Xuan J.",
    "abstract": "Pecan and walnut are oil-rich nut crops with distinct fatty acid profiles, but the genomic basis of lipid-related traits in Juglandoideae remains poorly understood. Here, we compared nine Juglandoideae genomes and Populus trichocarpa to investigate orthogroup composition, gene-family evolution, synteny, and lipid- and jasmonate-related genes. Most candidate orthogroups were conserved, with lineage-specific copy-number changes in a subset. We identified 166 full-length lipoxygenases (LOXs), including 16 in pecan, and classified them into 9-LOX and 13-LOX groups. Four pecan 13-LOX genes formed a chromosome 13 cluster that was partly conserved across representative Juglandoideae species. Expression analyses prioritized CiLOX16, which showed the highest transcript abundance among pecan LOXs in fruit-development samples. Qualitative LC-MS analyses detected a product consistent with 13-HPOT in recombinant-protein assays and leaves transiently expressing CiLOX16. These findings link LOX family evolution with qualitative biochemical evidence for a CiLOX16-associated signal consistent with 13-HPOT formation.",
    "url": "https://doi.org/10.1021/acs.jafc.6c12877"
-  },
-  {
-   "key": "doi:10.3390/ph0004734437",
-   "groups": [
-    "pomegranate"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "ee68422cac01579b9c7ea6bfee664494c55e9e62",
-   "doi": "10.3390/ph0004734437",
-   "pmid": "",
-   "title": "Pomegranate Peel Essential Oil Attenuates DSS-Induced Enteritis in a Zebrafish Model via the PPARγ/NF-κB Signaling Axis",
-   "journal": "Pharmaceuticals",
-   "date": "2026-12-24",
-   "authors": "Shu-Xian Yang, Meng-Yu Jiang, Yong-Fan Ma, Meng Wang, Yong-Ping Li, Z. Yusupov",
-   "abstract": "Background/Objectives: Pomegranate (Punica granatum L.) peel is an underutilized medicinal biomass rich in potential bioactive constituents. This study provides a comprehensive pharmacological investigation of pomegranate peel essential oil (PPEO), defining its unique chemical profile and elucidating its multi-target protective mechanisms against intestinal inflammation. Methods: PPEO was analyzed via gas chromatography–mass spectrometry (GC–MS), and its protective efficacy was evaluated in a dextran sulfate sodium (DSS)-induced enteritis model using zebrafish (Danio rerio) larvae (wild-type AB, Tg(mpx:GFP), and Tg(LC3:GFP) strains). Network pharmacology predictions, molecular docking, RT-qPCR, ELISA, and pharmacological blockade with the specific PPARγ antagonist GW9662 were further performed to validate the underlying mechanism. Results: GC–MS analysis identified a fatty acid-dominated composition, with palmitic acid (65.95%) and linoleic acid (20.38%) as the primary active constituents. In DSS-induced zebrafish enteritis, PPEO treatment significantly suppressed mucosal neutrophil recruitment, alleviated local oxidative stress, and attenuated aberrant autophagosome accumulation. Integrated computational and experimental validation demonstrated that PPEO exerts its anti-inflammatory effects predominantly via the PPAR signaling pathway. Mechanistically, PPEO markedly upregulated pparγ while suppressing critical pro-inflammatory cascades, including nfkb1, ptgs2a, mapk3, and akt1, at both transcriptional and translational levels, while also reducing IL6 protein expression (despite non-significant changes at the il6 mRNA level). Crucially, pharmacological blockade with GW9662 abolished the protective efficacy of PPEO and triggered a rebound in pro-inflammatory mediator exp…",
-   "url": "https://doi.org/10.3390/ph0004734437"
-  },
-  {
-   "key": "doi:10.17474/artvinofd.1994221",
-   "groups": [
-    "pomegranate"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "1a998aa161495582bf1c077c8f190c088f0bb1bf",
-   "doi": "10.17474/artvinofd.1994221",
-   "pmid": "",
-   "title": "Effect of Drying Method on the Antioxidant Capacity and Bioactive Compound Composition of Wild Pomegranate Peel and Arils from Artvin, Türkiye",
-   "journal": "Artvin Çoruh Üniversitesi Orman Fakültesi Dergisi",
-   "date": "2026-12-24",
-   "authors": "C. Altuntaş, A. Gümrükçüoğlu, Nursen Aksu Kalmuk, K. Ozturk, K. İmamoğlu, Deniz Canbolat Gültekin",
-   "abstract": "In this study, the effect of drying method on the antioxidant capacity and bioactive compound content of the peel and aril fractions of wild pomegranate (Punica granatum L.) growing naturally in the Artvin region of Türkiye was evaluated. Samples obtained by shade-drying, freeze-drying (lyophilisation) and oven-drying at 40 °C were analysed together with fresh (control) samples. Antioxidant capacity was determined by the ferric-reducing power and DPPH assays; ascorbic acid (vitamin C), phenolic compounds and sugar composition (glucose, fructose, sucrose) by high-performance liquid chromatography (HPLC); and carotenoid content spectrophotometrically. Drying was performed in three independent replicates (n = 3), and results are expressed per fresh weight for fresh samples and per dried-sample weight for dried samples. According to the findings, the peel exhibited markedly higher antioxidant capacity than the arils in all treatments. The highest ferric-reducing power was recorded in freeze-dried peel, whereas in the DPPH assay the lowest IC50 values were observed for the oven- and freeze-dried peels. Among the dried peels, ascorbic acid was highest in shade-dried peel, whereas gallic acid, the dominant phenolic compound, was highest in freeze-dried peel; in fresh and freeze-dried arils ascorbic acid was below the lowest calibration level. Glucose and fructose contents varied among the dried groups, with the highest values in shade-dried arils, and the peel was richer in carotenoids than the arils. Overall, in the population studied the peel was the richer fruit part, and no single drying method was optimal for all parameters. For the peel, under the conditions applied, freeze-drying gave the highest reducing power, freeze- and oven-drying similar DPPH activity, shade-dryin…",
-   "url": "https://doi.org/10.17474/artvinofd.1994221"
-  },
-  {
-   "key": "doi:10.31196/huvfd.1985035",
-   "groups": [
-    "pomegranate"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "1000299a88b1fcbdc8ea2d32c26c11c63252e382",
-   "doi": "10.31196/huvfd.1985035",
-   "pmid": "",
-   "title": "Effects of Dietary Pomegranate Peel Powder Supplementation on Carcass Traits, Meat Quality, and White Striping Myopathy in Broilers",
-   "journal": "Harran Üniversitesi Veteriner Fakültesi Dergisi",
-   "date": "2026-12-24",
-   "authors": "G. Güngören, Ü. Şimşek, A. Güngören, M. Çiftçi, M. A. Hameş",
-   "abstract": "This study evaluated the effects of dietary pomegranate peel powder (PPP) on slaughter performance, carcass traits, breast meat quality, chemical composition, and white striping severity in broiler chickens. Male Ross 308 broilers were assigned to four dietary treatments: an unsupplemented basal diet (CONT), the basal diet supplemented with 200 mg/kg vitamin E (Vit E), or with 2 g/kg (PP2) or 3 g/kg (PP3) PPP. On day 49, nine birds per treatment were slaughtered and evaluated. Slaughter weight was lower in the Vit E, PP2, and PP3 groups than in the CONT group (p<0.001). Carcass weight also differed among treatments (p<0.001); CONT birds had higher values than PP2 and PP3 birds, whereas Vit E birds were intermediate. Carcass yield and the proportional yields of breast, thigh, wing, and back + neck were unaffected. Breast meat pH at 24 h post-mortem differed among treatments (p<0.001), with higher values in CONT than in Vit E and PP3, while PP2 was intermediate. Meat color, water-holding capacity, cooking loss, and chemical composition were not affected, although fat content tended to decrease in PP3 birds (p=0.067). White striping severity differed among treatments (p=0.037), and severe cases occurred only in the CONT group. PPP supplementation may therefore reduce severe white striping without impairing carcass yield or most breast meat quality traits. However, the lower slaughter and carcass weights, particularly at 3 g/kg, indicate that its effects on productive performance should also be considered.",
-   "url": "https://doi.org/10.31196/huvfd.1985035"
-  },
-  {
-   "key": "doi:10.47820/recima21.v8i1.10379",
-   "groups": [
-    "pomegranate"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "0c0d1e9ad829f577a878faeb749098dcc760d6b1",
-   "doi": "10.47820/recima21.v8i1.10379",
-   "pmid": "",
-   "title": "EVIDÊNCIAS CIENTÍFICAS SOBRE O POTENCIAL BIOATIVO DE ESPÉCIES VEGETAIS NATIVAS E CULTIVADAS NA AMAZÔNIA E SUAS APLICAÇÕES NA SAÚDE BUCAL",
-   "journal": "RECIMA21 - Revista Científica Multidisciplinar - ISSN 2675-6218",
-   "date": "2026-12-24",
-   "authors": "Kayluan Casaril, José Soares de Sousa, Andréia da Silva Alencar",
-   "abstract": "A fitoterapia tem ganhado espaço na Odontologia como alternativa complementar aos produtos sintéticos, cujo uso prolongado pode provocar irritação da mucosa, alteração do paladar e manchas dentárias. Este estudo teve como objetivo analisar, por meio de revisão narrativa da literatura, os compostos bioativos de quatro espécies vegetais de uso regional, romã (Punica granatum), camu-camu (Myrciaria dubia), crajiru (Fridericia chica, sinônimo Arrabidaea chica) e ipê-roxo (Handroanthus impetiginosus), e os efeitos atribuídos a esses compostos, com ênfase na saúde bucal e na segurança de uso. Foram analisados 18 estudos publicados entre 2007 e 2026, lidos integralmente e organizados por espécie segundo composição bioativa, atividade biológica, efeitos e limitações, além de cinco fontes complementares. Os resultados indicam que fenólicos, taninos e flavonoides se associam às atividades antimicrobiana, antioxidante, anti-inflamatória e cicatrizante. A romã apresenta o respaldo mais direto para a cavidade oral, inclusive com ensaios clínicos sobre bochechos; o crajiru reúne evidências pré-clínicas de ação antimicrobiana e cicatrizante; o camu-camu tem evidência antimicrobiana bucal ainda incipiente, sobretudo in vitro; e o ipê-roxo carece de estudos específicos para a cavidade oral e exige cautela quanto à toxicidade do lapachol. Conclui-se que essas espécies têm potencial terapêutico ainda não plenamente demonstrado para uso clínico, sendo necessários estudos clínicos, de padronização e de segurança.",
-   "url": "https://doi.org/10.47820/recima21.v8i1.10379"
-  },
-  {
-   "key": "doi:10.1002/star.70346",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "9ed3b6a46da929e96d117d6af71f567dde739034",
-   "doi": "10.1002/star.70346",
-   "pmid": "",
-   "title": "Hydrophobically Modified Collagen Fiber/Water Chestnut Starch Composite Aerogels: Fabrication and Multifunctional Properties",
-   "journal": "Starke (Weinheim)",
-   "date": "2026-12-24",
-   "authors": "Zhong-Qiang Min, Qi-Feng Chen, Hao-Long Zhang",
-   "abstract": "In this study, secondary collagen fiber‐based composite water chestnut starch aerogels (CFWC) were fabricated from waste leather collagen fibers and water chestnut (WC) starch through alkali treatment, plasticization‐crosslinking, and freeze‐drying processes. Multifunctional CFWC@Si composite aerogels were subsequently obtained via chemical vapor deposition modification using methyltrimethoxysilane (MTMS). The effects of plasticized water chestnut starch content on microstructure and mechanical properties were systematically investigated, hydrophobic modification parameters were optimized, and the chemical structure, thermal stability, hydrophobicity, flame‐retardant and thermal insulation properties, as well as clean adsorption performance were comprehensively characterized. Results demonstrated that 2 wt% plasticized water chestnut starch constructed well‐ordered porous three‐dimensional networks with collagen fibers as the skeleton and starch as lamellar components, endowing CFWC aerogels with excellent flexibility and compressive strength (4.66 MPa). Under optimal modification conditions (80°C, 300 min), CFWC@Si achieved a water contact angle of 136.17°, exhibiting hydrophobicity and favorable water resistance. Successful grafting of MTMS via Si─O─C and Si─O─Si bonds enhanced thermal stability and reduced low‐temperature mass loss. The material demonstrated sensitive self‐extinguishing flame retardancy, effective thermal insulation (2 cm thickness, 36.7°C after 120 min at 85°C), and efficient oil adsorption capacity (14.91 g/g for soybean oil). This work provides novel insights for high‐value utilization of waste leather and agricultural by‐products, as well as the design of multifunctional biomass‐based aerogels.",
-   "url": "https://doi.org/10.1002/star.70346"
   },
   {
    "key": "doi:10.3390/rs0004662460",
@@ -519,6 +578,91 @@
    "url": "https://doi.org/10.3390/horticulturae0004734268"
   },
   {
+   "key": "doi:10.3390/ph0004734437",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "ee68422cac01579b9c7ea6bfee664494c55e9e62",
+   "doi": "10.3390/ph0004734437",
+   "pmid": "",
+   "title": "Pomegranate Peel Essential Oil Attenuates DSS-Induced Enteritis in a Zebrafish Model via the PPARγ/NF-κB Signaling Axis",
+   "journal": "Pharmaceuticals",
+   "date": "2026-12-24",
+   "authors": "Shu-Xian Yang, Meng-Yu Jiang, Yong-Fan Ma, Meng Wang, Yong-Ping Li, Z. Yusupov",
+   "abstract": "Background/Objectives: Pomegranate (Punica granatum L.) peel is an underutilized medicinal biomass rich in potential bioactive constituents. This study provides a comprehensive pharmacological investigation of pomegranate peel essential oil (PPEO), defining its unique chemical profile and elucidating its multi-target protective mechanisms against intestinal inflammation. Methods: PPEO was analyzed via gas chromatography–mass spectrometry (GC–MS), and its protective efficacy was evaluated in a dextran sulfate sodium (DSS)-induced enteritis model using zebrafish (Danio rerio) larvae (wild-type AB, Tg(mpx:GFP), and Tg(LC3:GFP) strains). Network pharmacology predictions, molecular docking, RT-qPCR, ELISA, and pharmacological blockade with the specific PPARγ antagonist GW9662 were further performed to validate the underlying mechanism. Results: GC–MS analysis identified a fatty acid-dominated composition, with palmitic acid (65.95%) and linoleic acid (20.38%) as the primary active constituents. In DSS-induced zebrafish enteritis, PPEO treatment significantly suppressed mucosal neutrophil recruitment, alleviated local oxidative stress, and attenuated aberrant autophagosome accumulation. Integrated computational and experimental validation demonstrated that PPEO exerts its anti-inflammatory effects predominantly via the PPAR signaling pathway. Mechanistically, PPEO markedly upregulated pparγ while suppressing critical pro-inflammatory cascades, including nfkb1, ptgs2a, mapk3, and akt1, at both transcriptional and translational levels, while also reducing IL6 protein expression (despite non-significant changes at the il6 mRNA level). Crucially, pharmacological blockade with GW9662 abolished the protective efficacy of PPEO and triggered a rebound in pro-inflammatory mediator exp…",
+   "url": "https://doi.org/10.3390/ph0004734437"
+  },
+  {
+   "key": "doi:10.17474/artvinofd.1994221",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "1a998aa161495582bf1c077c8f190c088f0bb1bf",
+   "doi": "10.17474/artvinofd.1994221",
+   "pmid": "",
+   "title": "Effect of Drying Method on the Antioxidant Capacity and Bioactive Compound Composition of Wild Pomegranate Peel and Arils from Artvin, Türkiye",
+   "journal": "Artvin Çoruh Üniversitesi Orman Fakültesi Dergisi",
+   "date": "2026-12-24",
+   "authors": "C. Altuntaş, A. Gümrükçüoğlu, Nursen Aksu Kalmuk, K. Ozturk, K. İmamoğlu, Deniz Canbolat Gültekin",
+   "abstract": "In this study, the effect of drying method on the antioxidant capacity and bioactive compound content of the peel and aril fractions of wild pomegranate (Punica granatum L.) growing naturally in the Artvin region of Türkiye was evaluated. Samples obtained by shade-drying, freeze-drying (lyophilisation) and oven-drying at 40 °C were analysed together with fresh (control) samples. Antioxidant capacity was determined by the ferric-reducing power and DPPH assays; ascorbic acid (vitamin C), phenolic compounds and sugar composition (glucose, fructose, sucrose) by high-performance liquid chromatography (HPLC); and carotenoid content spectrophotometrically. Drying was performed in three independent replicates (n = 3), and results are expressed per fresh weight for fresh samples and per dried-sample weight for dried samples. According to the findings, the peel exhibited markedly higher antioxidant capacity than the arils in all treatments. The highest ferric-reducing power was recorded in freeze-dried peel, whereas in the DPPH assay the lowest IC50 values were observed for the oven- and freeze-dried peels. Among the dried peels, ascorbic acid was highest in shade-dried peel, whereas gallic acid, the dominant phenolic compound, was highest in freeze-dried peel; in fresh and freeze-dried arils ascorbic acid was below the lowest calibration level. Glucose and fructose contents varied among the dried groups, with the highest values in shade-dried arils, and the peel was richer in carotenoids than the arils. Overall, in the population studied the peel was the richer fruit part, and no single drying method was optimal for all parameters. For the peel, under the conditions applied, freeze-drying gave the highest reducing power, freeze- and oven-drying similar DPPH activity, shade-dryin…",
+   "url": "https://doi.org/10.17474/artvinofd.1994221"
+  },
+  {
+   "key": "doi:10.31196/huvfd.1985035",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "1000299a88b1fcbdc8ea2d32c26c11c63252e382",
+   "doi": "10.31196/huvfd.1985035",
+   "pmid": "",
+   "title": "Effects of Dietary Pomegranate Peel Powder Supplementation on Carcass Traits, Meat Quality, and White Striping Myopathy in Broilers",
+   "journal": "Harran Üniversitesi Veteriner Fakültesi Dergisi",
+   "date": "2026-12-24",
+   "authors": "G. Güngören, Ü. Şimşek, A. Güngören, M. Çiftçi, M. A. Hameş",
+   "abstract": "This study evaluated the effects of dietary pomegranate peel powder (PPP) on slaughter performance, carcass traits, breast meat quality, chemical composition, and white striping severity in broiler chickens. Male Ross 308 broilers were assigned to four dietary treatments: an unsupplemented basal diet (CONT), the basal diet supplemented with 200 mg/kg vitamin E (Vit E), or with 2 g/kg (PP2) or 3 g/kg (PP3) PPP. On day 49, nine birds per treatment were slaughtered and evaluated. Slaughter weight was lower in the Vit E, PP2, and PP3 groups than in the CONT group (p<0.001). Carcass weight also differed among treatments (p<0.001); CONT birds had higher values than PP2 and PP3 birds, whereas Vit E birds were intermediate. Carcass yield and the proportional yields of breast, thigh, wing, and back + neck were unaffected. Breast meat pH at 24 h post-mortem differed among treatments (p<0.001), with higher values in CONT than in Vit E and PP3, while PP2 was intermediate. Meat color, water-holding capacity, cooking loss, and chemical composition were not affected, although fat content tended to decrease in PP3 birds (p=0.067). White striping severity differed among treatments (p=0.037), and severe cases occurred only in the CONT group. PPP supplementation may therefore reduce severe white striping without impairing carcass yield or most breast meat quality traits. However, the lower slaughter and carcass weights, particularly at 3 g/kg, indicate that its effects on productive performance should also be considered.",
+   "url": "https://doi.org/10.31196/huvfd.1985035"
+  },
+  {
+   "key": "doi:10.47820/recima21.v8i1.10379",
+   "groups": [
+    "pomegranate"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "0c0d1e9ad829f577a878faeb749098dcc760d6b1",
+   "doi": "10.47820/recima21.v8i1.10379",
+   "pmid": "",
+   "title": "EVIDÊNCIAS CIENTÍFICAS SOBRE O POTENCIAL BIOATIVO DE ESPÉCIES VEGETAIS NATIVAS E CULTIVADAS NA AMAZÔNIA E SUAS APLICAÇÕES NA SAÚDE BUCAL",
+   "journal": "RECIMA21 - Revista Científica Multidisciplinar - ISSN 2675-6218",
+   "date": "2026-12-24",
+   "authors": "Kayluan Casaril, José Soares de Sousa, Andréia da Silva Alencar",
+   "abstract": "A fitoterapia tem ganhado espaço na Odontologia como alternativa complementar aos produtos sintéticos, cujo uso prolongado pode provocar irritação da mucosa, alteração do paladar e manchas dentárias. Este estudo teve como objetivo analisar, por meio de revisão narrativa da literatura, os compostos bioativos de quatro espécies vegetais de uso regional, romã (Punica granatum), camu-camu (Myrciaria dubia), crajiru (Fridericia chica, sinônimo Arrabidaea chica) e ipê-roxo (Handroanthus impetiginosus), e os efeitos atribuídos a esses compostos, com ênfase na saúde bucal e na segurança de uso. Foram analisados 18 estudos publicados entre 2007 e 2026, lidos integralmente e organizados por espécie segundo composição bioativa, atividade biológica, efeitos e limitações, além de cinco fontes complementares. Os resultados indicam que fenólicos, taninos e flavonoides se associam às atividades antimicrobiana, antioxidante, anti-inflamatória e cicatrizante. A romã apresenta o respaldo mais direto para a cavidade oral, inclusive com ensaios clínicos sobre bochechos; o crajiru reúne evidências pré-clínicas de ação antimicrobiana e cicatrizante; o camu-camu tem evidência antimicrobiana bucal ainda incipiente, sobretudo in vitro; e o ipê-roxo carece de estudos específicos para a cavidade oral e exige cautela quanto à toxicidade do lapachol. Conclui-se que essas espécies têm potencial terapêutico ainda não plenamente demonstrado para uso clínico, sendo necessários estudos clínicos, de padronização e de segurança.",
+   "url": "https://doi.org/10.47820/recima21.v8i1.10379"
+  },
+  {
+   "key": "doi:10.1002/star.70346",
+   "groups": [
+    "chestnut"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "9ed3b6a46da929e96d117d6af71f567dde739034",
+   "doi": "10.1002/star.70346",
+   "pmid": "",
+   "title": "Hydrophobically Modified Collagen Fiber/Water Chestnut Starch Composite Aerogels: Fabrication and Multifunctional Properties",
+   "journal": "Starke (Weinheim)",
+   "date": "2026-12-24",
+   "authors": "Zhong-Qiang Min, Qi-Feng Chen, Hao-Long Zhang",
+   "abstract": "In this study, secondary collagen fiber‐based composite water chestnut starch aerogels (CFWC) were fabricated from waste leather collagen fibers and water chestnut (WC) starch through alkali treatment, plasticization‐crosslinking, and freeze‐drying processes. Multifunctional CFWC@Si composite aerogels were subsequently obtained via chemical vapor deposition modification using methyltrimethoxysilane (MTMS). The effects of plasticized water chestnut starch content on microstructure and mechanical properties were systematically investigated, hydrophobic modification parameters were optimized, and the chemical structure, thermal stability, hydrophobicity, flame‐retardant and thermal insulation properties, as well as clean adsorption performance were comprehensively characterized. Results demonstrated that 2 wt% plasticized water chestnut starch constructed well‐ordered porous three‐dimensional networks with collagen fibers as the skeleton and starch as lamellar components, endowing CFWC aerogels with excellent flexibility and compressive strength (4.66 MPa). Under optimal modification conditions (80°C, 300 min), CFWC@Si achieved a water contact angle of 136.17°, exhibiting hydrophobicity and favorable water resistance. Successful grafting of MTMS via Si─O─C and Si─O─Si bonds enhanced thermal stability and reduced low‐temperature mass loss. The material demonstrated sensitive self‐extinguishing flame retardancy, effective thermal insulation (2 cm thickness, 36.7°C after 120 min at 85°C), and efficient oil adsorption capacity (14.91 g/g for soybean oil). This work provides novel insights for high‐value utilization of waste leather and agricultural by‐products, as well as the design of multifunctional biomass‐based aerogels.",
+   "url": "https://doi.org/10.1002/star.70346"
+  },
+  {
    "key": "doi:10.9734/jabb/2026/v29i124844",
    "groups": [
     "dus-pvp"
@@ -568,6 +712,23 @@
    "authors": "Aniello Falciano, Eleonora Cavaliere, Simona Cozzolino, P. Di Pierro",
    "abstract": "Ziziphus jujuba powder (ZJP) was incorporated into durum wheat spaghetti at substitution levels of 2.5, 5.0, and 7.5% (w/w), alongside an unenriched control. Cooking quality, instrumental texture, color, extractable phytochemicals, radical-scavenging activity, and in vitro starch digestibility were evaluated. Increasing ZJP incorporation reduced water absorption capacity (1.46–1.29 g/g) and swelling index (2.03–1.86 g/g), while cooking loss increased slightly (7.03–7.28%). Firmness and adhesiveness increased from 11.36 to 14.54 N and from 0.800 to 1.075 N·mm, respectively. ZJP induced concentration-dependent darkening and increased extractable phenolic and flavonoid contents. At 7.5% incorporation, uncooked spaghetti exhibited total phenolic and flavonoid contents of 1.187 mg GAE/g dry weight and 0.098 mg QE/g dry weight, respectively, with ABTS and DPPH inhibition values of 62.36% and 43.94%. These phytochemical and radical-scavenging responses remained detectable after cooking. Total starch decreased from 74.56 to 66.26 g/100 g dry weight, whereas rapidly digestible starch increased from 49.41% to 58.47% of total starch, accompanied by a reduction in slowly digestible starch. Overall, ZJP incorporation enhanced the extractable phytochemical content and radical-scavenging activity of spaghetti, with limited effects on cooking time and cooking loss. The concomitant changes in starch fraction distribution highlight the importance of considering both phytochemical enrichment and starch digestibility when evaluating the nutritional potential of ZJP-enriched spaghetti.",
    "url": "https://doi.org/10.3390/foods0004748179"
+  },
+  {
+   "key": "doi:10.3390/foods0004755255",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "87167118dcccda00cf593cae064a2bc3ef1441f2",
+   "doi": "10.3390/foods0004755255",
+   "pmid": "",
+   "title": "Effect of Residual Oil Content of Xinjiang Walnut Meal on the Quality of Walnut Peptides Prepared by Sequential Enzymatic Hydrolysis",
+   "journal": "Foods",
+   "date": "2026-12-23",
+   "authors": "Kang-Qian Liu, Qiang Xie, Run-Ze Guo, Ling-Zhi Zhong, Xiang Xu, Jia-Ying Huo",
+   "abstract": "In this study, walnut meal samples with residual oil contents ranging from 2% to 20% were used as raw materials, with walnut protein (WP) prepared by alkali extraction–acid precipitation as the control (CK). Walnut peptides were prepared by sequential enzymatic hydrolysis using alkaline, neutral, and acidic proteases to investigate the effects of residual oil content on enzymatic hydrolysis efficiency and product quality. The results showed that as the residual oil content decreased from 20% to 2%, the degree of hydrolysis increased from 20.68% to 28.34%, and the peptide content also increased. The sample with 2% residual oil had the highest peptide yield (77.75%), which was higher than that of the control (65.16%). After enzymatic hydrolysis, the solubility of the walnut protein peptides prepared from walnut meal with 2% and 5% residual oil, respectively (2%-WPP and 5%-WPP) samples was 95.34% and 92.61%, respectively, both higher than that of the control walnut protein peptide prepared by alkali extraction–acid precipitation (CK-WPP)91.50%. The 2,2′-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid) (ABTS) radical cation scavenging rate of 2%-WPP reached 92.14%. The ferric reducing power expressed as absorbance at 700 nm (A700, absorbance units) of 2%-WPP and 5%-WPP was 2.93 and 2.74, respectively, and their in vitro digestibility was 93.85% and 92.39%, respectively, superior to those of the control and high-residual-oil samples. Intrinsic fluorescence, Fourier-transform infrared spectroscopy (FTIR), and gas chromatography–ion mobility spectrometry (GC-IMS) analyses indicated that the protein conformation of the 2–5% residual oil samples was better preserved and that lower levels of lipid oxidation-derived off-flavor compounds were detected. In summary, walnut peptides …",
+   "url": "https://doi.org/10.3390/foods0004755255"
   },
   {
    "key": "doi:10.1155/jamc/8288983",
@@ -621,6 +782,23 @@
    "url": "https://doi.org/10.1155/cjid/3809395"
   },
   {
+   "key": "doi:10.3390/horticulturae0004720831",
+   "groups": [
+    "oak"
+   ],
+   "cat": "genome",
+   "source": "semanticscholar",
+   "id": "65cc2e7a92d3ce310d40d3ea0a232d671fe3c4e5",
+   "doi": "10.3390/horticulturae0004720831",
+   "pmid": "",
+   "title": "The AGPase Gene Family in Quercus rubra: Genome-Wide Characterization and Expression Analysis Under Drought Stress",
+   "journal": "Horticulturae",
+   "date": "2026-12-23",
+   "authors": "Hye-Min Lim, Jong-Kyu Lee",
+   "abstract": "ADP-glucose pyrophosphorylase (AGPase) is central to starch synthesis and contributes to how plants respond to environmental stress. However, the AGPase gene family in Quercus rubra remains poorly characterized. Using genome-wide analysis, we identified five QrAGPase genes encoding three large (AGPL) and two small subunits (AGPS). We then examined these genes in detail, covering their physicochemical features, evolutionary relationships, chromosomal locations, exon–intron organization, motif composition, promoter cis-regulatory elements, predicted subcellular targeting, and putative protein interaction partners. Phylogenetic analysis revealed evolutionary relationships of these genes with AGPases from other plant species, while synteny analysis identified a segmental collinearity relationship between two QrAGPase genes. The promoter regions contained a number of putative cis-regulatory elements linked to stress and hormone signaling, such as ABRE, MYB, MYC, and W-box motifs. Furthermore, quantitative real-time PCR revealed tissue- and treatment-dependent expression patterns under various conditions. Notably, under drought stress, Qurub.02G055800.1 (~21.7- and ~11.0-fold) and Qurub.11G061800.1 (~28.0- and ~13.5-fold) were strongly upregulated in stems and roots, respectively, whereas Qurub.06G236700.1 remained suppressed (<0.1-fold) in both tissues. Upon recovery, Qurub.10G002200.1 was markedly induced in roots (~2.85-fold). This work represents the first systematic survey of AGPase genes in Q. rubra and points to candidate genes potentially associated with drought-induced shifts in carbohydrate metabolism. Collectively, the results offer a genomic basis for exploring QrAGPase diversity and nominate candidate genes participating in the response of Q. rubra to water defic…",
+   "url": "https://doi.org/10.3390/horticulturae0004720831"
+  },
+  {
    "key": "doi:10.3390/rs0004696197",
    "groups": [
     "chestnut"
@@ -653,40 +831,6 @@
    "authors": "S. Mironov",
    "abstract": "Three new feather mite species of the genus Montesauria (Proctophyllodidae: Pterodectinae) are described from passerines in KwaZulu-Natal, South Africa: Montesauria queleae sp. n. from the Red-billed Quelea Quelea quelea (Ploceidae), M. turdoides sp. n. from the Arrow-marked Babbler Turdoides jardineii (Leiothrichidae), and M. kohrsi sp. n. from the Chestnut-vented Warbler Curruca subcaerulea (Sylviidae). The two former species belong to the papillo species group, and the latter is a representative of the cylindrica species group. The finding of M. turdoides sp. n. on the Arrow-marked Babbler represents the first record of the genus Montesauria on a bird host from the family Leiothrichidae. A brief review of faunal studies of the feather mite genus Montesauria in Africa is provided.",
    "url": "https://doi.org/10.24349/nwgo-jye9"
-  },
-  {
-   "key": "doi:10.3390/foods0004755255",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "87167118dcccda00cf593cae064a2bc3ef1441f2",
-   "doi": "10.3390/foods0004755255",
-   "pmid": "",
-   "title": "Effect of Residual Oil Content of Xinjiang Walnut Meal on the Quality of Walnut Peptides Prepared by Sequential Enzymatic Hydrolysis",
-   "journal": "Foods",
-   "date": "2026-12-23",
-   "authors": "Kang-Qian Liu, Qiang Xie, Run-Ze Guo, Ling-Zhi Zhong, Xiang Xu, Jia-Ying Huo",
-   "abstract": "In this study, walnut meal samples with residual oil contents ranging from 2% to 20% were used as raw materials, with walnut protein (WP) prepared by alkali extraction–acid precipitation as the control (CK). Walnut peptides were prepared by sequential enzymatic hydrolysis using alkaline, neutral, and acidic proteases to investigate the effects of residual oil content on enzymatic hydrolysis efficiency and product quality. The results showed that as the residual oil content decreased from 20% to 2%, the degree of hydrolysis increased from 20.68% to 28.34%, and the peptide content also increased. The sample with 2% residual oil had the highest peptide yield (77.75%), which was higher than that of the control (65.16%). After enzymatic hydrolysis, the solubility of the walnut protein peptides prepared from walnut meal with 2% and 5% residual oil, respectively (2%-WPP and 5%-WPP) samples was 95.34% and 92.61%, respectively, both higher than that of the control walnut protein peptide prepared by alkali extraction–acid precipitation (CK-WPP)91.50%. The 2,2′-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid) (ABTS) radical cation scavenging rate of 2%-WPP reached 92.14%. The ferric reducing power expressed as absorbance at 700 nm (A700, absorbance units) of 2%-WPP and 5%-WPP was 2.93 and 2.74, respectively, and their in vitro digestibility was 93.85% and 92.39%, respectively, superior to those of the control and high-residual-oil samples. Intrinsic fluorescence, Fourier-transform infrared spectroscopy (FTIR), and gas chromatography–ion mobility spectrometry (GC-IMS) analyses indicated that the protein conformation of the 2–5% residual oil samples was better preserved and that lower levels of lipid oxidation-derived off-flavor compounds were detected. In summary, walnut peptides …",
-   "url": "https://doi.org/10.3390/foods0004755255"
-  },
-  {
-   "key": "doi:10.3390/horticulturae0004720831",
-   "groups": [
-    "oak"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "65cc2e7a92d3ce310d40d3ea0a232d671fe3c4e5",
-   "doi": "10.3390/horticulturae0004720831",
-   "pmid": "",
-   "title": "The AGPase Gene Family in Quercus rubra: Genome-Wide Characterization and Expression Analysis Under Drought Stress",
-   "journal": "Horticulturae",
-   "date": "2026-12-23",
-   "authors": "Hye-Min Lim, Jong-Kyu Lee",
-   "abstract": "ADP-glucose pyrophosphorylase (AGPase) is central to starch synthesis and contributes to how plants respond to environmental stress. However, the AGPase gene family in Quercus rubra remains poorly characterized. Using genome-wide analysis, we identified five QrAGPase genes encoding three large (AGPL) and two small subunits (AGPS). We then examined these genes in detail, covering their physicochemical features, evolutionary relationships, chromosomal locations, exon–intron organization, motif composition, promoter cis-regulatory elements, predicted subcellular targeting, and putative protein interaction partners. Phylogenetic analysis revealed evolutionary relationships of these genes with AGPases from other plant species, while synteny analysis identified a segmental collinearity relationship between two QrAGPase genes. The promoter regions contained a number of putative cis-regulatory elements linked to stress and hormone signaling, such as ABRE, MYB, MYC, and W-box motifs. Furthermore, quantitative real-time PCR revealed tissue- and treatment-dependent expression patterns under various conditions. Notably, under drought stress, Qurub.02G055800.1 (~21.7- and ~11.0-fold) and Qurub.11G061800.1 (~28.0- and ~13.5-fold) were strongly upregulated in stems and roots, respectively, whereas Qurub.06G236700.1 remained suppressed (<0.1-fold) in both tissues. Upon recovery, Qurub.10G002200.1 was markedly induced in roots (~2.85-fold). This work represents the first systematic survey of AGPase genes in Q. rubra and points to candidate genes potentially associated with drought-induced shifts in carbohydrate metabolism. Collectively, the results offer a genomic basis for exploring QrAGPase diversity and nominate candidate genes participating in the response of Q. rubra to water defic…",
-   "url": "https://doi.org/10.3390/horticulturae0004720831"
   },
   {
    "key": "doi:10.3390/agronomy0004770460",
@@ -791,6 +935,57 @@
    "url": "https://doi.org/10.15237/gida.gd26143"
   },
   {
+   "key": "doi:10.20473/jfiki.v13i32026.468-484",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "89191bf172e8b25a7ad3cb6d541ab0c500c09147",
+   "doi": "10.20473/jfiki.v13i32026.468-484",
+   "pmid": "",
+   "title": "Phytochemical Composition and Skin-Aging-Related Activities of Persimmon (Diospyros kaki) Peel Extracts: A Systematic Review",
+   "journal": "JURNAL FARMASI DAN ILMU KEFARMASIAN INDONESIA",
+   "date": "2026-12-22",
+   "authors": "Fitriyani, N. Rosita, Suciati",
+   "abstract": "Background: Persimmon (Diospyros kaki) peel is a potential source of bioactive compounds with antioxidant and other biological properties. However, evidence of its relevance to skin aging remains scattered. Objective: This systematic review aimed to synthesize evidence on the phytochemical composition, antioxidant, and tyrosinase-inhibitory activities of persimmon peel extracts related to skin aging. Methods: Literature searches were conducted in Scopus, Web of Science, and PubMed from January to August 2026, without publication year restrictions. English-language studies investigating persimmon peel phytochemicals or biological activities were selected based on predefined criteria. All three authors participated in study selection and methodological quality assessment using a study-specific checklist. Eleven studies were included in the qualitative synthesis. Results: The studies reported various phytochemicals, including flavonoids, phenolic acids, tannins, and carotenoids. Antioxidant activity was the most frequently investigated property, evaluated through chemical assays and selected cell-based oxidative stress models. Cellular protective effects were also reported in non-skin-specific models. Additionally, two studies investigated tyrosinase inhibition using enzyme-based assays. However, no studies directly established efficacy in skin aging models or demonstrated effects on related molecular pathways. Conclusion: Persimmon peel contains diverse bioactive compounds and exhibits antioxidant and tyrosinase-inhibitory activities under evaluated experimental conditions. These findings suggest potential relevance to oxidative stress and pigmentation-related processes in skin aging. Nevertheless, its anti-aging potential remains preliminary and requires validation throu…",
+   "url": "https://doi.org/10.20473/jfiki.v13i32026.468-484"
+  },
+  {
+   "key": "doi:10.3390/app0004705589",
+   "groups": [
+    "raspberry"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "4470abbbd3df10f104b881305bad33b272d15cf6",
+   "doi": "10.3390/app0004705589",
+   "pmid": "",
+   "title": "Antibacterial Activity of Tannin-Rich Extracts from Berry-Processing By-Products Against Foodborne Bacteria",
+   "journal": "Applied Sciences",
+   "date": "2026-12-22",
+   "authors": "Agnieszka Hejduk, Lidia Piekarska-Radzik, M. Sójka, R. Klewicki, S. Ścieszka, E. Klewicka",
+   "abstract": "Background: Microbiological contamination of food and the increasing prevalence of antimicrobial resistance have intensified the search for natural alternatives to conventional preservatives. Berry-processing pomace is a rich source of tannins with recognized antimicrobial potential; however, information on the relationship between tannin composition and activity against foodborne pathogens remains limited. Methods and Results: Tannin-rich extracts were isolated from pomace obtained after the processing of raspberry and blackberry (Rubus) as well as strawberry and wild strawberry (Fragaria) fruits using acetone extraction followed by purification with Amberlite XAD 1600 N resin and Size Exclusion Chromatography. The composition of the extracts was characterized by HPLC-DAD-MS QExactive and HPLC-FD. Antibacterial activity against bacterial strains associated with food contamination, belonging to the genera Listeria, Escherichia, Salmonella, and Staphylococcus, was evaluated using the disc diffusion method. Growth inhibition thresholds determined by the disc method (GIDM) were established separately, including for Listeria innocua ATCC 33090, which was also used as a surrogate strain in the biofilm assay. GIDM values represent a disc diffusion-based parameter and are not directly equivalent to conventional MIC values. Eight extracts differing in ellagitannin (10–72 g/100 g) and condensed tannin (4–25 g/100 g) contents were evaluated. All extracts exhibited antibacterial activity, and statistically significant positive correlations between ellagitannin content and inhibition zones were observed for five of the fourteen tested bacterial strains. For most microorganisms, GIDM values ranged from 0.391 to 12.5 mg/mL, with overlapping ranges observed for Gram-positive and Gram-…",
+   "url": "https://doi.org/10.3390/app0004705589"
+  },
+  {
+   "key": "doi:10.33045/fgr.v42.2026.16",
+   "groups": [
+    "raspberry"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "0143d722c1b8be71b83529c4558326e00457f823",
+   "doi": "10.33045/fgr.v42.2026.16",
+   "pmid": "",
+   "title": "HYPERHYDRICITY OF IN VITRO CULTURE: CAUSES AND MITIGATION METHODS",
+   "journal": "Fruit Growing Research",
+   "date": "2026-12-22",
+   "authors": "Elena Andreea Vochin (Dumitrescu), C. Șarpe, M. Coman, F. Stănică",
+   "abstract": "Hyperhydricity (vitrification) is the most common physiological disorder in plant tissue culture. It is marked by translucent, brittle, water-soaked tissues with reduced lignification, abnormal morphology, impaired stomatal function and poor survival during acclimatization. In fruit trees and berry crops, including apple (Malus domestica), blueberry (Vaccinium spp.), raspberry (Rubus idaeus), currant (Ribes spp.) and the genus Prunus, it lowers micropropagation efficiency and limits the supply of high-quality planting material. Recent reports describe it as a stress syndrome involving excess water uptake, oxidative stress, hormonal disequilibrium and altered nutrient metabolism. Prunus species and rootstocks have received particular attention, including plum (P. domestica), peach (P. persica), sweet cherry (P. avium) and rootstocks such as GF-677 (P. amygdalus × P. persica) and ‘Saint Julien’ (P. domestica subsp. insititia). Reports of Prunus and related fruit crops associate hyperhydricity with high cytokinin concentrations, inadequate vessel ventilation, excessive relative humidity and the choice of gelling agent. Direct Prunus evidence is concentrated at sweet cherry (gelrite-induced anatomical and stress-physiological changes), peach (hyperhydricity-responsive transcripts, including a lignin-related gene, basal medium-dependent resistance to vitrification in Romanian cvs.) and one plum rootstock (vitrification varying with medium, cytokinin and iron-chelate combinations); much of the remaining evidence comes from other taxa and is treated here as hypothesis for Prunus. Several control strategies have been described. Optimizing medium composition is the most widely used: lowering cytokinin concentrations, particularly 6-benzyladenine (BA), and adjusting the ammonium-…",
+   "url": "https://doi.org/10.33045/fgr.v42.2026.16"
+  },
+  {
    "key": "doi:10.1016/j.biortech.2026.136527",
    "groups": [
     "nuts-a"
@@ -818,11 +1013,113 @@
    "doi": "10.1002/ps.71579",
    "pmid": "43226078",
    "title": "Analysis of whole-GEnome (AGE) for identification of some Colletotrichum species.",
-   "journal": "",
+   "journal": "Pest Management Science",
    "date": "2026-12-22",
    "authors": "Shi Z, Gan Y, Huang Y, Xu W, Xin T, Gao L, Song J.",
    "abstract": "Background The genus Colletotrichum comprises globally distributed plant pathogens that cause anthracnose in numerous crops, fruits and vegetables, resulting in substantial economic losses. However, effective disease management is hampered by the lack of robust technology for rapid and precise species identification. We employed the Analysis of whole-GEnome (AGE) protocol to address this limitation. Results In this study, a species-specific sequence library was constructed for Colletotrichum based on 254 sequenced genomes representing 79 species. From this library, we selected species-specific sequences for each of 10 economically significant Colletotrichum species causing severe agricultural losses globally. The specificity of these sequences for the target Colletotrichum species was verified by Sanger sequencing and the CRISPR-Cas12a detection system. Subsequently, we employed ITS barcoding and the species-specific sequences assigned to C. fructicola and C. siamense to evaluate these two pathogens in six field samples. Notably, the target Colletotrichum species were detected in walnut leaves with anthracnose via AGE, while we were not able to detect fungal DNA by ITS barcoding. Conclusion AGE provides an identification framework for Colletotrichum species and exhibits considerable potential for practical application. Its implementation will facilitate precise disease surveillance and management, thereby enhancing crop protection and contributing to the resilience of the global food supply chain. © 2026 Society of Chemical Industry.",
    "url": "https://doi.org/10.1002/ps.71579"
+  },
+  {
+   "key": "doi:10.3390/polym0004688530",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "ffd98ff6e08532b7d314cc4c61adbd827b49cf6d",
+   "doi": "10.3390/polym0004688530",
+   "pmid": "",
+   "title": "Damping-Enhanced Functionally Graded Polymer Masonry Units with Architected Honeycomb Core for Seismic Applications",
+   "journal": "Polymers",
+   "date": "2026-12-22",
+   "authors": "Raja Subramani, Ecren Uzun Yaylacı, M. Yaylacı",
+   "abstract": "Conventional masonry materials exhibit limited intrinsic vibration damping capability, leading to crack initiation and structural damage under dynamic and seismic loading. However, developing lightweight materials with simultaneous stiffness retention and energy dissipation remains a major challenge. Therefore, this study investigated a damping-enhanced, step-wise functionally graded multi-material polymer architecture fabricated via fused deposition modeling (FDM) using polylactic acid (PLA), thermoplastic polyurethane (TPU), and walnut wood fiber-reinforced PLA (PLA–WWF) with a hexagonal honeycomb core. Specimens were evaluated at the material/specimen level via compression testing, dynamic mechanical analysis (DMA), impact-based free vibration testing, density and water absorption measurements, and optical microscopy. Relative to the monolithic solid PLA reference, the multi-material graded structure showed an approximately 39% reduction in bulk density, exhibited a compressive modulus close to that of the solid PLA reference under the investigated test conditions, and demonstrated an approximately 47% increase in energy absorption. Impact-based free vibration testing at ambient temperature showed a damping ratio of 3.7 ± 0.3% versus 2.8 ± 0.2% for solid PLA (~32% increase). These improvements are likely associated with viscoelastic damping in the TPU layer, interfacial shear, wood-fiber friction, and honeycomb deformation; however, the present tests do not isolate or quantify individual contributions, and seismic masonry performance remains a prospective application requiring future cyclic and assembly level testing.",
+   "url": "https://doi.org/10.3390/polym0004688530"
+  },
+  {
+   "key": "doi:10.51532/meyve.2060994",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "f3d2845a1fc02256278d95d2785992794fee4f47",
+   "doi": "10.51532/meyve.2060994",
+   "pmid": "",
+   "title": "Bazı Yerli Ceviz (Juglans regia L.) Çeşitlerinin Sicil Kayitlarina Dayali Orijin ve Seleksiyon Tarihçesi ile Pomolojik Karakterizasyonu",
+   "journal": "Meyve bilimi",
+   "date": "2026-12-22",
+   "authors": "Erdal Orman",
+   "abstract": "Bu çalışmada, Türkiye’de modern ceviz yetiştiriciliğinin ve ıslahının temelini oluşturan yerli ceviz (Juglans regia L.) çeşit ve genotiplerinin orijinal kökenleri, Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü ceviz sicil dosyaları ve arşiv belgelerine dayanılarak ilk kez akademik bir kronolojiyle ortaya konmuştur. İncelenen tarihî sicil fişleri; Yalova-1, Yalova-3, Yalova-4, Bilecik, Şebin (Giresun/8) ve Şen-1 gibi stratejik çeşitlerin hangi bölgelerden, hangi üretici bahçelerinden ve hangi ağaç özellikleriyle seçildiğini resmî olarak kanıtlamaktadır. 2024-2025 vejetasyon dönemine ait çok yıllık pomolojik ve fenolojik gözlemler, tescilli çeşitlerin fenotipik performans kararlılığını doğrulamıştır. Elde edilen meyve kalite verileri temel bileşen analizi (PCA) ve heatmap kümeleme analizlerine tabi tutularak çeşitlerin agro-morfolojik varyasyonları ve genetik yakınlıkları modellenmiştir. Çalışma, yerli ceviz genetik kaynaklarımızın izlenebilirliği, tescil geçmişinin belgelenmesi ve modern ıslah programlarında doğru lokasyon/çeşit kombinasyonlarının planlanması açısından stratejik bir kaynak niteliğindedir.",
+   "url": "https://doi.org/10.51532/meyve.2060994"
+  },
+  {
+   "key": "doi:10.15237/gida.gd26050",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "da1ed8d070f33849dcaea02893c947701819d8e1",
+   "doi": "10.15237/gida.gd26050",
+   "pmid": "",
+   "title": "DEVELOPMENT AND CHARACTERIZATION OF HAZELNUT- AND ALMOND MILK-BASED FRUIT BEVERAGES FERMENTED WITH Lactobacillus plantaru",
+   "journal": "Gıda",
+   "date": "2026-12-22",
+   "authors": "A. R. Ergün, Dilara Betül Aydemir, Mihriban Karakuş, Yaren Su Eşsiz",
+   "abstract": "Plant-based fermented beverages have attracted increasing attention in recent years. However, studies on plant-based fermented beverages containing fruit juices remain limited. This study aimed to develop functional plant-based fruit beverages and evaluate their physicochemical, nutritional, antioxidant, sensory, and microbiological properties before and after fermentation with Lactobacillus plantarum. Four formulations were prepared: hazelnut-based beverage (H), fermented hazelnut-based beverage (FH), almond-based beverage (A), and fermented almond-based beverage (FA), all containing apple and pineapple juices. Physicochemical analysis showed that fermentation significantly reduced pH from 4.29 to 3.34 in hazelnut beverages and from 4.26 to 3.52 in almond beverages. In addition, almond-based beverages had higher protein content (1.59%), while fermentation reduced soluble solids, total phenolic content, and vitamin C. Antioxidant activity and inhibition percentage were generally higher in almond-based samples. All formulations showed good sensory acceptability. Microbiological analysis confirmed lactic acid bacteria counts above 10⁸ CFU/mL in fermented beverages, meeting the criteria for functional probiotic beverages.",
+   "url": "https://doi.org/10.15237/gida.gd26050"
+  },
+  {
+   "key": "doi:10.51532/meyve.1984247",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "6414b8492ef725d426eb7e8eb87226310b2d8daf",
+   "doi": "10.51532/meyve.1984247",
+   "pmid": "",
+   "title": "CAT-Net: A Compact CNN-Attention-Transformer Hybrid for Plant Leaf Disease Classification",
+   "journal": "Meyve bilimi",
+   "date": "2026-12-22",
+   "authors": "Ilhami Sel",
+   "abstract": "Fruit leaves are the earliest and most reliable carriers of disease symptoms in the orchard, and their timely inspection is a cornerstone of yield-protection practice for producers of apple, apricot, cherry, fig, grape, loquat, pear, and walnut. Manual scouting, however, is labour-intensive and easily overlooked at scale, which motivates image-based decision-support tools that can operate directly in the field. In this study, a compact deep-learning model called CAT-Net is proposed for the automated classification of fruit leaf diseases from a single-leaf photograph. The model is evaluated on the recently released PlantCity dataset, from which a 32-class benchmark covering the eight fruit species listed above is constructed. Under 5-fold stratified cross-validation on 6028 original leaf images, CAT-Net attains a mean macro-F1 of 96.03 ± 0.56 % and places at the top of the model cohort assessed in this work, although most of the differences between the models do not reach statistical significance once the family-wise error rate is controlled. In addition to its high recognition performance, the model runs in real time on ordinary CPU hardware and occupies only about 20 MB on disk, which makes it suitable for deployment in a smartphone- or edge-based orchard-scouting tool. The proposed framework can therefore support fruit growers and extension agents in detecting leaf diseases at an early stage, before symptoms spread across the orchard and cause measurable yield losses.",
+   "url": "https://doi.org/10.51532/meyve.1984247"
+  },
+  {
+   "key": "doi:10.24181/tarekoder.1803283",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "54693966e233ed43e8ae69491dbc1e169f53adb2",
+   "doi": "10.24181/tarekoder.1803283",
+   "pmid": "",
+   "title": "Analyzing agricultural exports through quality indicators: A Spain–Türkiye comparison",
+   "journal": "Tarım Ekonomisi Dergisi",
+   "date": "2026-12-22",
+   "authors": "Burak Baş",
+   "abstract": "Purpose: This study compares Spain’s and Türkiye’s olive oil, hazelnut, and citrus exports over 1989–2024 in terms of quality level, persistence, and stability. It asks under what conditions the institutional bundle (origin/traceability/standardization, laboratory–accreditation, and cooperative/vertical coordination) converts the price–quality match into a durable quality premium.Design/Methodology/Approach: Three indicators were derived from UN Comtrade data: ln(UV) for quality level, its three-year moving average (MA3) for persistence, and the five-year moving standard deviation (STD5) for stability; MA2/MA5 and STD3/STD7 served as robustness checks. Level changes were assessed on a series deflated by the US CPI-U (2024 = 100), with thresholds of 0.05 log points for level differences and 0.10 and 0.20 for volatility bands.Findings: In hazelnuts, both countries durably raised their real level, but volatility remained in the medium band. In olive oil, volatility fell from the high to the medium band in both countries, and Türkiye narrowed its gap with Spain from 0.572 to 0.134 log points; the 2023–2024 surge reflected a drought-driven supply shock. In citrus, real unit values declined and the gap widened; Spain reached the low volatility band, whereas long-horizon volatility rose in Türkiye.Practical implications: For Türkiye, the priorities are measurement–verification in citrus, premium certification in olive oil, and stock and contract instruments in hazelnuts; for Spain, niche differentiation and contractual buffers against supply shocks.Originality/Value: Reading unit value jointly with persistence and stability indicators shows that a quality premium becomes durable only where level and stability improve together.",
+   "url": "https://doi.org/10.24181/tarekoder.1803283"
+  },
+  {
+   "key": "doi:10.3390/nu0004742361",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "4050677ebba2e6fbcf883c064e601baf1ffef843",
+   "doi": "10.3390/nu0004742361",
+   "pmid": "",
+   "title": "Short-Term Nut Supplementation Is Associated with Shifts in Gut Metabolic Signals in Patients with Inflammatory Bowel Disease",
+   "journal": "Nutrients",
+   "date": "2026-12-22",
+   "authors": "A. Ben-Dov, T. Braun, N. Levhar, G. Efroni, R. Hadar, David Jessula Levi",
+   "abstract": "Background/Objectives: Despite biologic-induced remission in Crohn’s disease (CD), disruptions persist in diet, epithelium, microbiome, and gut metabolism. Dietary strategies that shift gut signals during remission remain poorly defined. Nuts contain fiber, unsaturated fats, and polyphenols. We examined whether gut signals shift toward a control-like profile during short-term nut supplementation. Methods: In this prospective, single-arm proof-of-concept study, 60 participants (21 controls; 39 inflammatory bowel disease (IBD) patients in remission: 19 CD and 20 ulcerative colitis (UC)) consumed 30 g/day of mixed nuts (almonds, walnuts, pecans) for 10 days following a 3-day washout. Fecal samples underwent 16S microbiome profiling (Days −3, 0, 5, 10) and untargeted metabolomics (Days 0, 5, 10). We defined control-associated metabolic signals, tracked them during the intervention, and compared them with two independent IBD cohorts. Results: Baseline microbial and metabolite profiles differed between IBD and controls. Microbial changes were modest; Eubacterium_J plexicaudatum and Roseburia hominis, lower in IBD at baseline, increased. Metabolomic changes were more substantial, with the IBD metabolome shifting toward a control-like profile, directionally consistent with two independent cohorts (Fisher’s p < 0.001). A metabolic health index generated from metabolites that differed between IBD and controls at baseline increased by Day 10 in UC (p = 0.005) and more modestly in CD (p = 0.045). Nut-derived fatty acids increased across groups, while IBD-related metabolites decreased. Phosphorylated sugars (ribose-phosphate, galactose-1-phosphate, fructose-6-phosphate), previously shown in vitro and ex vivo to support epithelial function, increased. Conclusions: Short-term nut supp…",
+   "url": "https://doi.org/10.3390/nu0004742361"
   },
   {
    "key": "doi:10.24419/lhi.2304-083.2026.4.03",
@@ -978,159 +1275,6 @@
    "url": "https://doi.org/10.16984/saufenbilder.1967377"
   },
   {
-   "key": "doi:10.20473/jfiki.v13i32026.468-484",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "89191bf172e8b25a7ad3cb6d541ab0c500c09147",
-   "doi": "10.20473/jfiki.v13i32026.468-484",
-   "pmid": "",
-   "title": "Phytochemical Composition and Skin-Aging-Related Activities of Persimmon (Diospyros kaki) Peel Extracts: A Systematic Review",
-   "journal": "JURNAL FARMASI DAN ILMU KEFARMASIAN INDONESIA",
-   "date": "2026-12-22",
-   "authors": "Fitriyani, N. Rosita, Suciati",
-   "abstract": "Background: Persimmon (Diospyros kaki) peel is a potential source of bioactive compounds with antioxidant and other biological properties. However, evidence of its relevance to skin aging remains scattered. Objective: This systematic review aimed to synthesize evidence on the phytochemical composition, antioxidant, and tyrosinase-inhibitory activities of persimmon peel extracts related to skin aging. Methods: Literature searches were conducted in Scopus, Web of Science, and PubMed from January to August 2026, without publication year restrictions. English-language studies investigating persimmon peel phytochemicals or biological activities were selected based on predefined criteria. All three authors participated in study selection and methodological quality assessment using a study-specific checklist. Eleven studies were included in the qualitative synthesis. Results: The studies reported various phytochemicals, including flavonoids, phenolic acids, tannins, and carotenoids. Antioxidant activity was the most frequently investigated property, evaluated through chemical assays and selected cell-based oxidative stress models. Cellular protective effects were also reported in non-skin-specific models. Additionally, two studies investigated tyrosinase inhibition using enzyme-based assays. However, no studies directly established efficacy in skin aging models or demonstrated effects on related molecular pathways. Conclusion: Persimmon peel contains diverse bioactive compounds and exhibits antioxidant and tyrosinase-inhibitory activities under evaluated experimental conditions. These findings suggest potential relevance to oxidative stress and pigmentation-related processes in skin aging. Nevertheless, its anti-aging potential remains preliminary and requires validation throu…",
-   "url": "https://doi.org/10.20473/jfiki.v13i32026.468-484"
-  },
-  {
-   "key": "doi:10.3390/app0004705589",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "4470abbbd3df10f104b881305bad33b272d15cf6",
-   "doi": "10.3390/app0004705589",
-   "pmid": "",
-   "title": "Antibacterial Activity of Tannin-Rich Extracts from Berry-Processing By-Products Against Foodborne Bacteria",
-   "journal": "Applied Sciences",
-   "date": "2026-12-22",
-   "authors": "Agnieszka Hejduk, Lidia Piekarska-Radzik, M. Sójka, R. Klewicki, S. Ścieszka, E. Klewicka",
-   "abstract": "Background: Microbiological contamination of food and the increasing prevalence of antimicrobial resistance have intensified the search for natural alternatives to conventional preservatives. Berry-processing pomace is a rich source of tannins with recognized antimicrobial potential; however, information on the relationship between tannin composition and activity against foodborne pathogens remains limited. Methods and Results: Tannin-rich extracts were isolated from pomace obtained after the processing of raspberry and blackberry (Rubus) as well as strawberry and wild strawberry (Fragaria) fruits using acetone extraction followed by purification with Amberlite XAD 1600 N resin and Size Exclusion Chromatography. The composition of the extracts was characterized by HPLC-DAD-MS QExactive and HPLC-FD. Antibacterial activity against bacterial strains associated with food contamination, belonging to the genera Listeria, Escherichia, Salmonella, and Staphylococcus, was evaluated using the disc diffusion method. Growth inhibition thresholds determined by the disc method (GIDM) were established separately, including for Listeria innocua ATCC 33090, which was also used as a surrogate strain in the biofilm assay. GIDM values represent a disc diffusion-based parameter and are not directly equivalent to conventional MIC values. Eight extracts differing in ellagitannin (10–72 g/100 g) and condensed tannin (4–25 g/100 g) contents were evaluated. All extracts exhibited antibacterial activity, and statistically significant positive correlations between ellagitannin content and inhibition zones were observed for five of the fourteen tested bacterial strains. For most microorganisms, GIDM values ranged from 0.391 to 12.5 mg/mL, with overlapping ranges observed for Gram-positive and Gram-…",
-   "url": "https://doi.org/10.3390/app0004705589"
-  },
-  {
-   "key": "doi:10.33045/fgr.v42.2026.16",
-   "groups": [
-    "raspberry"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "0143d722c1b8be71b83529c4558326e00457f823",
-   "doi": "10.33045/fgr.v42.2026.16",
-   "pmid": "",
-   "title": "HYPERHYDRICITY OF IN VITRO CULTURE: CAUSES AND MITIGATION METHODS",
-   "journal": "Fruit Growing Research",
-   "date": "2026-12-22",
-   "authors": "Elena Andreea Vochin (Dumitrescu), C. Șarpe, M. Coman, F. Stănică",
-   "abstract": "Hyperhydricity (vitrification) is the most common physiological disorder in plant tissue culture. It is marked by translucent, brittle, water-soaked tissues with reduced lignification, abnormal morphology, impaired stomatal function and poor survival during acclimatization. In fruit trees and berry crops, including apple (Malus domestica), blueberry (Vaccinium spp.), raspberry (Rubus idaeus), currant (Ribes spp.) and the genus Prunus, it lowers micropropagation efficiency and limits the supply of high-quality planting material. Recent reports describe it as a stress syndrome involving excess water uptake, oxidative stress, hormonal disequilibrium and altered nutrient metabolism. Prunus species and rootstocks have received particular attention, including plum (P. domestica), peach (P. persica), sweet cherry (P. avium) and rootstocks such as GF-677 (P. amygdalus × P. persica) and ‘Saint Julien’ (P. domestica subsp. insititia). Reports of Prunus and related fruit crops associate hyperhydricity with high cytokinin concentrations, inadequate vessel ventilation, excessive relative humidity and the choice of gelling agent. Direct Prunus evidence is concentrated at sweet cherry (gelrite-induced anatomical and stress-physiological changes), peach (hyperhydricity-responsive transcripts, including a lignin-related gene, basal medium-dependent resistance to vitrification in Romanian cvs.) and one plum rootstock (vitrification varying with medium, cytokinin and iron-chelate combinations); much of the remaining evidence comes from other taxa and is treated here as hypothesis for Prunus. Several control strategies have been described. Optimizing medium composition is the most widely used: lowering cytokinin concentrations, particularly 6-benzyladenine (BA), and adjusting the ammonium-…",
-   "url": "https://doi.org/10.33045/fgr.v42.2026.16"
-  },
-  {
-   "key": "doi:10.3390/polym0004688530",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "ffd98ff6e08532b7d314cc4c61adbd827b49cf6d",
-   "doi": "10.3390/polym0004688530",
-   "pmid": "",
-   "title": "Damping-Enhanced Functionally Graded Polymer Masonry Units with Architected Honeycomb Core for Seismic Applications",
-   "journal": "Polymers",
-   "date": "2026-12-22",
-   "authors": "Raja Subramani, Ecren Uzun Yaylacı, M. Yaylacı",
-   "abstract": "Conventional masonry materials exhibit limited intrinsic vibration damping capability, leading to crack initiation and structural damage under dynamic and seismic loading. However, developing lightweight materials with simultaneous stiffness retention and energy dissipation remains a major challenge. Therefore, this study investigated a damping-enhanced, step-wise functionally graded multi-material polymer architecture fabricated via fused deposition modeling (FDM) using polylactic acid (PLA), thermoplastic polyurethane (TPU), and walnut wood fiber-reinforced PLA (PLA–WWF) with a hexagonal honeycomb core. Specimens were evaluated at the material/specimen level via compression testing, dynamic mechanical analysis (DMA), impact-based free vibration testing, density and water absorption measurements, and optical microscopy. Relative to the monolithic solid PLA reference, the multi-material graded structure showed an approximately 39% reduction in bulk density, exhibited a compressive modulus close to that of the solid PLA reference under the investigated test conditions, and demonstrated an approximately 47% increase in energy absorption. Impact-based free vibration testing at ambient temperature showed a damping ratio of 3.7 ± 0.3% versus 2.8 ± 0.2% for solid PLA (~32% increase). These improvements are likely associated with viscoelastic damping in the TPU layer, interfacial shear, wood-fiber friction, and honeycomb deformation; however, the present tests do not isolate or quantify individual contributions, and seismic masonry performance remains a prospective application requiring future cyclic and assembly level testing.",
-   "url": "https://doi.org/10.3390/polym0004688530"
-  },
-  {
-   "key": "doi:10.51532/meyve.2060994",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "f3d2845a1fc02256278d95d2785992794fee4f47",
-   "doi": "10.51532/meyve.2060994",
-   "pmid": "",
-   "title": "Bazı Yerli Ceviz (Juglans regia L.) Çeşitlerinin Sicil Kayitlarina Dayali Orijin ve Seleksiyon Tarihçesi ile Pomolojik Karakterizasyonu",
-   "journal": "Meyve bilimi",
-   "date": "2026-12-22",
-   "authors": "Erdal Orman",
-   "abstract": "Bu çalışmada, Türkiye’de modern ceviz yetiştiriciliğinin ve ıslahının temelini oluşturan yerli ceviz (Juglans regia L.) çeşit ve genotiplerinin orijinal kökenleri, Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü ceviz sicil dosyaları ve arşiv belgelerine dayanılarak ilk kez akademik bir kronolojiyle ortaya konmuştur. İncelenen tarihî sicil fişleri; Yalova-1, Yalova-3, Yalova-4, Bilecik, Şebin (Giresun/8) ve Şen-1 gibi stratejik çeşitlerin hangi bölgelerden, hangi üretici bahçelerinden ve hangi ağaç özellikleriyle seçildiğini resmî olarak kanıtlamaktadır. 2024-2025 vejetasyon dönemine ait çok yıllık pomolojik ve fenolojik gözlemler, tescilli çeşitlerin fenotipik performans kararlılığını doğrulamıştır. Elde edilen meyve kalite verileri temel bileşen analizi (PCA) ve heatmap kümeleme analizlerine tabi tutularak çeşitlerin agro-morfolojik varyasyonları ve genetik yakınlıkları modellenmiştir. Çalışma, yerli ceviz genetik kaynaklarımızın izlenebilirliği, tescil geçmişinin belgelenmesi ve modern ıslah programlarında doğru lokasyon/çeşit kombinasyonlarının planlanması açısından stratejik bir kaynak niteliğindedir.",
-   "url": "https://doi.org/10.51532/meyve.2060994"
-  },
-  {
-   "key": "doi:10.15237/gida.gd26050",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "da1ed8d070f33849dcaea02893c947701819d8e1",
-   "doi": "10.15237/gida.gd26050",
-   "pmid": "",
-   "title": "DEVELOPMENT AND CHARACTERIZATION OF HAZELNUT- AND ALMOND MILK-BASED FRUIT BEVERAGES FERMENTED WITH Lactobacillus plantaru",
-   "journal": "Gıda",
-   "date": "2026-12-22",
-   "authors": "A. R. Ergün, Dilara Betül Aydemir, Mihriban Karakuş, Yaren Su Eşsiz",
-   "abstract": "Plant-based fermented beverages have attracted increasing attention in recent years. However, studies on plant-based fermented beverages containing fruit juices remain limited. This study aimed to develop functional plant-based fruit beverages and evaluate their physicochemical, nutritional, antioxidant, sensory, and microbiological properties before and after fermentation with Lactobacillus plantarum. Four formulations were prepared: hazelnut-based beverage (H), fermented hazelnut-based beverage (FH), almond-based beverage (A), and fermented almond-based beverage (FA), all containing apple and pineapple juices. Physicochemical analysis showed that fermentation significantly reduced pH from 4.29 to 3.34 in hazelnut beverages and from 4.26 to 3.52 in almond beverages. In addition, almond-based beverages had higher protein content (1.59%), while fermentation reduced soluble solids, total phenolic content, and vitamin C. Antioxidant activity and inhibition percentage were generally higher in almond-based samples. All formulations showed good sensory acceptability. Microbiological analysis confirmed lactic acid bacteria counts above 10⁸ CFU/mL in fermented beverages, meeting the criteria for functional probiotic beverages.",
-   "url": "https://doi.org/10.15237/gida.gd26050"
-  },
-  {
-   "key": "doi:10.51532/meyve.1984247",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "6414b8492ef725d426eb7e8eb87226310b2d8daf",
-   "doi": "10.51532/meyve.1984247",
-   "pmid": "",
-   "title": "CAT-Net: A Compact CNN-Attention-Transformer Hybrid for Plant Leaf Disease Classification",
-   "journal": "Meyve bilimi",
-   "date": "2026-12-22",
-   "authors": "Ilhami Sel",
-   "abstract": "Fruit leaves are the earliest and most reliable carriers of disease symptoms in the orchard, and their timely inspection is a cornerstone of yield-protection practice for producers of apple, apricot, cherry, fig, grape, loquat, pear, and walnut. Manual scouting, however, is labour-intensive and easily overlooked at scale, which motivates image-based decision-support tools that can operate directly in the field. In this study, a compact deep-learning model called CAT-Net is proposed for the automated classification of fruit leaf diseases from a single-leaf photograph. The model is evaluated on the recently released PlantCity dataset, from which a 32-class benchmark covering the eight fruit species listed above is constructed. Under 5-fold stratified cross-validation on 6028 original leaf images, CAT-Net attains a mean macro-F1 of 96.03 ± 0.56 % and places at the top of the model cohort assessed in this work, although most of the differences between the models do not reach statistical significance once the family-wise error rate is controlled. In addition to its high recognition performance, the model runs in real time on ordinary CPU hardware and occupies only about 20 MB on disk, which makes it suitable for deployment in a smartphone- or edge-based orchard-scouting tool. The proposed framework can therefore support fruit growers and extension agents in detecting leaf diseases at an early stage, before symptoms spread across the orchard and cause measurable yield losses.",
-   "url": "https://doi.org/10.51532/meyve.1984247"
-  },
-  {
-   "key": "doi:10.24181/tarekoder.1803283",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "54693966e233ed43e8ae69491dbc1e169f53adb2",
-   "doi": "10.24181/tarekoder.1803283",
-   "pmid": "",
-   "title": "Analyzing agricultural exports through quality indicators: A Spain–Türkiye comparison",
-   "journal": "Tarım Ekonomisi Dergisi",
-   "date": "2026-12-22",
-   "authors": "Burak Baş",
-   "abstract": "Purpose: This study compares Spain’s and Türkiye’s olive oil, hazelnut, and citrus exports over 1989–2024 in terms of quality level, persistence, and stability. It asks under what conditions the institutional bundle (origin/traceability/standardization, laboratory–accreditation, and cooperative/vertical coordination) converts the price–quality match into a durable quality premium.Design/Methodology/Approach: Three indicators were derived from UN Comtrade data: ln(UV) for quality level, its three-year moving average (MA3) for persistence, and the five-year moving standard deviation (STD5) for stability; MA2/MA5 and STD3/STD7 served as robustness checks. Level changes were assessed on a series deflated by the US CPI-U (2024 = 100), with thresholds of 0.05 log points for level differences and 0.10 and 0.20 for volatility bands.Findings: In hazelnuts, both countries durably raised their real level, but volatility remained in the medium band. In olive oil, volatility fell from the high to the medium band in both countries, and Türkiye narrowed its gap with Spain from 0.572 to 0.134 log points; the 2023–2024 surge reflected a drought-driven supply shock. In citrus, real unit values declined and the gap widened; Spain reached the low volatility band, whereas long-horizon volatility rose in Türkiye.Practical implications: For Türkiye, the priorities are measurement–verification in citrus, premium certification in olive oil, and stock and contract instruments in hazelnuts; for Spain, niche differentiation and contractual buffers against supply shocks.Originality/Value: Reading unit value jointly with persistence and stability indicators shows that a quality premium becomes durable only where level and stability improve together.",
-   "url": "https://doi.org/10.24181/tarekoder.1803283"
-  },
-  {
-   "key": "doi:10.3390/nu0004742361",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "4050677ebba2e6fbcf883c064e601baf1ffef843",
-   "doi": "10.3390/nu0004742361",
-   "pmid": "",
-   "title": "Short-Term Nut Supplementation Is Associated with Shifts in Gut Metabolic Signals in Patients with Inflammatory Bowel Disease",
-   "journal": "Nutrients",
-   "date": "2026-12-22",
-   "authors": "A. Ben-Dov, T. Braun, N. Levhar, G. Efroni, R. Hadar, David Jessula Levi",
-   "abstract": "Background/Objectives: Despite biologic-induced remission in Crohn’s disease (CD), disruptions persist in diet, epithelium, microbiome, and gut metabolism. Dietary strategies that shift gut signals during remission remain poorly defined. Nuts contain fiber, unsaturated fats, and polyphenols. We examined whether gut signals shift toward a control-like profile during short-term nut supplementation. Methods: In this prospective, single-arm proof-of-concept study, 60 participants (21 controls; 39 inflammatory bowel disease (IBD) patients in remission: 19 CD and 20 ulcerative colitis (UC)) consumed 30 g/day of mixed nuts (almonds, walnuts, pecans) for 10 days following a 3-day washout. Fecal samples underwent 16S microbiome profiling (Days −3, 0, 5, 10) and untargeted metabolomics (Days 0, 5, 10). We defined control-associated metabolic signals, tracked them during the intervention, and compared them with two independent IBD cohorts. Results: Baseline microbial and metabolite profiles differed between IBD and controls. Microbial changes were modest; Eubacterium_J plexicaudatum and Roseburia hominis, lower in IBD at baseline, increased. Metabolomic changes were more substantial, with the IBD metabolome shifting toward a control-like profile, directionally consistent with two independent cohorts (Fisher’s p < 0.001). A metabolic health index generated from metabolites that differed between IBD and controls at baseline increased by Day 10 in UC (p = 0.005) and more modestly in CD (p = 0.045). Nut-derived fatty acids increased across groups, while IBD-related metabolites decreased. Phosphorylated sugars (ribose-phosphate, galactose-1-phosphate, fructose-6-phosphate), previously shown in vitro and ex vivo to support epithelial function, increased. Conclusions: Short-term nut supp…",
-   "url": "https://doi.org/10.3390/nu0004742361"
-  },
-  {
    "key": "doi:10.21203/rs.3.rs-11809617/v1",
    "groups": [
     "chestnut"
@@ -1199,6 +1343,23 @@
    "url": "https://doi.org/10.25258/ijddt.16.84s.43"
   },
   {
+   "key": "doi:10.51699/cajmns.v8i1.3536",
+   "groups": [
+    "persimmon"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "f3308eb5867aa0c0092726109c0f2d995e24731a",
+   "doi": "10.51699/cajmns.v8i1.3536",
+   "pmid": "",
+   "title": "A Study of Methods for Preserving the Nutritional and Biochemically Determinable Components of Persimmon Diospyros kaki",
+   "journal": "Central Asian Journal of Medical and Natural Science",
+   "date": "2026-12-21",
+   "authors": "Jetkerbaeva Jansaya Aristanbek qizi",
+   "abstract": "The nutritional significance of persimmon fruit Diospyros kaki L. is attributable to its high content of a complex of biologically active compounds, including polyphenolic antioxidants, provitamin A, vitamin C and soluble dietary fiber. At the same time, the intensification of metabolic and enzymatic oxidative reactions after harvest leads to accelerated degradation of labile micronutrients, which sharply shortens the storage life of the fruit and reduces its nutritional value. At the postharvest storage stage, fresh fruit is placed in refrigerated chambers with active ventilation, where maintaining the temperature within 0 to +1 °C ensures a storage life of 2–3 months. For longer preservation, low-temperature freezing followed by gentle thawing in water is employed. In addition, low-temperature treatment or holding the fruit in warm water is used as a technological method of deastringency, converting soluble tannins into an insoluble form.",
+   "url": "https://doi.org/10.51699/cajmns.v8i1.3536"
+  },
+  {
    "key": "doi:10.1080/19490976.2026.2779946",
    "groups": [
     "nuts-a"
@@ -1209,7 +1370,7 @@
    "doi": "10.1080/19490976.2026.2779946",
    "pmid": "43221860",
    "title": "Mediterranean diets shift gastrointestinal tryptophan metabolism toward the serotonin pathway with responses linked to gut microbiome composition; insights from the DIRECT-PLUS trial.",
-   "journal": "",
+   "journal": "Gut microbes",
    "date": "2026-12-21",
    "authors": "Kamer O, Rinott E, Dong D, Yaskolka Meir A, Tsaban G, Kaplan A, Zelicha H, Wang Z, Blüher M, Stumvoll M, Ceglarek U, Isermann B, Tuohy K, Hu FB, J Stampfer M, Youngster I, Wang DD, Shai I.",
    "abstract": "Aromatic-amino-acids (AAAs) undergo diverse catabolism shaped by host and microbiome, influencing metabolic state. Tryptophan metabolism through the kynurenine, serotonin, and indole pathways generates metabolites with opposing metabolic effects. However, the long-term influence of dietary interventions on fecal AAAs and their derived metabolites and their interactions with the gut microbiome and cardiometabolic outcomes remains unclear. In the 18-month DIRECT-PLUS randomized controlled trial, 294 participants with abdominal obesity/dyslipidemia were randomized to healthy dietary guidelines, a Mediterranean diet (MED), or a green-Mediterranean diet (Green-MED). We analyzed the three AAAs and 50 derived metabolites using liquid chromatography-mass-spectrometry, characterized the gut microbiome by shotgun metagenomics, and assessed clinical outcomes with magnetic-resonance-imaging (MRI), serum biomarkers, and body adiposity at baseline, 6, and 18 months. At baseline, overall microbial composition was associated with 32 metabolites (cross-validated Spearman correlations > 0.3). The three AAAs correlated with intrahepatic fat, CRP, and triglycerides (q < 0.05). Within tryptophan metabolism, kynurenine was associated with less favorable metabolic profile, whereas catabolism towards the serotonin pathway related to a more favorable profile. Both MED interventions shifted tryptophan metabolism toward the serotonin pathway, and exploratory mediation analyses supported their potential mediating role in BMI improvement. These shifts were also reflected among participants reporting, for example, increased fiber and walnut intake or frequent Mankai consumption at 6 months. Multiple uncharacterized Bacillota species genome bins (SGBs) were negatively associated with AAAs and metabol…",
@@ -1226,11 +1387,28 @@
    "doi": "10.1371/journal.pone.0363038",
    "pmid": "43222323",
    "title": "Effects of UV-C radiation and methyl jasmonate on paclitaxel production in cell suspension culture of Taxus baccata L. and Corylus avellana L.",
-   "journal": "",
+   "journal": "PLoS ONE",
    "date": "2026-12-21",
    "authors": "Khanjaripour Z, Moieni A, Aliakbarzadeh G.",
    "abstract": "Paclitaxel, under the trade name Taxol, is an anticancer medication of natural origin. In this study, the effects of two elicitors, including methyl jasmonate (MeJA) (0, 50, 75, and 100 µM) and radiation with ultraviolet C (UV-C) (0, 5, 10, 20, and 30 min), have been studied in cell suspension culture of T. baccata and hazel trees. The amount of paclitaxel biosynthesized in cells (μg g-1 Dry weight, DW) and also the amount of paclitaxel secreted into the medium were measured. In hazel, the amount of paclitaxel in untreated cells (control) was 15.1 µg g-1 DW, while the highest amount of paclitaxel (496.25 µg g-1 DW) was obtained in the cells treated with a combination of 20 min of radiation with UV-C and 50 µM of MeJA, which was 32.86-fold that of the control. The amount of secreted paclitaxel in the culture medium for this treatment was 3.73 µg L-1, representing a 1.79-fold increase compared with the control. In hazel, the highest amount of paclitaxel secreted into the culture medium (4.33 µg L-1) was achieved by treating cells with 75 µM MeJA, resulting in a 2.08-fold increase compared to the control (2.08 µg L-1). This treatment also resulted in 25.20 µg g-1 DW of intracellular paclitaxel. In the T. baccata tree, the amount of intracellular paclitaxel in the control was 75.5 µg g-1 DW, while the highest level of paclitaxel (1376.65 µg g-1 DW) was obtained in the cells treated with a combination of 10 min radiation with UV-C and 50 µM MeJA, which was 18.23-fold higher than that of the control. In addition, the amount of paclitaxel secreted into culture medium under this treatment was 45.02 µg L-1, which was lower than the level observed in the control. In T. baccata, the highest amount of paclitaxel secreted into culture medium (511.22 µg L-1) was achieved by treating …",
    "url": "https://doi.org/10.1371/journal.pone.0363038"
+  },
+  {
+   "key": "doi:10.1079/dmpp.2026.0918",
+   "groups": [
+    "nuts-a"
+   ],
+   "cat": "fruit",
+   "source": "semanticscholar",
+   "id": "d32318867653c8f008b8b114af21cb35ceba9a0c",
+   "doi": "10.1079/dmpp.2026.0918",
+   "pmid": "",
+   "title": "Coptodisca lucifluella (Clemens). [Distribution map].",
+   "journal": "Distribution maps of plant pests",
+   "date": "2026-12-21",
+   "authors": "Cabi, Eppo",
+   "abstract": "A new distribution map is provided for Coptodisca lucifluella (Clemens). Lepidoptera: Heliozelidae. Hosts: pecan (Carya illinoinensis), walnut (Juglans regia), Pterocarya fraxinifolia.",
+   "url": "https://doi.org/10.1079/dmpp.2026.0918"
   },
   {
    "key": "doi:10.21203/rs.3.rs-11204915/v1",
@@ -1352,40 +1530,6 @@
    "url": "https://doi.org/10.3390/foods15244628"
   },
   {
-   "key": "doi:10.51699/cajmns.v8i1.3536",
-   "groups": [
-    "persimmon"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "f3308eb5867aa0c0092726109c0f2d995e24731a",
-   "doi": "10.51699/cajmns.v8i1.3536",
-   "pmid": "",
-   "title": "A Study of Methods for Preserving the Nutritional and Biochemically Determinable Components of Persimmon Diospyros kaki",
-   "journal": "Central Asian Journal of Medical and Natural Science",
-   "date": "2026-12-21",
-   "authors": "Jetkerbaeva Jansaya Aristanbek qizi",
-   "abstract": "The nutritional significance of persimmon fruit Diospyros kaki L. is attributable to its high content of a complex of biologically active compounds, including polyphenolic antioxidants, provitamin A, vitamin C and soluble dietary fiber. At the same time, the intensification of metabolic and enzymatic oxidative reactions after harvest leads to accelerated degradation of labile micronutrients, which sharply shortens the storage life of the fruit and reduces its nutritional value. At the postharvest storage stage, fresh fruit is placed in refrigerated chambers with active ventilation, where maintaining the temperature within 0 to +1 °C ensures a storage life of 2–3 months. For longer preservation, low-temperature freezing followed by gentle thawing in water is employed. In addition, low-temperature treatment or holding the fruit in warm water is used as a technological method of deastringency, converting soluble tannins into an insoluble form.",
-   "url": "https://doi.org/10.51699/cajmns.v8i1.3536"
-  },
-  {
-   "key": "doi:10.1079/dmpp.2026.0918",
-   "groups": [
-    "nuts-a"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "d32318867653c8f008b8b114af21cb35ceba9a0c",
-   "doi": "10.1079/dmpp.2026.0918",
-   "pmid": "",
-   "title": "Coptodisca lucifluella (Clemens). [Distribution map].",
-   "journal": "Distribution maps of plant pests",
-   "date": "2026-12-21",
-   "authors": "Cabi, Eppo",
-   "abstract": "A new distribution map is provided for Coptodisca lucifluella (Clemens). Lepidoptera: Heliozelidae. Hosts: pecan (Carya illinoinensis), walnut (Juglans regia), Pterocarya fraxinifolia.",
-   "url": "https://doi.org/10.1079/dmpp.2026.0918"
-  },
-  {
    "key": "doi:10.3390/membranes16120444",
    "groups": [
     "jujube"
@@ -1396,7 +1540,7 @@
    "doi": "10.3390/membranes16120444",
    "pmid": "43239001",
    "title": "Genome-Wide Identification of the ATP-Binding Cassette (ABC) Protein Superfamily in Jujube (&lt;i&gt;Ziziphus jujuba&lt;/i&gt; Mill.) and Its Expression Profiles During Fruit Development.",
-   "journal": "Membranes",
+   "journal": "",
    "date": "2026-12-20",
    "authors": "Dong Y, Jing M, Liu S, Wang C, Bo W, Pang X, Zhu X.",
    "abstract": "ATP-binding cassette (ABC) proteins constitute a large and functionally diverse superfamily in plants, including membrane transporters involved in the movement of hormones, metabolites, and other compounds. However, the ABC protein superfamily in jujube ( Ziziphus jujuba Mill.) remains insufficiently characterized. In this study, 140 candidate ZjABC gene loci were identified from the jujube genome, of which 130 were included in subsequent analyses and classified into eight subfamilies, with ABCG, ABCB, and ABCC representing the three largest groups. Structural analyses revealed conserved core ABC motifs and domains together with clear subfamily-associated variation in transmembrane architecture, motif composition, and gene structure. The ZjABC genes were unevenly distributed across all 12 chromosomes, and promoter analysis identified 20 functional categories of cis-acting regulatory elements, indicating substantial regulatory diversity among family members. Dispersed and tandem duplicates accounted for 80% of the analyzed members. Transcriptome analysis across five stages of fruit development yielded expression profiles for 61 ZjABC genes and revealed distinct temporal expression patterns. ZjABCG5 showed pronounced expression during the early developmental stage, whereas three ABCC members, ZjABCC6 , ZjABCC20 , and ZjABCC10 , exhibited relatively high expression during the later stages of fruit development. Their contrasting expression patterns were accompanied by opposite associations with saccharide and alcohol metabolites. These findings provide a systematic characterization of the ZjABC superfamily and identify candidate genes for further investigation of transport-related processes during jujube fruit development and ripening.",
@@ -3664,108 +3808,6 @@
    "authors": "Upadhayay A, Kandel BP, Bhusal B, Chapagain S.",
    "abstract": "Nepalese foxtail millet landraces represent an important reservoir of genetic variation, nutritional value, and climate resilience. However, their phenotypic diversity and agronomic potential remain insufficiently studied. The objective of this study was to characterize the phenotypic diversity and agronomic performance of Nepalese foxtail millet landraces. A total of twenty nine foxtail millet landraces were evaluated in an alpha lattice design with three replications. Based on UPOV and IBPGR descriptors, 24 qualitative and 11 quantitative traits were recorded. Grain colour, panicle altitude, and leaf blade altitude showed high diversity, while anther colour, leaf blade pubescence, and degree of lodging maturity showed the absence of diversity among the landraces. Chi-square test revealed that, except for the length of blister, flag leaf length and width, length of the peduncle, and stem length, all the traits showed significant variation (p < 0.05). Grain yield exhibited a significant positive association (p < 0.05) with hundred-seed weight, grain yield per plant, and sample seed weight. The first four principal components explained 89% of the total variation among the studied landraces. PC1 represents grain yield and ear head architecture, while PC2 represents yield-attributing traits and tillering capacity. Ward's hierarchical clustering based on Euclidean distance grouped landraces into three distinct clusters. Bariyo Kaguno and NGRC07424 (Cluster II) were identified as promising landraces with high observed performance for grain yield, panicle length, 100-seed weight, grain yield per plant, and plant height. Future research should integrate molecular characterization and nutritional profiling to validate and complement the observed phenotypic diversity in the land…",
    "url": "https://doi.org/10.1371/journal.pone.0364368"
-  },
-  {
-   "key": "doi:10.3390/insects17121284",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "europepmc",
-   "id": "43202429",
-   "doi": "10.3390/insects17121284",
-   "pmid": "43202429",
-   "title": "Correction: Ren et al. Repeat-Rich Architecture and Gene Duplication Characterize the Expanded Genome of the Chestnut Gall Wasp. &lt;i&gt;Insects&lt;/i&gt; 2026, &lt;i&gt;17&lt;/i&gt;, 1047.",
-   "journal": "Insects",
-   "date": "2026-12-08",
-   "authors": "Ren YS, Lv AK, Zeng Y, Zhu DH.",
-   "abstract": "The authors wish to make the following correction to this paper: [...].",
-   "url": "https://doi.org/10.3390/insects17121284"
-  },
-  {
-   "key": "doi:10.18690/agricsci23.2.2",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "d9e34023e7cdc1ecc899bf1ec42c854c8231d509",
-   "doi": "10.18690/agricsci23.2.2",
-   "pmid": "",
-   "title": "Identification and Sensory Evaluation of Different Types of Honey",
-   "journal": "Agricultura Scientia",
-   "date": "2026-12-08",
-   "authors": "T. Unuk, Karin Glazer, A. Vogrin, Nina Tojnko",
-   "abstract": "The study focuses on the identification of different types of honey (linden, floral, chestnut, and fir) and the evaluation of their sensory attributes, including consistency, colour, clarity, odour, taste, aftertaste, and overall impression. Sixty-five panellists were divided into four age groups ( 61 years). The highest accuracy in honey type identification was observed among panellists aged 21–40 years, followed by those aged >61 years. Age had a statistically significant influence on the evaluation of clarity, consistency, and aftertaste. Panellists aged >61 years most frequently selected chestnut honey, characterized by astringency, spiciness, and a long, slightly bitter aftertaste, as their first choice, while showing lower preference for the more delicate floral and linden honeys. In contrast, younger panellists (<20 and 21–40 years) more often selected floral, linden, and chestnut honey and were generally less critical in their evaluations. Gender did not significantly influence the assessment of the selected sensory attributes or the accuracy of honey type identification.",
-   "url": "https://doi.org/10.18690/agricsci23.2.2"
-  },
-  {
-   "key": "doi:10.3390/foods15244431",
-   "groups": [
-    "chestnut"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "5daf94666e83457d9e2c112c1b2b010dde30c39a",
-   "doi": "10.3390/foods15244431",
-   "pmid": "",
-   "title": "Integrating Sensory Profiling and Untargeted Metabolomics to Characterize Roasting-Induced Changes in Jiande Bao Tea",
-   "journal": "Foods",
-   "date": "2026-12-08",
-   "authors": "Rong-Bin Zhong, Wei-Ling Guo, Peng Liang, Fei-Fei Shi",
-   "abstract": "Jiande Bao tea is a green tea made from Camellia sinensis (L.) in China. This study aimed to comprehensively elucidate how different roasting temperatures (100, 120, and 140 °C) modulate the physicochemical attributes, flavor profiles, and bioactivities of Jiande Bao tea. The results indicated that increasing roasting temperature reduced the L* value and increased the a* and b* values of Bao tea. Sensory evaluation found that roasting temperature gradually increased the chestnut, sweet, and aroma intensity and fired beans of tea infusion. Roasting increased the relative concentration of linalool, 1-hexanol and methyl salicylate with citrus-floral, fruity and wintergreen-like flavors, respectively, but reduced the relative abundance of several non-volatile compounds such as eugenol, naringin, syringin, and 5-hydroxyferulate. Bao tea roasted at 120 °C showed the highest DPPH radical scavenging activity, and the ABTS radical scavenging activity was higher in all roasted groups than in the Control group. Roasting also gradually increased the lipase and α-glucosidase inhibition rates of Bao tea. Overall, under the tested 1 h roasting duration, roasting at 120 °C provided a favorable balance between changes in aroma profile and the measured in vitro activities. This research provides guidance and a theoretical basis for the processing of regional green tea.",
-   "url": "https://doi.org/10.3390/foods15244431"
-  },
-  {
-   "key": "doi:10.9734/ajob/2026/v22i12732",
-   "groups": [
-    "jujube"
-   ],
-   "cat": "fruit",
-   "source": "semanticscholar",
-   "id": "6d89742b79557331fb86f73de5036e6112f7bbc3",
-   "doi": "10.9734/ajob/2026/v22i12732",
-   "pmid": "",
-   "title": "Ethnobotanical Documentation and Phytochemical Evaluation of Medicinal Plants Used against Typhoid Fever in the 2nd District of N’Djamena, Chad",
-   "journal": "Asian Journal of Biology",
-   "date": "2026-12-08",
-   "authors": "Abdel-hamid Abdallah Abakar, Oumar Kodbe, Nguinambaye Mberdoum Memti, D. Oumar",
-   "abstract": "Typhoid fever remains a major public health concern in settings where access to safe drinking water, sanitation, laboratory diagnosis, and effective antimicrobial treatment is limited. Traditional medicine is an important healthcare resource in many African communities; however, traditional use must be distinguished from demonstrated therapeutic efficacy. This study combined an ethnobotanical survey of traditional health practitioners (THPs) in N’Djamena with a preliminary phytochemical evaluation of three medicinal plants reported in the local pharmacopoeia. A prospective analytical study based on consecutive recruitment was conducted in 2025 among 37 THPs practising in the 2nd district of N’Djamena. Semi-structured interviews documented sociodemographic characteristics, empirical recognition of conditions regarded as typhoid fever, modes of knowledge transmission, medicinal plants, and preparation practices. Plant specimens were collected with the practitioners and taxonomically identified. In the laboratory, the leaves, stem bark, and roots of Ziziphus jujuba, Saba senegalensis, and Bauhinia rufescens (B. rufescens) were extracted using petroleum ether, 90% ethanol, or distilled water. Extraction yields were determined from dry residues using three independent replicates (n = 3), and qualitative phytochemical screening was performed using conventional reactions. Men accounted for 76% of THPs, and the 35–45-year age group was the most represented (40.54%). Family-based transmission was the main route of knowledge acquisition (92%). More than 80% of practitioners associated typhoid fever with abdominal bloating and yellowish discolouration of the eyes. Fourteen medicinal species belonging to nine botanical families were recorded, with Fabaceae comprising six species. A…",
-   "url": "https://doi.org/10.9734/ajob/2026/v22i12732"
-  },
-  {
-   "key": "doi:10.1007/s11056-026-10247-5",
-   "groups": [
-    "oak"
-   ],
-   "cat": "genome",
-   "source": "semanticscholar",
-   "id": "1e125ca5bba5e8f02e3d0f5248d1006f884a0766",
-   "doi": "10.1007/s11056-026-10247-5",
-   "pmid": "",
-   "title": "Climate adaptation in northern red oak (Quercus rubra L.) from provenance trials to genomics",
-   "journal": "New forests",
-   "date": "2026-12-08",
-   "authors": "Naga Spurthi Acharam, G. Arseniou, Hao Chen",
-   "abstract": "Northern red oak (Quercus rubra L.) is a foundation hardwood of eastern North America, valued for timber production and ecosystem services, yet increasing temperatures, altered precipitation, and more frequent climatic extremes threaten regeneration and long-term productivity. This review synthesizes evidence from provenance and progeny trials, ecophysiology, population genetics, and emerging genomic resources to clarify how climate-related adaptive variation is structured across the species’ range and how it can inform management. Across decades of common-garden and field studies, populations show repeatable geographic differentiation in growth, phenology, survival, and stress tolerance, providing evidence of geographically structured adaptive variation and, in some cases, local adaptation. Phenology emerges as a key mediator of climate sensitivity, with growth advantages often involving trade-offs with drought, heat, or frost tolerance. Ecophysiological and genetic evidence indicate that adaptive trait expression reflects local climate, heritable population differences, and ongoing gene flow, including possible introgression. Recent genomic advances, including dense molecular markers and a chromosome-scale reference genome, support higher-resolution assessment of population structure, hybridization, and genotype-environment associations, creating opportunities for more climate-informed seed transfer, assisted migration, and breeding strategies. A key uncertainty remains in linking genomic signals to lifetime field performance. This review outlines a decision framework based on four evidence streams: provenance and progeny trials, genomic analyses, trait inference, and long-term monitoring. This framework identifies research priorities and provides a basis for climate-…",
-   "url": "https://doi.org/10.1007/s11056-026-10247-5"
-  },
-  {
-   "key": "doi:10.55905/rdelosv19.n89-041",
-   "groups": [
-    "dus-pvp"
-   ],
-   "cat": "pvp",
-   "source": "semanticscholar",
-   "id": "21b46efd56c7a1ebf122bd6e83759f439fe9099e",
-   "doi": "10.55905/rdelosv19.n89-041",
-   "pmid": "",
-   "title": "DIVERSIDAD DE FRUTO DE CHILE JALAPEÑO PROCEDENTE DE QUINTANA ROO, MÉXICO DIVERSIDADE DE FRUTOS DE PIMENTA JALAPEÑO PROVENIENTES DE QUINTANA ROO, MÉXICO",
-   "journal": "REVISTA DELOS",
-   "date": "2026-12-08",
-   "authors": "F. Basulto, Carolina Isabel Basto Pool, R. Hernández Pérez, J. García-Sandoval, M. Zavala-León, R. Díaz-Plaza",
-   "abstract": "El cultivar criollo de chile jalapeño que se ha utilizado en Quintana Roo, México, presenta una mezcla de subtipos con diversidad de hábitos de crecimiento, altura de planta, precocidad, tamaño, forma y color de frutos. En esta zona se han establecido variedades comerciales e híbridos de alto con diferente forma y mayor tamaño de fruto, lo cual posibilita en algún grado, la combinación de los caracteres de estos materiales con el genotipo criollo. El objetivo de este reporte es documentar la variabilidad de formas de fruto encontrados en una colecta realizada en 2023 y evaluar la homogeneidad de la descendencia de las accesiones de esta colecta. Se hicieron 3 ensayos de evaluación, en octubre de 2023, septiembre de 2024 y octubre de 2025. Se obtuvo semilla de los frutos de las plantas que presentaron las mismas características para establecer la siguiente evaluación. Los caracteres relativos al fruto se evaluaron de acuerdo con las directrices de la UPOV. En la primera descendencia se encontraron porcentajes muy bajos de plantas con frutos de forma similar a la forma de fruto de la colecta. En la segunda y tercera descendencia los porcentajes de plantas con frutos de forma similar a la forma de fruto de la colecta fueron mayores. Se confirma la gran diversidad de formas de fruto de chile jalapeño en la zona sur de Quintana Roo. Dentro de esta variabilidad hay caracteres que posibilitan la selección y diferenciación de los materiales para el desarrollo de variedades criollas. Las líneas RV0514v, RV01-40 y F22p2 presentaron un alto porcentaje de uniformidad, por lo que son candidatas a continuar su homogenización con fines de lograr el registro como variedad criolla.",
-   "url": "https://doi.org/10.55905/rdelosv19.n89-041"
   }
  ]
 }
