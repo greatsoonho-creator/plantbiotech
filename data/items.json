@@ -1,7 +1,13 @@
 {
-  "generated_at": "2027-01-01T06:05:35+09:00",
-  "latest_run": "2027-01-01",
+  "generated_at": "2027-01-02T06:02:39+09:00",
+  "latest_run": "2027-01-02",
   "runs": [
+    {
+      "run": "2027-01-02",
+      "at": "2027-01-02T06:02:39+09:00",
+      "count": 13,
+      "note": "논문 12(genome 4: 개암 동부마름병 양적 저항성 등급 척도, 호두 MIKC형 MADS-box 54개, 석류 비시퀀싱 SSR 프로토콜, 신갈나무 ANT 유전자군; fruit 7: 밤 저장 갈변 대사체, 신장 대추 동해 위험 전망, 잣나무 대목별 종자 품질, 개암 엽분석 시기, 대추 cAMP SERS 예측, 도라지 나노소포 miR-166h, 라즈베리 나노입자 페롭토시스; pvp 1: 플로리분다 장미 DUS), policy 1(산림청 과장급 전보 1.1자), pvp 뉴스 0; 피드 7일내 미수록 후보 102건 중 12건 채택(피드 갱신 1.1 20:32Z, 나머지는 토양·재료·의약·무관 항목); 초록 없음 1건(신갈나무 ANT, doi.org DNS 차단), 초록 잘림 3건; 원문 미열람 1건(newsprime·syu.ac.kr DNS 차단); 검색 16회, 연초 휴일로 산림청·산림과학원 신규 보도 거의 없음, 품종보호·UPOV·법령 공포의 7일내 신규 소식 미확인(신년사·2027 달라지는 제도·남부청 재선충 방제 착수는 기수록 내용), 임업진흥원 2027 산림청 신규 R&D 과제 공고(12.23 게시, 접수 ~1.22 16:00로 보도)는 7일 경과로 제외; 토요일이라 events.json 미수정"
+    },
     {
       "run": "2027-01-01",
       "at": "2027-01-01T06:05:35+09:00",
@@ -355,15 +361,204 @@
       "at": "2026-11-05T06:55:00+09:00",
       "count": 6,
       "note": "논문5(genome0,fruit3,pvp2; 피드 후보16건 중 관련 선별), 뉴스·정책1, 원문 미열람1. 11월 보도자료·입법예고·품종보호 공고 검색에서 확인 안 됨; news1 DNS 차단"
-    },
-    {
-      "run": "2026-11-04",
-      "at": "2026-11-04T06:58:00+09:00",
-      "count": 8,
-      "note": "논문5(genome2,fruit2,pvp1; 피드 후보11), 뉴스·정책3, 원문 미열람3. 11월 보도자료·입법예고 직접 확인 안 됨; 피드 SemanticScholar 429 일부"
     }
   ],
   "items": [
+    {
+      "id": "20270101-12a46a62",
+      "cat": "fruit",
+      "title": "Metabolomics analysis reveals differential metabolite accumulation patterns in chestnut cultivars with contrasting browning characteristics during low-temperature storage",
+      "title_ko": "저온 저장 중 갈변 특성이 대조적인 밤 품종의 대사체 축적 양상 차이",
+      "source": "LWT",
+      "url": "https://doi.org/10.1016/j.lwt.2026.120367",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "중국밤(Castanea mollissima)은 수확 후 저온 저장과 가공 과정에서 과육 갈변이 쉽게 일어나지만, 품종별 갈변 저항성 차이의 대사적 근거는 잘 알려져 있지 않다. Cai 등은 갈변 저항성 품종 '옌산자오펑(Yanshanzaofeng)'과 감수성 품종 '옌룽(Yanlong)'을 2℃에서 0~6개월 저장하며 광범위 표적 대사체 분석과 생리 분석을 결합해 비교했다(LWT). 감수성 품종은 총페놀·플라보노이드·가수분해형 탄닌 함량과 폴리페놀산화효소(PPO)·과산화효소(POD) 활성이 유의하게 높고 막 지질 과산화가 심했으며, 저항성 품종은 SOD와 카탈라아제 활성을 더 높게 유지했다. 대사체는 총 2,414종이 동정되었고, 저항성 품종은 아르기닌/프롤린 및 글루타티온 대사가 상시 상향되어 항산화 능력이 강화된 반면 감수성 품종은 저장 중·후기에 2차 대사산물이 대량 축적되었다. 두 품종을 가르는 주요 차등 대사물질은 갈산, β-글루코갈린, 1,6-디갈로일글루코스, 1,2,6-트리갈로일글루코스, 1,2,3,6-테트라갈로일글루코스 등 가수분해형 탄닌 경로의 중간체였다. 밤 저장·가공 적성(갈변 저항성)을 품종 평가 항목으로 삼을 때 지표 대사물질 후보가 되며, 밤나무 리시퀀싱 자료에서 탄닌 생합성·PPO 관련 유전자 변이를 탐색할 때 표현형 근거로 쓸 수 있다.",
+      "tags": [
+        "밤",
+        "갈변",
+        "저온 저장",
+        "대사체",
+        "가수분해형 탄닌",
+        "품종 비교"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-119a719c",
+      "cat": "fruit",
+      "title": "Shifts in exposure to potentially damaging temperatures across phenological stages in Xinjiang jujube orchards under climate warming: reduced overwintering exposure and localized increases during bud swelling",
+      "title_ko": "기후 온난화에 따른 신장 대추 과원의 생육 단계별 저온 피해 노출 변화: 월동기 노출 감소와 발아기(눈 부풂)의 국지적 증가",
+      "source": "Scientia Horticulturae",
+      "url": "https://doi.org/10.1016/j.scienta.2026.115414",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "중국 최대 대추 산지인 신장은 월동기와 눈이 부푸는 시기(발아기)의 동해에 취약해, 동해의 시공간 분포와 미래 변화를 파악하는 것이 방재에 중요하다. Hai 등은 생물계절·기상 관측 자료로 3가지 생물계절 모형을 비교해 대추의 눈 부풂 시기를 모의하고, 최적 모형으로 1992~2022년과 SSP245·SSP585 시나리오의 2041~2060년, 2081~2100년 변화를 전망했다(Scientia Horticulturae). 누적 동결일수(AFD)와 누적 동결도일(AFDD)로 월동기·발아기 동해지수(FI)를 만들고, 기상·원격탐사·지형 지표를 통합한 위해성-취약성-노출(H-V-E) 틀로 과거 극한 해의 종합 동해 위험 분포를 평가했다. 시그모이드 모형이 눈 부풂 시기를 잘 모의했고, 과거 눈 부풂은 대체로 연중 94~128일째에 나타났으며 투루판·카슈가르·호탄이 빠르고 이저우구와 바저우 북부가 늦었다. 미래에는 거의 모든 지역·시기에서 눈 부풂이 앞당겨지며(변화 폭 −24.9~+4.2일), SSP245의 2041~2060년 호탄·카슈가르·바저우 북부에서만 1~4일 늦어질 것으로 전망되었다. 제목이 밝히듯 월동기 저온 노출은 줄지만 발아기에는 국지적으로 늘어난다(초록이 잘려 세부 수치는 미확인). 발아 시기 모형과 동해지수를 결합한 접근은 국내 대추·밤·감의 봄철 저온 피해 위험 평가와 재배 적지 판단에 참고할 수 있다.",
+      "tags": [
+        "대추",
+        "동해",
+        "생물계절 모형",
+        "기후변화",
+        "SSP 시나리오",
+        "위험 평가"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-6b977717",
+      "cat": "fruit",
+      "title": "Study on the differential effects of same rootstock grafting and different rootstock grafting on seed quality of Pinus koraiensis",
+      "title_ko": "동종 대목 접목과 이종 대목 접목이 잣나무 종자 품질에 미치는 차등 효과",
+      "source": "Industrial Crops and Products",
+      "url": "https://doi.org/10.1016/j.indcrop.2026.124968",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "잣나무(Pinus koraiensis)는 접목이 핵심 증식 기술이지만 대목 종류가 종자(잣) 품질에 미치는 영향은 분명하지 않았다. Qi 등은 중국 헤이룽장성 상즈와 둥징청 두 곳에서 잣나무 자근(동종) 대목 접목묘와 몽골소나무(Pinus sylvestris var. mongolica) 이종 대목 접목묘의 종자를 대상으로 표현형 형질, 영양 성분, 미량 원소, 지방산 함량을 비교하고 주성분 분석·군집 분석·랜덤 포레스트로 집단 분화를 분석했다(Industrial Crops and Products). 이종 대목 접목에서는 가용성 당, 다당, 총당, 전분과 Ca·Zn 등 무기 원소 함량이 유의하게 높았고(P≤0.05), 동종 대목 접목에서는 지방산 축적이 유의하게 우수했다. 영양 성분·미량 원소·지방산은 두 접목 집단을 잘 구분했으나 표현형 형질은 환경의 영향을 크게 받아 구분력이 낮았다. 또한 이종 대목 접목은 종자의 기본 영양 품질을 높였지만 Pb 등 중금속 축적 위험도 커졌다. 대목 종류가 잣 품질을 좌우하는 핵심 요인임을 보여 주며, 잣·밤·호두 등 수실류 접목묘 생산에서 대목 선택 기준과 품질 평가 항목을 정할 때 참고할 수 있다(초록 일부 잘림).",
+      "tags": [
+        "잣나무",
+        "접목",
+        "대목",
+        "종자 품질",
+        "지방산",
+        "중금속"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-bb56d542",
+      "cat": "genome",
+      "title": "Refinement of an Ordinal Rating Scale for Eastern Filbert Blight Quantitative Resistance",
+      "title_ko": "개암나무 동부마름병(EFB) 양적 저항성 평가를 위한 서열 등급 척도 개선",
+      "source": "HortScience",
+      "url": "https://doi.org/10.21273/hortsci19851-26",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "Anisogramma anomala에 의한 동부마름병(EFB)은 새 병원균 집단이 유럽개암(Corylus avellana)의 주동 유전자 저항성을 무너뜨리면서 개암 생산을 위협하고 있어, 더 지속적인 양적 저항성(QR)이 육종 목표로 떠오르고 있으나 현행 포장 평가법은 QR 표현형 간 변이를 충분히 구분하지 못한다. Teckam 등(저자에 T. Molnar·R. Revord 포함)은 기존에 연구된 종간 교잡 F1 집단(C. americana × C. avellana)의 2년차 발병과 4개 유사 F2 후대를 조사해, 서열 등급에 쓰이는 구성 형질이 QR 변이를 일관되게 반영하는지 검토했다(HortScience). F1 집단의 발병은 2020년에서 2021년 사이 크게 늘었지만 총 궤양 길이(TCL)는 궤양 수(NC) 및 서열 등급과 강한 관계를 유지했다. 4개 유사 F2 후대 모두에서 궤양 수가 총 궤양 길이와 강하게 연관되었고(R²=0.75~0.84), 평균 궤양 길이는 더 약하고 일관성이 낮은 예측 변수였다. 기존 1~9 척도는 총 궤양 길이와 상관은 높았으나 등급이 상위에 치우쳐 심하게 감염된 개체 간 변별력이 낮았다. 이에 궤양 수에 기반한 단순화된 1~7 서열 척도를 제안했다. 개암(소득지원 수실류) 내병성 육종뿐 아니라 밤나무 줄기마름병 등 궤양성 병해의 포장 저항성 검정과 QTL 분석용 표현형 조사 기준을 설계할 때 참고할 만하다.",
+      "tags": [
+        "개암",
+        "동부마름병",
+        "양적 저항성",
+        "표현형 평가",
+        "내병성 육종"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-35edcc8d",
+      "cat": "genome",
+      "title": "Genome-wide analysis of MIKC-type MADS-box genes in Juglans regia: reduced gene number and potential role in osmotic stress response",
+      "title_ko": "호두 MIKC형 MADS-box 유전자의 전장 유전체 분석: 유전자 수 감소와 삼투 스트레스 반응에서의 잠재적 역할",
+      "source": "Scientia Horticulturae",
+      "url": "https://doi.org/10.1016/j.scienta.2026.115400",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "호두(Juglans regia)는 유년기가 긴 고(古)4배체이며, MADS-box 유전자는 꽃 발달과 비생물적 스트레스 반응에 관여한다. He 등은 이배체화 과정에서 MIKC형 MADS-box 유전자의 진화를 추적하고, 유지된 사본의 스트레스 하 발현을 조사했다(Scientia Horticulturae). 전장 유전체 분석으로 호두에서 MIKC형 유전자 54개를 확인했는데, 이는 현존 이배체 참조로 삼은 소귀나무(Myrica rubra)의 1.35배로 염색체 수·유전체 크기가 약 2배인 점에서 기대되는 2:1에 못 미쳤다. 호두의 MIKC형 유전자 본체와 인접 영역의 전이인자(TE) 밀도는 소귀나무보다 높았으나, 저자들은 이것이 유전자 소실의 인과 관계를 입증하지는 않는다고 밝혔다. 유지된 유전자는 발달 단계, 특히 꽃·열매 발달에서 보존된 발현을 보였고, 전사체·공발현 분석에서 JreFLC-1A와 JreSVP-1A가 동결-해동 및 PEG6000 모의 건조와 연관되었다. 바이러스 유도 유전자 침묵(VIGS)으로 두 유전자를 억제하면 20% PEG6000 6시간 처리 후 항산화 효소 활성이 줄고 산화 손상 지표가 늘었으며, 기능 검증은 삼투 스트레스 조건에 한정된다. 밤나무 등 참나무목 수실류에서 개화·유년성 관련 MADS-box 유전자군을 주석하고 리시퀀싱 변이를 해석할 때 비교 자료로 쓸 수 있다.",
+      "tags": [
+        "호두",
+        "MADS-box",
+        "유전자군",
+        "고배수체",
+        "삼투 스트레스",
+        "VIGS"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-57d22bfa",
+      "cat": "fruit",
+      "title": "Seasonal Leaf Nutrient Dynamics in Young Orchards of New Hazelnut (Corylus avellana) Cultivars: Implications for the Timing and Interpretation of August Tissue Sampling",
+      "title_ko": "개암 신품종 유목 과원의 계절별 잎 양분 동태: 8월 엽분석 시기와 해석에 주는 시사점",
+      "source": "HortScience",
+      "url": "https://doi.org/10.21273/hortsci19841-26",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "미국 오리건 개암 과원의 양분 관리는 8월 엽분석에 기초하지만, 기준 범위가 만들어진 뒤 품종과 재배 체계가 바뀌어 재검토가 필요하다. Wiman 등은 오리건주립대 신품종을 심은 윌래밋 밸리 과원 4곳에서 3개 생육기 동안 5~11월에 2주 간격으로 잎을 채취해 12개 원소를 분석하고, 나무·과원 반복 측정을 임의 효과로 둔 일반화 가법 혼합 모형(GAMM)으로 적산온도 축의 계절 궤적을 모형화했다(HortScience). 계절이 진행되면서 N·K·S는 감소하고 Ca·Mn·B는 축적되었다. 8월 채취 기간 안에서도 모형상 N은 11%, K는 15% 줄고 Ca·B·Mn은 14~23% 늘었으며, P·S·Mg·Cu 변화는 5% 미만이었다. 품종 간에는 주로 B·K·Mg·P에서 차이가 났고 'Jefferson'은 K와 B가 가장 낮고 Mg가 가장 높았다. 유목 과원의 8월 시료 중 N 84%, K 68%, Mg 65%가 현행 오리건 권장 정상 범위에 미달했다. 채취 시점을 일정하게 맞추고 K·Mg·B는 품종별로 해석해야 한다는 결론으로, 돌배·밤 등 산림과수 표준재배지침에서 엽분석 채취 시기와 품종·수령별 기준 범위를 정할 때 방법론으로 참고할 수 있다.",
+      "tags": [
+        "개암",
+        "엽분석",
+        "양분 관리",
+        "GAMM",
+        "품종 차이",
+        "표준재배"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-f1e64e3b",
+      "cat": "genome",
+      "title": "Non-Sequencing-Based Microsatellite Development in Pomegranate (Punica granatum): Enrichment and Screening Protocol",
+      "title_ko": "석류에서 시퀀싱에 의존하지 않는 마이크로새틀라이트 개발: 농축 및 선별 프로토콜",
+      "source": "Springer Protocols (Methods in Molecular Biology, 단행본 장)",
+      "url": "https://doi.org/10.1007/978-1-0716-5663-1_19",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "마이크로새틀라이트(SSR)는 유전 다양성·육종·집단유전 연구에 널리 쓰이는 다형성 마커이며, 차세대 시퀀싱(NGS)으로 개발이 빨라졌지만 유전체 정보가 부족하거나 시퀀싱 여건이 안 되는 경우도 있다. Koohi-Dehkordi와 Shariatpanahi는 석류(Punica granatum)를 대상으로 시퀀싱에 의존하지 않는 저비용 SSR 개발 절차를 프로토콜 장으로 정리했다. 방법은 SSR 반복 서열을 가진 DNA 절편을 선택적으로 분리하는 농축 단계와, 다형성 좌위를 찾는 세부 선별 단계로 구성된다. 초록에는 개발된 마커 수나 다형성 수치가 제시되어 있지 않으며, 유전 다양성 평가·품종 지문 분석·연관 지도 작성에 쓸 고품질 마커를 경제적으로 만드는 것이 목적이다. 첨단 시퀀싱 장비 접근이 제한된 실험실에 특히 유용하다고 저자들은 밝혔다. 석류는 산림청 소득지원 수실류 품목이며, 유전체 자원이 부족한 산채·수실류에서 품종 식별용 SSR을 확보하는 대안 절차로 참고할 수 있다.",
+      "tags": [
+        "석류",
+        "SSR",
+        "마커 개발",
+        "프로토콜",
+        "품종 식별"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-46e61e75",
+      "cat": "genome",
+      "title": "Genome-wide identification and expression analysis of ANT family genes in Quercus mongolica during organ development, seed germination, and callus induction",
+      "title_ko": "신갈나무 ANT 유전자군의 전장 유전체 동정과 기관 발달·종자 발아·캘러스 유도 과정의 발현 분석",
+      "source": "South African Journal of Botany",
+      "url": "https://doi.org/10.1016/j.sajb.2026.11.037",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "paper",
+      "summary_ko": "Li 등(저자 Tao Li, Ying Wang 외)이 South African Journal of Botany에 발표한 논문으로, 신갈나무(Quercus mongolica) 유전체에서 AINTEGUMENTA(ANT) 계열 유전자를 전장 유전체 수준으로 동정하고 기관 발달, 종자 발아, 캘러스 유도 과정에서의 발현을 분석한 연구다. ANT는 AP2 계열 전사인자로 기관 크기와 세포 증식 조절에 관여하는 것으로 알려져 있으며, 유전자 수·발현 양상 등 구체적 결과는 피드에 초록이 없어 확인하지 못했다. 참나무 유전체 주석과 도토리 발아·조직배양(캘러스 유도) 연구에 참고할 수 있고, 밤나무 등 참나무과 수종의 체세포배·재분화 관련 후보 유전자 탐색에도 비교 자료가 될 수 있다. (초록 없음)",
+      "tags": [
+        "신갈나무",
+        "참나무",
+        "ANT",
+        "유전자군",
+        "캘러스",
+        "종자 발아"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20270101-41a179e4",
+      "cat": "policy",
+      "title": "[인사] 산림청",
+      "title_ko": "[인사] 산림청 과장급 전보(2027년 1월 1일자)…대변인 장병영·산불방지과장 김용진·소나무재선충병광역대응단장 김주미",
+      "source": "아이뉴스24",
+      "url": "https://www.inews24.com/view/9994148",
+      "date": "2027-01-01",
+      "date_key": "2027-01-01",
+      "type": "news",
+      "summary_ko": "산림청이 개청 60주년을 맞는 2027년 새해 첫날 자로 과장급 전보 인사를 단행했다. 발령일은 2027년 1월 1일이며, 충남일보·아시아경제·아이뉴스24·이데일리·한국경제 등이 같은 날 보도했다. 대변인에 장병영, 산불방지과장에 김용진, 법무감사담당관에 남궁보선, 수목원정원정책과장에 김종근이 보직되었다. 소나무재선충병광역대응단장에는 김주미, 동부지방산림청 평창국유림관리소장에는 최현수, 남부권산불방지센터장에는 예견희가 임명되었다. 산불방지과장·남부권산불방지센터장·재선충병광역대응단장 등 산림재난 대응 부서장이 봄철 산불조심기간(~5월 15일)과 재선충병 '국가 주도 대응 원년' 방제를 앞두고 교체된 점이 눈에 띈다. 12월 21일 자 과장급 전보(산림재난총괄과장 등)에 이은 후속 인사로, 산불·산사태 대응 계획과 관련한 본청 협의 창구가 바뀌었으므로 담당자 연락망을 갱신해 둘 필요가 있다. 각 인사의 전임 보직은 확인하지 못했다. (원문 미열람)",
+      "tags": [
+        "산림청",
+        "인사",
+        "대변인",
+        "산불방지과",
+        "소나무재선충병"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
     {
       "id": "20261231-3295d82f",
       "cat": "fruit",
@@ -497,6 +692,49 @@
       "run": "2027-01-01"
     },
     {
+      "id": "20261230-5658f8ce",
+      "cat": "fruit",
+      "title": "Cross-kingdom miR-166h delivery by Platycodon grandiflorus-derived nanovesicles suppresses colorectal cancer through the SKI-β-catenin-MYC signaling axis",
+      "title_ko": "도라지 유래 나노소포의 계(界) 간 miR-166h 전달이 SKI-β-카테닌-MYC 신호 축을 통해 대장암을 억제",
+      "source": "Pharmacological Research",
+      "url": "https://doi.org/10.1016/j.phrs.2026.109861",
+      "date": "2026-12-30",
+      "date_key": "2026-12-30",
+      "type": "paper",
+      "summary_ko": "대장암은 세계에서 세 번째로 흔한 암이며, 대장암 성장을 이끄는 β-카테닌-MYC 신호는 직접 표적화가 어렵다. Choi 등은 도라지(Platycodon grandiflorus) 뿌리에서 분리한 엑소좀 유사 나노소포(PELN)가 이 경로를 억제하는지 조사했다(Pharmacological Research). PELN은 사람 대장암 세포주의 집락 형성을 억제하고 HCT116 세포에서 세포주기 정지와 세포자멸사를 유도했다. 소형 RNA 시퀀싱에서 miR-166h가 PELN에 가장 풍부한 마이크로RNA 중 하나로 확인되었고, miR-166h는 아르고노트 2와 결합해 SKI mRNA의 3' 비번역 영역을 직접 표적했다. 소포 내 miR-166h를 억제하면 PELN의 세포독성이 크게 약해졌고, PELN 처리와 SKI 녹다운은 모두 β-카테닌과 MYC 수준을 낮췄으며 SKI 발현을 복원하면 효과가 부분적으로 되돌려졌다. 생쥐에서도 PELN은 사람 HCT116 이종이식 종양과 동계 CT26 종양의 성장을 억제하고 SKI 발현을 낮췄다. 도라지(산채류)의 새로운 기능성 소재인 식물 유래 나노소포와 그 안의 miRNA에 대한 근거로, 산채 기능성 연구 동향 파악과 고부가 소재화 기획에 참고할 수 있다.",
+      "tags": [
+        "도라지",
+        "식물 유래 나노소포",
+        "miR-166h",
+        "대장암",
+        "기능성"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
+      "id": "20261230-7e6ebbc0",
+      "cat": "fruit",
+      "title": "Effect of red raspberry-derived exosome-like nanoparticles on erastin-induced ferroptosis in HaCaT cells",
+      "title_ko": "레드 라즈베리 유래 엑소좀 유사 나노입자가 HaCaT 세포의 에라스틴 유도 페롭토시스에 미치는 영향",
+      "source": "Artificial Cells, Nanomedicine, and Biotechnology",
+      "url": "https://doi.org/10.1080/21691401.2026.2784822",
+      "date": "2026-12-30",
+      "date_key": "2026-12-30",
+      "type": "paper",
+      "summary_ko": "페롭토시스(철 의존성 지질 과산화 세포사)는 피부 각질형성세포 손상과 관련되며, 식물 유래 엑소좀 유사 나노입자가 항산화 소재로 주목받고 있다. Deng 등은 레드 라즈베리 과즙에서 엑소좀 유사 나노입자(RELN)를 추출·분리해 특성을 분석하고, HaCaT 각질형성세포에 전처리한 뒤 에라스틴에 노출시켜 지질 활성산소, 말론디알데히드(MDA), 글루타티온(GSH)과 Nrf2·SLC7A11·GPX4 단백질 발현을 측정했다. RELN은 전형적인 엑소좀 형태를 보였고 지질·단백질·핵산이 풍부했으며 엘라그산도 검출되었다. RELN은 에라스틴이 유도한 지질 활성산소와 MDA 축적을 줄이고 GSH를 높였으며 SLC7A11과 GPX4 발현을 상향시켜 세포 생존율을 개선했다. 저자들은 이 효과가 가장 풍부한 miRNA보다는 시스테인·글루타티온 대사 관련 단백질 성분과, SLC7A11과의 강한 결합 친화력(초록은 도킹 대상을 엘라그산으로, 결론부에서는 탄닌산으로 적음)에서 비롯된 것으로 해석했다. 초록에 구체적 농도·수치는 없다. 산딸기·복분자 등 Rubus 과실의 화장품·피부 기능성 소재화 가능성을 보여 주는 자료로, 산딸기 신품종의 용도 개발과 기능성 홍보 근거로 참고할 수 있다.",
+      "tags": [
+        "산딸기",
+        "라즈베리",
+        "엑소좀 유사 나노입자",
+        "페롭토시스",
+        "엘라그산",
+        "피부 기능성"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
+    },
+    {
       "id": "20261229-4903534a",
       "cat": "policy",
       "title": "산림유전자원보호구역 생태탐방로 이용 만족도 조사 결과 발표",
@@ -627,6 +865,28 @@
       ],
       "collected_at": "2027-01-01",
       "run": "2027-01-01"
+    },
+    {
+      "id": "20261229-baaf1922",
+      "cat": "fruit",
+      "title": "Quantitative Prediction of cAMP Content in Jujube Using Portable SERS and Machine Learning with HPLC-UV Reference Measurements",
+      "title_ko": "휴대형 SERS와 기계학습을 이용한 대추 cAMP 함량 정량 예측(HPLC-UV 기준 측정)",
+      "source": "Foods",
+      "url": "https://doi.org/10.3390/foods0004710340",
+      "date": "2026-12-29",
+      "date_key": "2026-12-29",
+      "type": "paper",
+      "summary_ko": "고리형 아데노신 일인산(cAMP)은 대추의 대표 기능성 성분이지만 정량에는 HPLC 같은 실험실 분석이 필요하다. Wang 등은 휴대형 표면증강 라만 산란(SERS)과 기계학습을 결합해 대추 cAMP 함량을 예측할 수 있는지 검토했다(Foods). 21개 대추 시료군에서 얻은 SERS 스펙트럼 3,024개를 군 단위 대표 스펙트럼으로 집계하고 HPLC-UV로 측정한 cAMP 함량과 짝지었다. 스펙트럼 특징 표현과 회귀 모형을 비교한 결과 Bin3+Ridge 조합이 군 단위 교차검증(leave-one-group-out)에서 평균 절대 오차(MAE) 46.68 μg/g, R² 0.835, 피어슨 r 0.915, RMSE 56.81 μg/g로 가장 좋았다. 품종 정보만 쓴 기준 모형(R² 0.789, MAE 52.37 μg/g)에 스펙트럼 특징을 더하면 MAE가 47.27 μg/g로 줄었으나 감소 폭 5.10 μg/g의 95% 신뢰구간이 −5.51~15.42 μg/g로 0을 포함했고, 품종 내 예측력은 제한적이었다. 과실 7~8개, 과실당 스펙트럼 11~12개 정도면 예측 성능이 대체로 유지되었다. 2개 품종에 한정된 결과여서 현장 적용 전 독립 검증이 필요하지만, 대추 유전자원·품종의 기능성 성분을 신속 선별하는 비파괴 분석법 후보로 참고할 수 있다.",
+      "tags": [
+        "대추",
+        "cAMP",
+        "SERS",
+        "기계학습",
+        "기능성 성분",
+        "신속 분석"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
     },
     {
       "id": "20261228-78cd13fe",
@@ -826,6 +1086,27 @@
       ],
       "collected_at": "2027-01-01",
       "run": "2027-01-01"
+    },
+    {
+      "id": "20261228-ed14a360",
+      "cat": "pvp",
+      "title": "Assessment of morphological diversity among Floribunda rose cultivars using distinctness, uniformity and stability (DUS) descriptors",
+      "title_ko": "구별성·균일성·안정성(DUS) 기술자를 이용한 플로리분다 장미 품종의 형태적 다양성 평가",
+      "source": "Plant Science Today",
+      "url": "https://doi.org/10.14719/pst.16646",
+      "date": "2026-12-28",
+      "date_key": "2026-12-28",
+      "type": "paper",
+      "summary_ko": "플로리분다 장미 품종의 형태적 특성 평가는 유전 변이를 파악하고 지역 적응 품종을 고르는 데 필요하지만, 인도 서벵골 아열대 조건에서의 비교 자료는 부족했다. George 등은 서벵골 나디아의 비단 찬드라 농업대학(Bidhan Chandra Krishi Viswavidyalaya) 원예연구소에서 2023년 9월~2024년 4월과 2024년 9월~2025년 4월 두 작기에 걸쳐 플로리분다 10개 품종을 노지 난괴법 3반복으로 재배하고 DUS 지침에 따라 특성을 조사했다(Plant Science Today). 신초 색소, 가시 색, 꽃 모양, 꽃잎 특성, 꽃받침 연장, 수술대 색, 꽃 색 등 질적 형질에서 상당한 변이가 관찰되었다. 양적 형질도 품종 간 유의한 차이를 보여, 초장은 Himangini 46.31 cm에서 Pusa Muskan 113.96 cm까지 분포했고 가시 밀도는 Banjaran이 가장 높았다. 개화 기간은 30~50일로 Himangini가 가장 길었으며, 안토시아닌 함량은 City of Belfast, 카로티노이드 함량은 Pusa Pitamber가 가장 높았다. 같은 장미과인 산딸기의 품종보호 출원에서 2작기 반복 조사로 질적·양적 형질을 함께 기록해 구별성을 제시하는 방식의 참고 사례가 된다(초록 일부 잘림).",
+      "tags": [
+        "DUS",
+        "장미",
+        "형태적 특성",
+        "구별성",
+        "품종보호"
+      ],
+      "collected_at": "2027-01-02",
+      "run": "2027-01-02"
     },
     {
       "id": "20261227-451f3d6f",
